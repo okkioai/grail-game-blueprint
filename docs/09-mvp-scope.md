@@ -18,7 +18,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 - Permanent watch-space and marketplace-offer capacity purchasable with Gold alongside free progression.
 - Mission-based permanent city progression, Career badges, and return travel.
 - One Game Day every three real hours.
-- Cash grant every seven real days.
+- Cash grant every two Game Days (six real hours).
 - Cash and Available Cash with amount-based bank clearance from five minutes to twelve hours.
 - Gold-based instant clearance of earned sale proceeds.
 - Gold storefront with five launch package price points from $1.99 to $49.99.
@@ -130,7 +130,7 @@ The negotiation structure could become predictable if claims and rebuttals repea
 
 ### Economy lock-up
 
-A player may tie up Cash in watches or offers. Dealer liquidity and the seven-day grant reduce the chance of permanent stagnation, but early balance must be forgiving enough to learn.
+A player may tie up Cash in watches or offers. Dealer liquidity and the two-Game-Day grant reduce the chance of permanent stagnation, but early balance must be forgiving enough to learn.
 
 ### Marketplace manipulation
 

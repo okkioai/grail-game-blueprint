@@ -41,13 +41,11 @@ Players may act as much as they want during a Game Day. There is no energy bar, 
 
 Scarcity comes from Cash, inventory space, patience, entries, and opportunities—not from a universal permission-to-play meter.
 
-## The seven-day Cash grant
+## The two-Game-Day Cash grant
 
 ### Confirmed rule
 
-The game grants the player Cash every **seven real days**.
-
-This cadence is separate from the three-hour Game Day. A player experiences 56 Game Days during one seven-day grant interval.
+The game makes a Cash grant available every **two Game Days (six real hours)**. The server sets the first deadline six hours after player creation and keeps the same cadence when a claim is late. The player claims it in the Room. At most one grant is available at a time, even if several windows have elapsed. The server records each payout only once.
 
 ### Purpose
 
@@ -61,7 +59,7 @@ It should reopen play without making successful dealing irrelevant.
 - It enters the watch economy directly.
 - It should be clearly presented as support from the game, not revenue from a sale.
 - Its amount must not erase the importance of profit.
-- Claim behavior and accumulation are still unresolved.
+- The timer and claim are shared by all devices signed in as the same player.
 
 ## Three-resource economy
 
@@ -82,7 +80,7 @@ Cash is received from:
 
 - Selling watches to dealers.
 - Selling watches through the player marketplace.
-- The seven-day game grant.
+- The two-Game-Day Cash grant.
 
 Cash should be legible as working capital. When it is tied up in watches or reserved for offers, the player has fewer available opportunities.
 
@@ -168,7 +166,7 @@ The MVP avoids hard career failure. A poor deal can reduce liquidity, but:
 - Reputation remains intact.
 - Opened locations remain accessible.
 - Owned watches can always be offered to dealers.
-- The seven-day Cash grant eventually adds new working capital.
+- The two-Game-Day Cash grant eventually adds new working capital.
 
 Recovery should take a player back to meaningful decisions, not remove the consequences of weak judgment immediately.
 
@@ -188,7 +186,7 @@ Timers should name their cadence explicitly. “Next Game Day” and “Next Cas
 ## Open tuning
 
 - Starting Cash and early price ladder.
-- Weekly grant amount, scaling, and accumulation.
+- Cash grant amount and scaling.
 - Which actions earn Gold through progress.
 - Gold price ladder for optional capacity and acceleration.
 - Cash thresholds and intermediate durations between the five-minute and twelve-hour bank-clearance endpoints.

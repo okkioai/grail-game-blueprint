@@ -19,7 +19,7 @@ An open question does not make the entire system unconfirmed.
 | Career presentation | Cities appear above challenge-based Badges as circular progress tracks | Geographic progress leads the page while achievements make specific play goals visible |
 | Time | One Game Day equals three real hours | Eight opportunity-refresh cycles occur per real day |
 | Player actions | No energy system or action limit | The market refreshes, but the game does not stop play |
-| Cash support | Game grants Cash every seven real days | Recovery is predictable and separate from Game Days |
+| Cash support | The server makes one Cash grant claimable every two Game Days (six real hours). Missed windows leave one grant available | Predictable recovery without duplicate payouts across devices |
 | Bank clearance | A completed sale increases Cash immediately; Available Cash increases after an amount-based wait from five minutes to twelve hours | Gold can accelerate access to earned proceeds without creating Cash |
 | Cash display | The global economy shows Cash and Available Cash only | Sale transactions and offers explain why part of Cash is unavailable without adding more balances |
 | Dealer stock | Up to five watches, rotating over time | Storefronts stay readable and refreshable |
@@ -64,10 +64,9 @@ An open question does not make the entire system unconfirmed.
 
 ### Cash grant
 
-- How large is the seven-day grant?
+- How large is the two-Game-Day grant?
 - Is the amount fixed or scaled by Reputation?
 - Must it be claimed?
-- Do missed grants accumulate?
 - Is there a maximum accumulation?
 
 **Why it matters:** Too much Cash makes profit irrelevant; too little fails to recover a stuck player.
@@ -77,7 +76,7 @@ An open question does not make the entire system unconfirmed.
 - Which Cash thresholds map to the clearance-time tiers?
 - What are the intermediate durations between five minutes and twelve hours?
 - Does every sale channel use the same curve?
-- Does the seven-day Cash grant become Available Cash immediately?
+- Does the two-Game-Day Cash grant become Available Cash immediately?
 - How much Gold clears a transfer?
 - Does the Gold cost depend on original duration, remaining duration, or a fixed tier?
 - Can more than one completed sale clear simultaneously?
@@ -193,7 +192,7 @@ For dealer selling:
 
 1. **Dealer transaction vertical slice** — fact sheet, buying negotiation, inventory, and dealer sale.
 2. **Negotiation tuning prototype** — rebuttal consequences, pressure meter, and patience curves.
-3. **Economy simulation** — Cash flow, dealer spreads, inventory lock-up, bank-clearance tiers, Gold costs, storefront quantities, and seven-day recovery.
+3. **Economy simulation** — Cash flow, dealer spreads, inventory lock-up, bank-clearance tiers, Gold costs, storefront quantities, and two-Game-Day recovery.
 4. **Auction prototype** — bid rhythm, NPC ceilings, and projected margin.
 5. **Marketplace service model** — matching, reservation, server-authoritative acceptance, and abuse cases.
 6. **Progression model** — Mission cadence, city-unlock timing, Reputation rewards, Gold rewards, and expansion timing.

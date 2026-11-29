@@ -202,7 +202,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 ## WF-12 — Progression and grants
 
-**Purpose:** Make career advancement legible through Cities and challenge-based Badges while retaining the separate seven-day Cash grant.
+**Purpose:** Make career advancement legible through Cities and challenge-based Badges while retaining the separate two-Game-Day Cash grant.
 
 **Required elements:**
 
