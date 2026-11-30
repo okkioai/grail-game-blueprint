@@ -221,7 +221,7 @@ The leaderboard shows place, player, career rank, and Reputation in descending R
 **Required elements:**
 
 - Current Reputation, career rank, and progress to the next 300-point threshold.
-- Edit controls for the public Marketplace name and profile photo.
+- A circular pencil beside the name, above Reputation, opens the editor for the public Marketplace name and profile photo.
 - Leaderboard link.
 - Cities above Badges.
 - A row of circular City progress indicators driven by story missions.
