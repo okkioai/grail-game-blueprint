@@ -65,7 +65,7 @@ Career shows the player’s public Marketplace name and profile photo, their ser
 
 Players advance one rank for every 300 Reputation. The first fifteen ranks in order are Street Hustler, Lookout, Runner, Pickpocket, Grifter, Fence, Wheelman, Bookie, Fixer, Enforcer, Racket Boss, Capo, Consigliere, Underboss, and Kingpin. Street Hustler starts at 0 and Kingpin starts at 4,200. Each additional 300 points advances to the next numbered Kingpin rank. Titles display career standing and carry no rewards or access restrictions.
 
-The Career leaderboard ranks active human players by server-recorded Reputation. Players with the same Reputation share a place. The leaderboard shows up to 25 players per page. Searching by Marketplace name filters the results and preserves each player’s overall place. Selecting a player opens their public Marketplace seller profile. Simulated sellers are excluded from the leaderboard.
+The Career leaderboard ranks active human players by server-recorded Reputation. Players with the same Reputation share a place. The leaderboard shows up to 25 players initially. See more adds up to 25 at a time beneath the results. Searching by Marketplace name filters the results and preserves each player’s overall place. Selecting a player opens their public Marketplace seller profile. Simulated sellers are excluded from the leaderboard.
 
 ## Career badges
 
