@@ -45,7 +45,7 @@ Scarcity comes from Cash, inventory space, patience, entries, and opportunitiesâ
 
 ### Confirmed rule
 
-The game makes a Cash grant available every **two Game Days (six real hours)**. The server sets the first deadline six hours after player creation and keeps the same cadence when a claim is late. The player claims it in the Room. At most one grant is available at a time, even if several windows have elapsed. The server records each payout only once.
+The game makes a Cash grant available every **two Game Days (six real hours)**. The server sets the first deadline six hours after player creation and keeps the same cadence when a claim is late. The player can claim it from the Room notice or from Career. Dismissing the notice does not change grant eligibility. At most one grant is available at a time, even if several windows have elapsed. The server records each payout only once.
 
 ### Purpose
 
