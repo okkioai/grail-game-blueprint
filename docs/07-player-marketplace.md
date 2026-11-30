@@ -40,10 +40,11 @@ The Offers tab manages existing offers. A buyer must select a watch before makin
 
 ## Seller flow
 
-1. The selected watch’s owner receives a notification with the watch and Cash amount.
-2. The owner reviews and accepts or ignores the offer.
-3. The first valid transaction for the watch wins. The watch transfers immediately, and the seller’s proceeds follow bank clearance rules.
-4. Any other active offers for that watch close and their reserved Cash is released.
+1. **Sell** shows every watch the player owns, with any existing buyer offers grouped under the targeted watch.
+2. The selected watch’s owner receives a notification with the watch and Cash amount.
+3. The owner explicitly accepts or ignores the offer. An offer that meets an asking price still requires seller acceptance.
+4. The first valid transaction for the watch wins. The watch transfers immediately, and the seller’s proceeds follow bank clearance rules.
+5. Any other active offers for that watch close and their reserved Cash is released.
 
 ## Automatic discoverability
 
@@ -53,7 +54,9 @@ Every player-owned watch is discoverable by default.
 
 Automatic discoverability does not necessarily mean that every owner is publicly identified or that every watch appears in a browseable global feed. The system can match privately and reveal only the information needed for the offer.
 
-Privacy, player identity, and whether an owner can temporarily exclude a watch remain implementation questions.
+Owners can hide an individual watch from Marketplace discovery to stop new offers. Hidden watches stay visible to their owner in Sell and can be made discoverable again. Existing offers are still available to review until resolved or expired.
+
+The owner may set or clear an optional asking price. The estimated market range is a reference, and the owner can ask for less. The asking price signals the owner’s preference to buyers.
 
 ## Cash reservation
 
@@ -145,11 +148,12 @@ Gold permanently unlocks more active offer slots. Gold never:
 
 ## Wireframe implications
 
-The marketplace needs at least three core views:
+The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
 2. **Active offers:** reserved Cash, match status, and management actions.
-3. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
+3. **Sell:** all owned watches, discoverability, optional asking price, and grouped buyer offers with an explicit accept action.
+4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
 Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted states must be designed deliberately.
 
@@ -157,7 +161,6 @@ Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted
 
 - Offer duration and cancellation timing.
 - Whether buyers can edit an offer.
-- Whether owners can hide a watch.
 - Number of permanent slots added per Gold purchase and the maximum capacity.
 - Gold cost for capacity.
 - Price bounds and abuse controls.

@@ -33,8 +33,8 @@ An open question does not make the entire system unconfirmed.
 | Dealer sourcing | From Sell, a dealer may request a model and quote a maximum Cash price for the next two Game Days | The player can identify an exit, source across channels, and attempt an arbitrage deal before demand expires |
 | Auction outcomes | Live bidding ends on **Watch lost** or the acquisition celebration | The player sees the result as soon as the auction resolves |
 | Auction allowance | Two free entries per Game Day | Gold sells additional opportunity after a usable free allowance |
-| Marketplace supply | Owned watches are automatically discoverable | Buyers create demand; sellers need not maintain listings |
-| Marketplace trade | Buyer posts a Cash offer on one selected watch instance and its owner is notified | The first valid transaction transfers that exact watch |
+| Marketplace supply | Sell shows every owned watch. Watches are discoverable by default, and sellers can hide each watch or set an optional asking price | Buyers create demand and sellers can manage availability and signal a price |
+| Marketplace trade | Buyer posts a Cash offer on one selected watch instance and its owner is notified | The seller explicitly accepts every sale, including offers at the asking price. The first valid acceptance transfers that exact watch |
 | Marketplace offer entry | Buyers select a watch in Browse and open its dedicated offer screen from the watch details | The Offers tab manages existing offers |
 | Offer capacity | Three active slots initially; Gold permanently adds more | Paid capacity expands parallel demand, not watch purchasing power |
 | Starting inventory | Six watch slots | Ownership has a clear opportunity cost |
@@ -145,7 +145,6 @@ For dealer selling:
 - How long does an offer remain active?
 - When may a buyer cancel or edit it?
 - When is reserved Cash released?
-- Can an owner hide a watch from matching?
 - What price bounds prevent extreme offers?
 - Are there marketplace fees?
 - How are spam, collusion, and self-dealing detected?

@@ -135,6 +135,14 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **States:** Preview, active bidding, leading, outbid, thin-margin warning, win, drop-out, no free entries, and insufficient Cash.
 
+## Marketplace Sell
+
+**Purpose:** Review every owned watch, manage its visibility and asking price, and respond to buyer offers.
+
+**Required information:** Watch, estimated market range, visibility, optional asking price, and buyer offers grouped under the watch.
+
+**States:** Open to offers, hidden from Market, no offers, and offer ready for explicit seller acceptance.
+
 ## WF-08 — Marketplace offer creation
 
 **Purpose:** Make a Cash offer on one watch instance selected in Marketplace Browse using its dedicated offer screen.
