@@ -139,7 +139,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **Purpose:** Review every owned watch, manage its visibility and asking price, and respond to buyer offers.
 
-**Required information:** Watch, estimated market range, visibility, optional asking price, and buyer offers grouped under the watch.
+**Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar.
 
 **States:** Open to offers, hidden from Market, no offers, and offer ready for explicit seller acceptance.
 

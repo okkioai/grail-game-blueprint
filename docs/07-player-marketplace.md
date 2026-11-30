@@ -6,7 +6,7 @@
 
 The peer-to-peer marketplace is **offer driven**.
 
-Player-owned watches are automatically discoverable. Owners do not have to create individual listings before a buyer can select a watch in Browse.
+The server maintains one shared Marketplace. Each owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner.
 
@@ -52,11 +52,11 @@ The Offers tab manages existing offers. A buyer must select a watch before makin
 
 Every player-owned watch is discoverable by default.
 
-Automatic discoverability does not necessarily mean that every owner is publicly identified or that every watch appears in a browseable global feed. The system can match privately and reveal only the information needed for the offer.
+Browse draws from the shared server inventory and excludes the viewer’s own watches. The Marketplace displays only the seller’s public handle and avatar.
 
 Owners can hide an individual watch from Marketplace discovery to stop new offers. Hidden watches stay visible to their owner in Sell and can be made discoverable again. Existing offers are still available to review until resolved or expired.
 
-The owner may set or clear an optional asking price. The estimated market range is a reference, and the owner can ask for less. The asking price signals the owner’s preference to buyers.
+On acquisition the server sets the asking price to the watch's estimated market value. This price stays fixed until the owner edits it. Hiding or relisting a watch preserves its price. The asking price signals the owner’s preference to buyers.
 
 ## Cash reservation
 
@@ -152,7 +152,7 @@ The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
 2. **Active offers:** reserved Cash, match status, and management actions.
-3. **Sell:** all owned watches, discoverability, optional asking price, and grouped buyer offers with an explicit accept action.
+3. **Sell:** all owned watches, discoverability, editable asking price, and grouped buyer offers with an explicit accept action.
 4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
 Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted states must be designed deliberately.
