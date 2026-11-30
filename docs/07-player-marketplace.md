@@ -54,11 +54,15 @@ Every eligible player-owned watch is discoverable by default.
 
 Watches supplied as specific story instances stay out of the player marketplace. This includes Fresh Mike’s starter gift, Mike’s mission-only dealer offer, and the mission-only auction lot. These watches stay in Watch Box and can still be sold to dealers. Ordinary copies of the same models remain eligible, including watches acquired through normal stock or Marketplace Browse to satisfy a mission objective. Existing pending marketplace offers for excluded watches close and release reserved Cash.
 
-Browse draws from the shared server inventory and excludes the viewer’s own watches. The Marketplace displays only the seller’s public handle and avatar. Browse shows the first 20 matching watches and adds up to 20 more with each **See more** action. Returning from a listing restores the search, loaded results, and scroll position.
+Browse draws from the shared server inventory and excludes the viewer’s own watches. Browse displays the seller’s public name, and the listing detail shows their public avatar. Browse shows the first 20 matching watches and adds up to 20 more with each **See more** action. Returning from a listing restores the search, loaded results, and scroll position.
 
 Owners can hide an individual watch from Marketplace discovery to stop new offers. Hidden watches stay visible to their owner in Sell and can be made discoverable again. Existing offers are still available to review until resolved or expired.
 
 On acquisition the server sets the asking price to the watch's estimated market value. This price stays fixed until the owner edits it. Hiding or relisting a watch preserves its price. The asking price signals the owner’s preference to buyers.
+
+## Public seller profiles
+
+Selecting a seller’s name in Browse or on a listing opens their public profile. A human seller’s Marketplace name and avatar, Reputation, career rank, earned badges, and currently discoverable watches appear on that page. The Career leaderboard links to these same profiles. Simulated profiles show their listings and identify themselves as simulated sellers. Hidden, sold, and mission-only watches stay private.
 
 ## Cash reservation
 

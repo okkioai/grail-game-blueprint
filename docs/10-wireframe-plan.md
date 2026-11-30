@@ -143,6 +143,12 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **States:** Open to offers, hidden from Market, no offers, and offer ready for explicit seller acceptance.
 
+## Public seller and leaderboard
+
+A seller profile shows the public avatar and name, career rank and Reputation, discoverable watch cards, and earned badges. Each watch card opens the existing listing flow. Their seller profile is reachable from Browse, listing details, and the Career leaderboard.
+
+The leaderboard shows place, player, career rank, and Reputation in descending Reputation order. Players with equal Reputation share a place. Selecting a row opens that player’s seller profile.
+
 ## WF-08 — Marketplace offer creation
 
 **Purpose:** Make a Cash offer on one watch instance selected in Marketplace Browse using its dedicated offer screen.
@@ -214,7 +220,9 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **Required elements:**
 
-- Current Reputation.
+- Current Reputation, career rank, and progress to the next 300-point threshold.
+- Edit controls for the public Marketplace name and profile photo.
+- Leaderboard link.
 - Cities above Badges.
 - A row of circular City progress indicators driven by story missions.
 - Automatic permanent city access when its required story mission is completed.

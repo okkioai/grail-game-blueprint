@@ -59,6 +59,14 @@ Rewards should favor meaningful outcomes over repetitive button presses. Simply 
 - It does not decline after a weak deal.
 - It does not block return travel to an opened location.
 
+## Career ranks and leaderboard
+
+Career shows the player’s public Marketplace name and profile photo, their server-recorded Reputation, their current title, and progress to the next title. Players edit their public name and photo in Career.
+
+Players advance one rank for every 300 Reputation. The first fifteen ranks in order are Street Hustler, Lookout, Runner, Pickpocket, Grifter, Fence, Wheelman, Bookie, Fixer, Enforcer, Racket Boss, Capo, Consigliere, Underboss, and Kingpin. Street Hustler starts at 0 and Kingpin starts at 4,200. Each additional 300 points advances to the next numbered Kingpin rank. Titles display career standing and carry no rewards or access restrictions.
+
+The Career leaderboard ranks active human players by server-recorded Reputation. Players with the same Reputation share a place. Selecting a player opens their public Marketplace seller profile. Simulated sellers are excluded from the leaderboard.
+
 ## Career badges
 
 The Career page separates progression into **Cities** and **Badges**. Cities show the player's commercial reach. Badges are challenge-based achievements for meaningful actions such as completing a first deal, selling a watch, landing strong rebuttals, winning an auction, completing a marketplace trade, and discovering models.
