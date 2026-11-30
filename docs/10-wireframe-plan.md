@@ -147,7 +147,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 A seller profile shows the public avatar and name, career rank and Reputation, discoverable watch cards, and earned badges. Each watch card opens the existing listing flow. Their seller profile is reachable from Browse, listing details, and the Career leaderboard.
 
-The leaderboard shows place, player, career rank, and Reputation in descending Reputation order. Players with equal Reputation share a place. Selecting a row opens that player’s seller profile.
+The leaderboard shows place, player, career rank, and Reputation in descending Reputation order. Players with equal Reputation share a place. A name search and Previous and Next buttons sit above the results. Searching returns to page one and keeps each match’s overall place. Selecting a row opens that player’s seller profile.
 
 ## WF-08 — Marketplace offer creation
 
