@@ -6,7 +6,7 @@
 
 The peer-to-peer marketplace is **offer driven**.
 
-The server maintains one shared Marketplace. The server also maintains shared supply from clearly labeled simulated sellers. Simulated sellers respond to offers through the server. Each owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
+The server maintains one shared Marketplace. The server also maintains shared supply from clearly labeled simulated sellers. Simulated sellers respond to offers through the server. Each eligible owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own eligible watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner.
 
@@ -18,7 +18,7 @@ This supports the dealer fantasy:
 
 - Buyers can hunt for a specific watch.
 - Owners can receive unexpected opportunities.
-- Every watch remains potentially liquid without constant listing management.
+- Eligible watches remain potentially liquid without constant listing management.
 - The market feels connected even with a focused launch catalog.
 
 ## Offer target
@@ -40,7 +40,7 @@ The Offers tab manages existing offers. A buyer must select a watch before makin
 
 ## Seller flow
 
-1. **Sell** shows every watch the player owns, with any existing buyer offers grouped under the targeted watch.
+1. **Sell** shows every eligible watch the player owns, with any existing buyer offers grouped under the targeted watch.
 2. The selected watch’s owner receives a notification with the watch and Cash amount.
 3. The owner explicitly accepts or ignores the offer. An offer that meets an asking price still requires seller acceptance.
 4. The first valid transaction for the watch wins. The watch transfers immediately, and the seller’s proceeds follow bank clearance rules.
@@ -50,7 +50,9 @@ The Offers tab manages existing offers. A buyer must select a watch before makin
 
 ### Confirmed rule
 
-Every player-owned watch is discoverable by default.
+Every eligible player-owned watch is discoverable by default.
+
+Watches supplied as specific story instances stay out of the player marketplace. This includes Fresh Mike’s starter gift, Mike’s mission-only dealer offer, and the mission-only auction lot. These watches stay in Watch Box and can still be sold to dealers. Ordinary copies of the same models remain eligible, including watches acquired through normal stock or Marketplace Browse to satisfy a mission objective. Existing pending marketplace offers for excluded watches close and release reserved Cash.
 
 Browse draws from the shared server inventory and excludes the viewer’s own watches. The Marketplace displays only the seller’s public handle and avatar.
 
@@ -152,7 +154,7 @@ The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
 2. **Active offers:** reserved Cash, match status, and management actions.
-3. **Sell:** all owned watches, discoverability, editable asking price, and grouped buyer offers with an explicit accept action.
+3. **Sell:** all eligible owned watches, discoverability, editable asking price, and grouped buyer offers with an explicit accept action.
 4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
 Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted states must be designed deliberately.

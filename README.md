@@ -70,7 +70,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - Two auction entries are free each Game Day; additional entries cost Gold.
 - Gold can permanently purchase more watch space and more marketplace offer capacity.
 - The Gold storefront launches with fixed packages from $1.99 to $49.99; package quantities remain an economy-tuning decision.
-- All player-owned watches are automatically discoverable in the marketplace.
+- Player-owned watches are automatically discoverable in the marketplace, except for specific instances supplied by story missions.
 - Buyers post model-specific Cash offers; matching owners receive notifications.
 - The player begins with six watch slots and three active marketplace offer slots.
 - The MVP targets roughly six to ten recognizable watch families.

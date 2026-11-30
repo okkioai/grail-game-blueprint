@@ -137,7 +137,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 ## Marketplace Sell
 
-**Purpose:** Review every owned watch, manage its visibility and asking price, and respond to buyer offers.
+**Purpose:** Review every owned watch eligible for the player marketplace, manage its visibility and asking price, and respond to buyer offers.
 
 **Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar.
 

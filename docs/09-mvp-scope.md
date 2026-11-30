@@ -52,7 +52,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 
 ### Player marketplace
 
-- Automatic discoverability of owned watches.
+- Automatic discoverability of owned watches eligible for the player marketplace. Story-specific instances are excluded.
 - Model/family-specific buyer offers.
 - Condition, completeness, and major-configuration criteria.
 - Matching-owner notifications.
