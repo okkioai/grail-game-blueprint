@@ -6,7 +6,7 @@
 
 The peer-to-peer marketplace is **offer driven**.
 
-The server maintains one shared Marketplace. Each owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
+The server maintains one shared Marketplace. The server also maintains shared supply from clearly labeled simulated sellers. Simulated sellers respond to offers through the server. Each owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner.
 
