@@ -54,7 +54,7 @@ Every eligible player-owned watch is discoverable by default.
 
 Watches supplied as specific story instances stay out of the player marketplace. This includes Fresh Mike’s starter gift, Mike’s mission-only dealer offer, and the mission-only auction lot. These watches stay in Watch Box and can still be sold to dealers. Ordinary copies of the same models remain eligible, including watches acquired through normal stock or Marketplace Browse to satisfy a mission objective. Existing pending marketplace offers for excluded watches close and release reserved Cash.
 
-Browse draws from the shared server inventory and excludes the viewer’s own watches. The Marketplace displays only the seller’s public handle and avatar.
+Browse draws from the shared server inventory and excludes the viewer’s own watches. The Marketplace displays only the seller’s public handle and avatar. Browse shows the first 20 matching watches and adds up to 20 more with each **See more** action. Returning from a listing restores the search, loaded results, and scroll position.
 
 Owners can hide an individual watch from Marketplace discovery to stop new offers. Hidden watches stay visible to their owner in Sell and can be made discoverable again. Existing offers are still available to review until resolved or expired.
 
