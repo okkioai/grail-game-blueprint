@@ -34,7 +34,8 @@ Each offer identifies one selected watch instance and a Cash amount. The selecte
 5. Review the number of active offer slots and the reserved-Cash rule.
 6. Post the offer.
 7. Cash becomes reserved while the offer remains active.
-8. Wait for the selected watch’s owner to accept, or manage the offer under the final cancellation rules.
+8. Wait for the selected watch’s owner to accept or send a counteroffer, or manage the offer under the cancellation rules.
+9. If a counteroffer arrives, review the seller’s price and message in **Offers**. Explicitly accept the revised price to buy the watch, or decline and release the original reservation.
 
 The Offers tab manages existing offers. A buyer must select a watch before making an offer. Only the selected watch can fulfill the offer.
 
@@ -42,9 +43,10 @@ The Offers tab manages existing offers. A buyer must select a watch before makin
 
 1. **Sell** shows every eligible watch the player owns, with any existing buyer offers grouped under the targeted watch.
 2. The selected watch’s owner receives a notification with the watch and Cash amount.
-3. The owner explicitly accepts or ignores the offer. An offer that meets an asking price still requires seller acceptance.
-4. The first valid transaction for the watch wins. The watch transfers immediately, and the seller’s proceeds follow bank clearance rules.
-5. Any other active offers for that watch close and their reserved Cash is released.
+3. The owner explicitly accepts the offer, sends one counteroffer with a Cash price and a short private message, or leaves the offer unanswered. An offer that meets an asking price still requires seller consent.
+4. A counteroffer records seller consent at the revised price and replaces acceptance of the original price for that offer. The buyer receives a notification. The counteroffer uses the original expiry, and the asking price on the listing stays unchanged.
+5. The first valid transaction for the watch wins. The watch transfers immediately, and the seller’s proceeds follow bank clearance rules.
+6. Any other active offers for that watch close and their reserved Cash is released.
 
 ## Automatic discoverability
 
@@ -64,7 +66,7 @@ On acquisition the server sets the asking price to the watch's estimated market 
 
 When an offer is posted, its full Cash value is reserved. That commitment reduces Available Cash and cannot be used to buy another watch or fund another offer.
 
-Reservation prevents a buyer from posting more commitments than they can honor. Reserved Cash reduces other buying power while the offer is active.
+Reservation prevents a buyer from posting more commitments than they can honor. Reserved Cash reduces other buying power while the offer is active. A seller counteroffer keeps the original reservation and slot. On buyer acceptance, the server checks that the original reservation plus Available Cash covers the revised price, then settles at the revised price. Declining or expiring releases the original reservation.
 
 The global interface shows only Cash and Available Cash. Cash remains the total; Available Cash falls when an offer reserves funds. Each active offer shows its own committed amount so the player can understand the difference without introducing a third balance.
 
@@ -89,7 +91,7 @@ The system should revalidate:
 - The watch state still matches the criteria.
 - The buyer's Cash remains reserved.
 - The offer is still active.
-- The accepting owner is the first valid acceptance.
+- This is the first valid acceptance. The owner can accept an original buyer offer, and only the buyer can accept their seller’s counteroffer.
 
 This prevents double sales and stale notifications.
 
@@ -153,9 +155,9 @@ Gold permanently unlocks more active offer slots. Gold never:
 The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
-2. **Active offers:** reserved Cash, match status, and management actions.
-3. **Sell:** all eligible owned watches, discoverability, editable asking price, and grouped buyer offers with an explicit accept action.
-4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
+2. **Active offers:** reserved Cash, match status, management actions, and any seller counteroffer with its price, message, and accept or decline actions.
+3. **Sell:** all eligible owned watches, discoverability, editable asking price, and grouped buyer offers with actions to accept or send a counteroffer.
+4. **Seller notification:** targeted watch, offer value, and access to the offer actions in Sell.
 
 Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted states must be designed deliberately.
 

@@ -141,7 +141,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar.
 
-**States:** Open to offers, hidden from Market, no offers, and offer ready for explicit seller acceptance.
+**States:** Open to offers, hidden from Market, no offers, offer ready for acceptance or counteroffer, and counteroffer sent awaiting the buyer.
 
 ## WF-08 — Marketplace offer creation
 
@@ -165,6 +165,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 - Offer criteria.
 - Cash reserved per offer.
+- Seller counteroffer price and short message, with explicit accept and decline actions.
 - Match/activity state.
 - Duration or expiry.
 - Management action under final cancellation rules.
@@ -173,7 +174,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 ## WF-10 — Seller offer notification
 
-**Purpose:** Let an owner understand and accept a matching offer quickly.
+**Purpose:** Let an owner understand a matching offer and go directly to accepting or countering it.
 
 **Required elements:**
 

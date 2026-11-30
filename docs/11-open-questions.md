@@ -34,7 +34,8 @@ An open question does not make the entire system unconfirmed.
 | Auction outcomes | Live bidding ends on **Watch lost** or the acquisition celebration | The player sees the result as soon as the auction resolves |
 | Auction allowance | Two free entries per Game Day | Gold sells additional opportunity after a usable free allowance |
 | Marketplace supply | Sell shows every eligible owned watch. Mission-issued instances are excluded from the player marketplace and remain available for dealer sales. Shared server Browse shows other players’ discoverable watches and public seller handles and avatars. The server seeds the asking price on acquisition, and sellers can edit the price or hide the watch | Buyers create demand and sellers can manage availability and signal a price |
-| Marketplace trade | Buyer posts a Cash offer on one selected watch instance and its owner is notified | The seller explicitly accepts every sale, including offers at the asking price. The first valid acceptance transfers that exact watch |
+| Marketplace trade | Buyer posts a Cash offer on one selected watch instance and its owner is notified | The seller consents by accepting the buyer’s offer or sending a counteroffer. The first valid acceptance transfers that exact watch |
+| Marketplace counteroffers | A seller can reply once with a Cash price and a short private message within the original expiry | The original Cash stays reserved. Only the buyer can accept the revised price, subject to Cash and Watch Box checks. Declining releases the reservation |
 | Marketplace offer entry | Buyers select a watch in Browse and open its dedicated offer screen from the watch details | The Offers tab manages existing offers |
 | Offer capacity | Three active slots initially; Gold permanently adds more | Paid capacity expands parallel demand, not watch purchasing power |
 | Starting inventory | Six watch slots | Ownership has a clear opportunity cost |
