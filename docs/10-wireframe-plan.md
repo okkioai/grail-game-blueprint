@@ -28,7 +28,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 - Cash, Available Cash, Gold, and the game clock in the persistent top bar.
 - Every current event in reverse chronological order as a large activity card.
-- Dismiss individual feed cards by swiping horizontally or using their dismiss button.
+- Dismiss individual feed cards and completed-mission cards by swiping horizontally or using their dismiss button. Dismissing a completed-mission card preserves the recorded mission completion.
 - Event time without exposing real-world clock time.
 - Persistent bottom navigation to Room, Watch Box, Market, Streets, and Career.
 - Gold-store entry from the Gold balance.
