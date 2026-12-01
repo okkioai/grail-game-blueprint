@@ -16,6 +16,7 @@ An open question does not make the entire system unconfirmed.
 | Reputation | Permanent and never decreases in the MVP | Poor deals cost liquidity, not career progress |
 | Story missions | Every player advances through the same ordered, versioned mission sequence; one mission is always active, creation/reset starts Mission 1, and authoritative game events atomically activate the next released mission | Story progress is persistent, cannot be skipped or completed twice, and never leaves the player without authored direction |
 | Locations | Story missions unlock cities permanently; Gold and Reputation do not open core cities directly | Geographic reach follows the authored narrative while Gold remains optional capacity and acceleration |
+| Public player nickname | Career, Marketplace, and the leaderboard use a single nickname: the player’s chosen Grail nickname, their Game Center nickname if available, or Guest. | Existing and new players follow the same rule. Generated collector names are retired. |
 | Career presentation | Cities appear above challenge-based Badges as circular progress tracks | Geographic progress leads the page while achievements make specific play goals visible |
 | Time | One Game Day equals three real hours | Eight opportunity-refresh cycles occur per real day |
 | Player actions | No energy system or action limit | The market refreshes, but the game does not stop play |
