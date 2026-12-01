@@ -30,7 +30,7 @@ Each offer identifies one selected watch instance and a Cash amount. The selecte
 1. Open **Browse** in the Marketplace and select a watch.
 2. Open the selected watch’s details and choose **Make an offer** to open that listing’s dedicated offer screen.
 3. Review the model or family, condition, completeness, and configuration taken from that watch.
-4. Enter the Cash offer.
+4. Enter the Cash offer and, optionally, a short message to the seller.
 5. Review the number of active offer slots and the reserved-Cash rule.
 6. Post the offer.
 7. Cash becomes reserved while the offer remains active.
@@ -153,7 +153,7 @@ Gold permanently unlocks more active offer slots. Gold never:
 The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
-2. **Offers:** one list for buying and selling, with direction and watch filters and management actions for both directions. Each buying offer shows its own Cash commitment. The offer creation screen shows slot usage and explains the Cash reservation.
+2. **Offers:** one list for buying and selling, with direction and watch filters and management actions for both directions. Each buying offer shows its own Cash commitment. Both parties can see the buyer's message on the offer. The offer creation screen shows slot usage and explains the Cash reservation.
 3. **Sell:** all eligible owned watches, discoverability, and editable asking prices.
 4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
