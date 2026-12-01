@@ -6,7 +6,7 @@
 
 The peer-to-peer marketplace is **offer driven**.
 
-The server maintains one shared Marketplace. The server also maintains shared supply from clearly labeled simulated sellers. Simulated sellers respond to offers through the server. Each eligible owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own eligible watches only in Sell. Career, Marketplace, and the leaderboard show the same public nickname. A player’s chosen Grail nickname takes precedence, followed by their Game Center nickname when available. Players without either are shown as Guest. Public profiles also show an avatar. Account identifiers remain private.
+The server maintains one shared Marketplace. The server also maintains shared supply from clearly labeled simulated sellers. Simulated sellers respond to offers through the server. Each eligible owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own eligible watches only in Sell. Career, Marketplace, and the leaderboard show the same public nickname. Players with a Game Center nickname use it as their display name and change it in Game Center. Everyone else starts with a persistent randomly generated adjective-and-noun nickname, such as Blazing Horse, and can change it in Grail. Custom nicknames accept spaces and preserve capitalization. Public profiles also show an avatar. Account identifiers remain private.
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner.
 
