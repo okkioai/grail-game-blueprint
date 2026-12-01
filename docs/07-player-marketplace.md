@@ -70,7 +70,7 @@ The global interface shows only Cash and Available Cash. Cash remains the total;
 
 ## Player messages
 
-**Messages** opens from Career. Each pair of players shares one private conversation, which either can start from the other's public profile or an offer. Messages can continue independently of any offer.
+**Messages** opens from the prominent entry just below the Room banner. Each pair of players shares one private conversation, which either can start from the other's public profile or an offer. Messages can continue independently of any offer.
 
 The conversation timeline shows compact, clickable offer and counteroffer cards with the exact watch thumbnail, name, and price. Tapping opens a larger watch image and deal details. Player messages appear as separate chat bubbles in the conversation. The latest active proposal can be accepted or countered by its recipient directly from its card. A buyer’s counter replaces the current Cash commitment atomically, keeps the original expiry, and preserves both proposals in the conversation. Tapping an incoming message or offer push opens the related conversation. Offer alerts open Offers when the counterparty cannot chat. Closing an offer leaves its record in the conversation and does not close the chat.
 
