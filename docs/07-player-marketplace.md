@@ -74,7 +74,7 @@ The global interface shows only Cash and Available Cash. Cash remains the total;
 
 The conversation timeline shows compact offer and counteroffer cards with the exact watch thumbnail, name, and price. The recipient uses Accept in the card or opens the counteroffer price field directly inside it. Player messages appear as separate chat bubbles in the conversation. The latest active proposal can be accepted or countered by its recipient directly from its card. A buyer’s counter replaces the current Cash commitment atomically, keeps the original expiry, and preserves both proposals in the conversation. Tapping an incoming message or offer push opens the related conversation. Offer alerts open Offers when the counterparty cannot chat. Closing an offer leaves its record in the conversation and does not close the chat.
 
-Players can block and report conversations. The server limits first contacts and restricts message access to the two participants.
+The inbox shows unread message counts by conversation. A player's profile opens message settings for blocking the player or reporting a received message. The server limits first contacts and restricts message access to the two participants.
 
 ## Offer capacity
 
