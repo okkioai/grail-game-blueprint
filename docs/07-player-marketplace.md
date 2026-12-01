@@ -72,7 +72,7 @@ The global interface shows only Cash and Available Cash. Cash remains the total;
 
 **Messages** opens from Career. Each pair of players shares one private conversation, which either can start from the other's public profile or an offer. Messages can continue independently of any offer.
 
-The conversation timeline shows offers and counteroffers for the exact watch instance alongside messages. Transaction actions remain explicit in Offers. Closing an offer leaves its record in the conversation and does not close the chat.
+The conversation timeline shows clickable offer and counteroffer cards alongside messages. Each card opens a preview with the exact watch image, deal details, and any attached note. Deal actions remain explicit in Offers. Tapping an incoming message or offer push opens the related conversation. Offer alerts open Offers when the counterparty cannot chat. Closing an offer leaves its record in the conversation and does not close the chat.
 
 Players can block and report conversations. The server limits first contacts and restricts message access to the two participants.
 

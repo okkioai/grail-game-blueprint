@@ -38,6 +38,7 @@ An open question does not make the entire system unconfirmed.
 | Marketplace offer entry | Buyers select a watch in Browse and open its dedicated offer screen from the watch details | Offers is one list for existing buying and selling offers, filterable by direction and watch instance. Sell manages watch visibility and asking prices |
 | Marketplace offer message | Buyers may include a short message when they post an offer. The buyer and seller can read it on the offer | Keep any context for the price with the offer |
 | Player messages | Career links to a private inbox. An offer or a player profile can open the same conversation, and deals are shown in its timeline. Players can chat independently of an active offer and can block or report the other participant | Keep negotiation context with the two people while Offers stays the place to manage transactions |
+| Conversation notifications and offer previews | Message and offer alerts open the relevant conversation. Tap a deal card to see the exact watch image and deal details | Players can find the conversation quickly and keep the inline cards compact |
 | Offer capacity | Three active slots initially; Gold permanently adds more | Paid capacity expands parallel demand, not watch purchasing power |
 | Starting inventory | Six watch slots | Ownership has a clear opportunity cost |
 | Starting watch | Every new player begins with a Saito Terrapin gifted by Fresh Mike; it is the sole starter catalog reference | Mission 1 teaches dealer selling with this exact instance before later watches enter the loop |
