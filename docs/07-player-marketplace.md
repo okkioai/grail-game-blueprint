@@ -153,7 +153,7 @@ Gold permanently unlocks more active offer slots. Gold never:
 The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
-2. **Offers:** one list for buying and selling, with direction and watch filters, reserved Cash and capacity for buying, and management actions for both directions.
+2. **Offers:** one list for buying and selling, with direction and watch filters and management actions for both directions. Each buying offer shows its own Cash commitment. The offer creation screen shows slot usage and explains the Cash reservation.
 3. **Sell:** all eligible owned watches, discoverability, and editable asking prices.
 4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
