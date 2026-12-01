@@ -30,7 +30,7 @@ Each offer identifies one selected watch instance and a Cash amount. The selecte
 1. Open **Browse** in the Marketplace and select a watch.
 2. Open the selected watch’s details and choose **Make an offer** to open that listing’s dedicated offer screen.
 3. Review the model or family, condition, completeness, and configuration taken from that watch.
-4. Enter the Cash offer and, optionally, a short message to the seller.
+4. Enter the Cash offer. Use the conversation to send messages to the seller.
 5. Review the number of active offer slots and the reserved-Cash rule.
 6. Post the offer.
 7. Cash becomes reserved while the offer remains active.
@@ -72,7 +72,7 @@ The global interface shows only Cash and Available Cash. Cash remains the total;
 
 **Messages** opens from Career. Each pair of players shares one private conversation, which either can start from the other's public profile or an offer. Messages can continue independently of any offer.
 
-The conversation timeline shows compact, clickable offer and counteroffer cards with the exact watch thumbnail, name, and price. Tapping opens a larger watch image, deal details, and any attached note. The latest active proposal can be accepted or countered by its recipient directly from its card. A buyer’s counter replaces the current Cash commitment atomically, keeps the original expiry, and preserves both proposals in the conversation. Tapping an incoming message or offer push opens the related conversation. Offer alerts open Offers when the counterparty cannot chat. Closing an offer leaves its record in the conversation and does not close the chat.
+The conversation timeline shows compact, clickable offer and counteroffer cards with the exact watch thumbnail, name, and price. Tapping opens a larger watch image and deal details. Player messages appear as separate chat bubbles in the conversation. The latest active proposal can be accepted or countered by its recipient directly from its card. A buyer’s counter replaces the current Cash commitment atomically, keeps the original expiry, and preserves both proposals in the conversation. Tapping an incoming message or offer push opens the related conversation. Offer alerts open Offers when the counterparty cannot chat. Closing an offer leaves its record in the conversation and does not close the chat.
 
 Players can block and report conversations. The server limits first contacts and restricts message access to the two participants.
 
@@ -161,7 +161,7 @@ Gold permanently unlocks more active offer slots. Gold never:
 The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
-2. **Offers:** one list for buying and selling, with direction and watch filters and management actions for both directions. Each buying offer shows its own Cash commitment. Both parties can see the buyer's message on the offer. The offer creation screen shows slot usage and explains the Cash reservation.
+2. **Offers:** one list for buying and selling, with direction and watch filters and management actions for both directions. Each buying offer shows its own Cash commitment. Messages appear as separate chat bubbles. The offer creation screen shows slot usage and explains the Cash reservation.
 3. **Sell:** all eligible owned watches, discoverability, and editable asking prices.
 4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
