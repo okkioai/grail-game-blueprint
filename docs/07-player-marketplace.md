@@ -70,7 +70,7 @@ The global interface shows only Cash and Available Cash. Cash remains the total;
 
 ## Player messages
 
-**Messages** opens from an icon in the Room's top-left navigation slot. A yellow dot appears on the icon while any player conversation has unread messages. Each pair of players shares one private conversation, which either can start from the other's public profile or an offer. Messages can continue independently of any offer.
+**Messages** opens from an icon in the Room's top-left navigation slot. A yellow dot appears on the icon while any player conversation has unread messages. Each pair of players shares one private conversation, which either can start from the other's public profile or an offer. Messages can continue independently of any offer. Pressing and holding a chat message opens an emoji picker. Each participant can add one reaction per message, replace it, or remove it. Both participants can see the reactions on the message.
 
 The conversation timeline shows compact offer and counteroffer cards with the exact watch thumbnail, name, and price. The recipient uses Accept in the card or opens the counteroffer price field directly inside it. Player messages appear as separate chat bubbles in the conversation. The latest active proposal can be accepted or countered by its recipient directly from its card. A buyer’s counter replaces the current Cash commitment atomically, keeps the original expiry, and preserves both proposals in the conversation. Tapping an incoming message or offer push opens the related conversation. Offer alerts open Offers when the counterparty cannot chat. Closing an offer leaves its record in the conversation and does not close the chat.
 
