@@ -36,11 +36,11 @@ Each offer identifies one selected watch instance and a Cash amount. The selecte
 7. Cash becomes reserved while the offer remains active.
 8. Wait for the selected watch’s owner to accept, or manage the offer under the final cancellation rules.
 
-The Offers tab manages existing offers. A buyer must select a watch before making an offer. Only the selected watch can fulfill the offer.
+The Offers tab is the single place to review and manage sent and received offers in one list, newest first. It opens with both directions visible. Players can filter by Buying, Selling, or a specific watch instance. A buyer must select a watch before making an offer. Only the selected watch can fulfill the offer.
 
 ## Seller flow
 
-1. **Sell** shows every eligible watch the player owns, with any existing buyer offers grouped under the targeted watch.
+1. **Sell** shows every eligible watch the player owns and provides visibility and asking-price controls. Review received offers in **Offers**, where the Selling and specific-watch filters narrow the list.
 2. The selected watch’s owner receives a notification with the watch and Cash amount.
 3. The owner explicitly accepts or ignores the offer. An offer that meets an asking price still requires seller acceptance.
 4. The first valid transaction for the watch wins. The watch transfers immediately, and the seller’s proceeds follow bank clearance rules.
@@ -153,8 +153,8 @@ Gold permanently unlocks more active offer slots. Gold never:
 The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
-2. **Active offers:** reserved Cash, match status, and management actions.
-3. **Sell:** all eligible owned watches, discoverability, editable asking price, and grouped buyer offers with an explicit accept action.
+2. **Offers:** one list for buying and selling, with direction and watch filters, reserved Cash and capacity for buying, and management actions for both directions.
+3. **Sell:** all eligible owned watches, discoverability, and editable asking prices.
 4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
 Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted states must be designed deliberately.
