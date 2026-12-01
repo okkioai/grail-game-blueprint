@@ -68,6 +68,14 @@ Reservation prevents a buyer from posting more commitments than they can honor. 
 
 The global interface shows only Cash and Available Cash. Cash remains the total; Available Cash falls when an offer reserves funds. Each active offer shows its own committed amount so the player can understand the difference without introducing a third balance.
 
+## Player messages
+
+**Messages** opens from Career. Each pair of players shares one private conversation, which either can start from the other's public profile or an offer. Messages can continue independently of any offer.
+
+The conversation timeline shows offers and counteroffers for the exact watch instance alongside messages. Transaction actions remain explicit in Offers. Closing an offer leaves its record in the conversation and does not close the chat.
+
+Players can block and report conversations. The server limits first contacts and restricts message access to the two participants.
+
 ## Offer capacity
 
 ### Confirmed rule
