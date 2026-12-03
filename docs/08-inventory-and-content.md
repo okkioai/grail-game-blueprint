@@ -133,7 +133,7 @@ Facts connect authored content to mechanics. A fact may:
 - Affect dealer specialty.
 - Determine marketplace matching.
 
-Every fact used in a dealer-sale case must be visible before the player chooses a response.
+The fact sheet shows the known commercial facts before the player decides whether to haggle.
 
 ### Fact-writing guidelines
 

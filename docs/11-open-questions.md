@@ -103,8 +103,7 @@ For dealer buying:
 
 For dealer selling:
 
-- How much can one strong case improve the opening offer?
-- Should a weak or misdirected case ever harden the offer rather than hold it?
+- What turn-by-turn offer movement and total payout premium keep dealer sales viable?
 
 **Why it matters:** These rules determine whether negotiation feels strategic, readable, and replayable while keeping the dealer-sale liquidity route deliberately faster.
 
