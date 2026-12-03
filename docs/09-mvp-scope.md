@@ -38,7 +38,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 - Three buying rounds, each with a player turn and a dealer turn.
 - One three-tap meter for Argument and Pressure.
 - Visible price movement and a final Accept or Reject offer.
-- One optional evidence-based case when selling.
+- The same three-round standoff when selling, with the dealer acting first in each round.
 
 ### Auctions
 

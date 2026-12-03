@@ -113,15 +113,10 @@ This guarantees a liquidity route. The player is never permanently trapped with 
 
 ### Selling flow
 
-1. Select an owned watch from an opened dealer's **Sell** view.
-2. Review the dealer's opening Cash offer and the reason for it.
-3. Accept the opening offer, keep the watch, or choose **Make your case**.
-4. If making a case, select one favorable known fact from three commercially plausible responses.
-5. The dealer returns one final offer. A strong, directly relevant fact may improve it; a weak or misdirected case may leave it unchanged.
-6. Accept the final offer or keep the watch.
-7. On acceptance, transfer the watch, increase Cash, free the slot, and earn Reputation. The proceeds increase Available Cash after bank clearance or an optional Gold-based instant clearance.
-
-Dealer sales do not use a timing meter, player-set opening ask, repeated rounds, or manual concessions. Selling to a dealer should be faster and more reliable than waiting for a player buyer. The likely tradeoff is a lower return.
+1. Select an owned watch from an opened dealer’s **Sell** view.
+2. Start the standoff at the dealer’s opening Cash offer. The dealer plays first in each of three rounds and can lower the offer. The player plays second and can raise it.
+3. Accept the final offer or keep the watch. Scripted fixed payouts open at this decision.
+4. On acceptance, transfer the watch, increase Cash, free the slot, and earn Reputation. The proceeds increase Available Cash after bank clearance or optional Gold-based instant clearance.
 
 The server deal ledger is authoritative for settlement. Accepting a dealer offer sends one authenticated, idempotent settlement command; the server records the deal before the client removes the watch or mirrors the Cash result. Mission progress, notifications, and later analytics derive from that persisted server deal, not from a browser-local transaction record. Any legacy prototype migration must be an explicit one-time server operation; the client must never replay its local transaction history during startup. Retrying an already-recorded deal returns the current progression snapshot without applying that historical deal to a reset or newly selected mission.
 

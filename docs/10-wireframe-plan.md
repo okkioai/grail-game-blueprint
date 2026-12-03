@@ -110,11 +110,11 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Dealer specialty fit.
 - Opening Cash offer.
 - Value-supporting facts.
-- Optional Make your case action and three evidence choices.
+- Shared Haggle screen with the dealer acting first in each round.
 - Accept and leave actions.
 - Cash, Available Cash, and bank-clearance result after the sale.
 
-**States:** Specialist offer, generalist offer, improved offer, final offer, sold, and declined.
+**States:** Opening offer, dealer turn, player turn, final offer, sold, and declined. Scripted fixed payouts enter at the final offer.
 
 ## WF-07 — Auction
 

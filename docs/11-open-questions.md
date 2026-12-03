@@ -29,7 +29,7 @@ An open question does not make the entire system unconfirmed.
 | Haggle outcomes | Two hits move the price by the full turn amount, one by half, and zero leave it unchanged. The player lowers the price and the dealer raises it | Partial success still affects the offer |
 | Dealer selling | Every dealer buys every watch | The player always has a liquidity route |
 | Dealer-sale entry | Selling begins at a dealer storefront; Watch Box does not expose a direct sell action | The player chooses the buyer before reviewing an offer |
-| Dealer-sale negotiation | The dealer opens with a Cash offer; the player may accept, keep the watch, or make one evidence-based case before a final offer | Dealer sales remain fast and legible without a timing meter, repeated rounds, player-set ask, or manual concessions |
+| Dealer-sale negotiation | Use the same three-round standoff with the dealer first in each round. Dealer hits lower the offer; player hits raise it. Accept or reject after the final player turn | Turn order and price direction reflect the dealer acting as buyer |
 | Dealer sourcing | From Sell, a dealer may request a model and quote a maximum Cash price for the next two Game Days | The player can identify an exit, source across channels, and attempt an arbitrage deal before demand expires |
 | Auction outcomes | Live bidding ends on **Watch lost** or the acquisition celebration | The player sees the result as soon as the auction resolves |
 | Auction allowance | Two free entries per Game Day | Gold sells additional opportunity after a usable free allowance |
