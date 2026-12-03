@@ -64,7 +64,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - Players can always travel back to previously opened locations.
 - Street dealers show up to five rotating watches.
 - Watch facts appear immediately; inspection is not a compulsory tapping ritual.
-- Negotiation uses contextual rebuttals, a press-and-hold action, and dealer patience.
+- Buying uses a three-round timing standoff. Selling allows one optional evidence-based case.
 - Every dealer buys every watch, with stronger offers from specialists.
 - From **Sell**, the player can ask what a dealer needs; the dealer may name a model and maximum Cash price valid for the next two Game Days.
 - Two auction entries are free each Game Day; additional entries cost Gold.
@@ -99,7 +99,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 
 5. [Negotiation and haggling](docs/05-negotiation.md)
 
-   The Read → Rebut → Press → Decide cycle, patience, outcomes, and mobile input.
+   The three-round buying standoff, timing inputs, final offer, and optional selling case.
 
 6. [Auctions](docs/06-auctions.md)
 

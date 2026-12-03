@@ -59,7 +59,7 @@ The MVP uses a small set of understandable constraints:
 
 - Limited Cash.
 - Six starting inventory slots.
-- Dealer patience during negotiation.
+- Three rounds in a dealer buying negotiation.
 - Two free auction entries per Game Day.
 - Three free active marketplace offer slots.
 
@@ -79,7 +79,7 @@ The player may pay for broader or faster access, but still has to judge the deal
 
 ### 7. Mobile actions should feel tactile and forgiving
 
-The preferred interaction is a press rather than a swipe. The negotiation mechanic therefore uses a long press that fills a pressure meter.
+Buying negotiation uses three taps on one large button to start the meter and lock Argument and Pressure.
 
 The game may create tension through timing and visible consequences, but it should not demand narrow precision that overwhelms the strategy.
 

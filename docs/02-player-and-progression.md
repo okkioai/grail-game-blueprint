@@ -98,7 +98,7 @@ The second mission is **Mike's Offer**:
 3. Opening the message uses the existing 2D Mike overlay and leads to the Streets map. Fresh Mike becomes the pulsing current destination.
 4. Entering Mike's shop opens a short 3D conversation. Mike acknowledges the first sale and offers the player a watch from his stock. For the current prototype the offered model is a Rolex Datejust; this model and its balance values are explicitly replaceable content assumptions.
 5. The player replies in text and chooses **See the watch**. The offer is then inserted as a stable mission-specific dealer-stock item and opens the normal dealer Buy fact sheet.
-6. From that point the player uses the existing Read → Rebut → Press → Decide Buy flow. Purchasing that exact mission offer fulfills Mission 2; inspecting it, leaving, or buying a different Datejust does not.
+6. From that point the player uses the three-round buying standoff. Purchasing that exact mission offer fulfills Mission 2; inspecting it, leaving, or buying a different Datejust does not.
 7. Until Mission 3 is authored, Mission 2 remains the released terminal mission after fulfillment and shows its completed state without inventing an unassigned next objective.
 
 ### Mission 4 — The Search

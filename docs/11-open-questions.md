@@ -24,12 +24,12 @@ An open question does not make the entire system unconfirmed.
 | Cash display | The global economy shows Cash and Available Cash only | Sale transactions and offers explain why part of Cash is unavailable without adding more balances |
 | Dealer stock | Up to five watches, rotating over time | Storefronts stay readable and refreshable |
 | Inspection | Known facts appear on the first watch screen | No compulsory multi-tap ritual |
-| Negotiation | Three rebuttals, one strong answer | Visible watch knowledge becomes playable |
-| Negotiation input | Press and hold rather than slider/swipe | The signature action is one-thumb friendly |
-| Dealer patience | Runs down and ends in a final price | Haggling has a finite cost and shape |
+| Dealer-buy negotiation | Three rounds with a player turn followed by a dealer counter every round. Accept or reject after the final counter | Gives each negotiation a clear end and both participants a turn |
+| Haggle input | Tap to start, tap to lock Argument on the outward sweep, tap to lock Pressure on the return | One control supports the entire timing sequence |
+| Haggle outcomes | Two hits move the price by the full turn amount, one by half, and zero leave it unchanged. The player lowers the price and the dealer raises it | Partial success still affects the offer |
 | Dealer selling | Every dealer buys every watch | The player always has a liquidity route |
 | Dealer-sale entry | Selling begins at a dealer storefront; Watch Box does not expose a direct sell action | The player chooses the buyer before reviewing an offer |
-| Dealer-sale negotiation | The dealer opens with a Cash offer; the player may accept, keep the watch, or make one evidence-based case before a final offer | Dealer sales remain fast and legible without the buying flow's pressure meter, patience, repeated rounds, player-set ask, or manual concessions |
+| Dealer-sale negotiation | The dealer opens with a Cash offer; the player may accept, keep the watch, or make one evidence-based case before a final offer | Dealer sales remain fast and legible without a timing meter, repeated rounds, player-set ask, or manual concessions |
 | Dealer sourcing | From Sell, a dealer may request a model and quote a maximum Cash price for the next two Game Days | The player can identify an exit, source across channels, and attempt an arbitrage deal before demand expires |
 | Auction outcomes | Live bidding ends on **Watch lost** or the acquisition celebration | The player sees the result as soon as the auction resolves |
 | Auction allowance | Two free entries per Game Day | Gold sells additional opportunity after a usable free allowance |
@@ -97,13 +97,9 @@ An open question does not make the entire system unconfirmed.
 
 For dealer buying:
 
-- What happens after an incorrect rebuttal?
-- How does the press meter determine success?
-- Can pressure be too weak or too strong?
-- Does patience fall every round, every error, or both?
-- Can a fact be reused?
-- How does difficulty scale by dealer and location?
-- Does the final price improve, hold, or harden?
+- What sweep speeds and target widths feel fair on a phone?
+- How should timing accuracy vary by dealer, round, and location?
+- What price movement and limits produce healthy margins across different asking prices?
 
 For dealer selling:
 
@@ -190,7 +186,7 @@ For dealer selling:
 ## Recommended prototype order
 
 1. **Dealer transaction vertical slice** — fact sheet, buying negotiation, inventory, and dealer sale.
-2. **Negotiation tuning prototype** — rebuttal consequences, pressure meter, and patience curves.
+2. **Negotiation tuning prototype** — meter timing, dealer accuracy, and price movement.
 3. **Economy simulation** — Cash flow, dealer spreads, inventory lock-up, bank-clearance tiers, Gold costs, storefront quantities, and two-Game-Day recovery.
 4. **Auction prototype** — bid rhythm, NPC ceilings, and projected margin.
 5. **Marketplace service model** — matching, reservation, server-authoritative acceptance, and abuse cases.

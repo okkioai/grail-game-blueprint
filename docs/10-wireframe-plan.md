@@ -87,19 +87,17 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 ## WF-05 — Buying negotiation
 
-**Purpose:** Represent the complete Read → Rebut → Press → Decide cycle.
+**Purpose:** Play three rounds of the buying standoff and decide on the final Cash offer.
 
 **Required elements:**
 
-- Dealer claim.
-- Three rebuttals.
-- Known-fact references.
-- Press-and-hold meter.
-- Current price.
-- Dealer patience.
-- Buy, continue, and walk away.
+- Grail logo above the centered watch-bezel meter, with three green round indicators above the yellow current price inside the meter.
+- A short round caption, then a turn caption, with the meter, price, and Haggle control visible.
+- Dealer portrait on the left and Markus on the right. The active character is in color and scales up slightly. Both are in color on the final offer.
+- One circular Haggle button in the lower panel.
+- A centered final price above the portraits, with Reject on the left and Accept on the right. The Haggle button stays visible and disabled.
 
-**States:** Choosing rebuttal, correct response, incorrect response, pressing, improved price, low patience, final price, accepted deal, and walk-away.
+**States:** Round introduction, player turn, dealer turn, price change, final offer, settlement result, and walk-away.
 
 ## WF-06 — Sell to dealer
 
@@ -112,7 +110,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Dealer specialty fit.
 - Opening Cash offer.
 - Value-supporting facts.
-- Selling pressure control.
+- Optional Make your case action and three evidence choices.
 - Accept and leave actions.
 - Cash, Available Cash, and bank-clearance result after the sale.
 

@@ -31,16 +31,14 @@ It does not need to simulate the entire watch industry. It needs to make finding
 - Buying negotiation.
 - Selling negotiation.
 - Two-Game-Day dealer sourcing requests that can be fulfilled through other dealers, auctions, or the marketplace.
-- Dealer specialties and patience.
+- Dealer specialties.
 
 ### Negotiation
 
-- Read → Rebut → Press → Decide cycle.
-- Three text responses with one factually strong rebuttal.
-- Press-and-hold pressure control.
-- Visible dealer patience.
-- Final price at the end of patience.
-- Accept and walk-away choices at every appropriate stage.
+- Three buying rounds, each with a player turn and a dealer turn.
+- One three-tap meter for Argument and Pressure.
+- Visible price movement and a final Accept or Reject offer.
+- One optional evidence-based case when selling.
 
 ### Auctions
 
@@ -97,7 +95,7 @@ A first integrated build should allow the player to:
 2. Visit a dealer.
 3. Compare several watches.
 4. Review one watch's known facts.
-5. Negotiate using at least two rounds and dealer patience.
+5. Play three rounds of the buying standoff and decide on the dealer’s final price.
 6. Buy the watch with Cash.
 7. See it occupy an inventory slot.
 8. Sell it to a dealer through the mirrored negotiation.
@@ -126,7 +124,7 @@ The MVP should answer:
 
 ### Content repetition
 
-The negotiation structure could become predictable if claims and rebuttals repeat too quickly. Modular writing, varied facts, and dealer personality need to provide sufficient texture.
+Repetition in dealer timing could make the standoff predictable. Test varied dealer accuracy and the readability of the meter and price changes.
 
 ### Economy lock-up
 

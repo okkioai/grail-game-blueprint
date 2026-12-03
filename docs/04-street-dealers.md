@@ -72,7 +72,7 @@ At minimum, the fact sheet should show:
 - One major configuration, where applicable.
 - Dealer asking price.
 - Player's available Cash.
-- Every fact that may become a negotiation rebuttal.
+- Every known fact relevant to evaluating the watch.
 - Inventory capacity or a warning when the watch box is full.
 
 A projected resale range may be shown if testing supports it. If used, it must be communicated as an estimate rather than a guaranteed sale price.
@@ -88,15 +88,15 @@ Before negotiation, the player should be able to answer:
 - Do I have room for it?
 - What might my exit be?
 
-The game may withhold advanced or uncertain information in later versions, but the MVP should not hide knowledge required to identify the correct response in the negotiation.
+The game may withhold advanced or uncertain information in later versions, but the MVP should not hide knowledge needed to evaluate the offer.
 
 ## Buying from a dealer
 
 1. Review the watch and known facts.
-2. Enter negotiation.
-3. Respond to the dealer's price claim.
-4. Improve the price if the rebuttal and pressure action succeed.
-5. Accept the current price, continue, or leave.
+2. Enter the three-round Haggle standoff at the dealer’s asking price.
+3. Time Argument and Pressure on each player turn to lower the price.
+4. Watch the dealer take their turn after each player turn. Dealer hits raise the price.
+5. Accept or reject the final offer after the third dealer turn. The player may leave earlier.
 6. Confirm the Cash purchase.
 7. Move the watch into an available inventory slot.
 8. Award Reputation for the meaningful transaction.
@@ -121,7 +121,7 @@ This guarantees a liquidity route. The player is never permanently trapped with 
 6. Accept the final offer or keep the watch.
 7. On acceptance, transfer the watch, increase Cash, free the slot, and earn Reputation. The proceeds increase Available Cash after bank clearance or an optional Gold-based instant clearance.
 
-Dealer sales do not use the buying negotiation's pressure meter, patience meter, player-set opening ask, repeated rounds, or manual concessions. Selling to a dealer should be faster and more reliable than waiting for a player buyer. The likely tradeoff is a lower return.
+Dealer sales do not use a timing meter, player-set opening ask, repeated rounds, or manual concessions. Selling to a dealer should be faster and more reliable than waiting for a player buyer. The likely tradeoff is a lower return.
 
 The server deal ledger is authoritative for settlement. Accepting a dealer offer sends one authenticated, idempotent settlement command; the server records the deal before the client removes the watch or mirrors the Cash result. Mission progress, notifications, and later analytics derive from that persisted server deal, not from a browser-local transaction record. Any legacy prototype migration must be an explicit one-time server operation; the client must never replay its local transaction history during startup. Retrying an already-recorded deal returns the current progression snapshot without applying that historical deal to a reset or newly selected mission.
 
