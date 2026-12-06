@@ -1,5 +1,7 @@
 # Inventory, watches, and content
 
+> **Current playtest.** During the Gold pause, paid inventory expansion is unavailable. Players retain previously unlocked slots and can still earn slots through Reputation.
+
 [← Blueprint index](../README.md)
 
 ## Inventory as strategy

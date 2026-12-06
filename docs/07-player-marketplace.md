@@ -1,5 +1,7 @@
 # Player marketplace
 
+> **Current playtest.** During the Gold pause, paid offer-slot expansion is unavailable. Existing expanded capacity is retained, and offers continue to use Cash.
+
 [← Blueprint index](../README.md)
 
 ## Marketplace model

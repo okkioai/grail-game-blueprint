@@ -1,5 +1,7 @@
 # Auctions
 
+> **Current playtest.** During the Gold pause, players can use only their two daily entries. Once used, the player waits for the next day's refill. Bids and wins continue to use Cash.
+
 [← Blueprint index](../README.md)
 
 ## System role

@@ -1,5 +1,7 @@
 # Core loop, time, and economy
 
+> **Current playtest.** Gold, its storefront, and all optional Gold-funded actions are paused in the current playtest. No new Gold is earned. Existing balances and unlocked capacity are retained. Cash trading, timed bank clearance, and Reputation-based Watch Box expansion continue.
+
 [← Blueprint index](../README.md)
 
 ## The commercial loop

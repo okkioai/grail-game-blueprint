@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Current playtest monetization | Pause Gold, the storefront, and all Gold-funded actions until explicitly reenabled | Retain existing balances and unlocked capacity. Cash watch trading, daily auction refills, timed clearance, and Reputation-based capacity continue. The Gold rules below are deferred for this playtest. |
 | Player role | Rookie dealer in a New York City bedroom | Progress begins from a modest, personal headquarters |
 | Reputation | Permanent and never decreases in the MVP | Poor deals cost liquidity, not career progress |
 | Story missions | Every player advances through the same ordered, versioned mission sequence; one mission is always active, creation/reset starts Mission 1, and authoritative game events atomically activate the next released mission | Story progress is persistent, cannot be skipped or completed twice, and never leaves the player without authored direction |
