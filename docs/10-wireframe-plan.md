@@ -17,7 +17,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Current blueprint behavior takes precedence when a design mockup shows older copy, navigation, currency, or transaction behavior.
 - Exact approved project assets should be exported from Figma. Missing watch/location art may use the closest approved watch/location image temporarily; missing character art remains a labeled styled placeholder and must not reuse another character.
 - The activity feed lives inside **Your room**. The persistent dock labels are Room, Watch Box, Market, Streets, and Career. Store remains reachable from Your room and every insufficient-Gold flow.
-- Keep the Market tab gray and disabled until The Search is complete. During the Aquamariner sourcing objective, **Browse watches** opens Marketplace Browse from the mission card.
+- Keep the Market tab disabled until Mike finishes the Aquamariner briefing. The first visit to Marketplace Browse shows three cards explaining Browse, Offers, and Sell. The Browse tab stays visible behind all three cards.
 - A completed dealer purchase goes directly to a visible **Deal sealed / It’s yours** result with the settled price, savings, remaining Cash, and watch-box occupancy.
 - The rollout does not add a fake operating-system status bar and does not change economy, negotiation, progression, auction, or marketplace rules.
 
