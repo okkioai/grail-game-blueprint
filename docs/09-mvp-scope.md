@@ -26,7 +26,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 ### Street dealing
 
 - Persistent named dealers.
-- Up to five rotating watches per dealer.
+- Up to ten rotating watches per dealer.
 - Watch fact sheet without compulsory inspection gestures.
 - Buying negotiation.
 - Selling negotiation.

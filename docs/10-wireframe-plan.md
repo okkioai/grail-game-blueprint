@@ -53,7 +53,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 ## WF-03 — Dealer storefront
 
-**Purpose:** Browse up to five rotating watches while understanding the dealer.
+**Purpose:** Browse up to ten rotating watches while understanding the dealer.
 
 **Required elements:**
 
@@ -64,7 +64,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Refresh timer.
 - Buy and sell entry points.
 
-**States:** Fresh stock, previously viewed stock, no affordable option, fewer than five watches, and full inventory.
+**States:** Fresh stock, previously viewed stock, no affordable option, fewer than ten watches, and full inventory.
 
 ## WF-04 — Watch fact sheet
 
