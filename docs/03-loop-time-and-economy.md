@@ -43,11 +43,11 @@ Players may act as much as they want during a Game Day. There is no energy bar, 
 
 Scarcity comes from Cash, inventory space, patience, entries, and opportunities—not from a universal permission-to-play meter.
 
-## The daily Cash grant
+## Cash grants
 
 ### Confirmed rule
 
-The game makes a Cash grant available every **24 real hours**. The server sets a new player’s first deadline 24 hours after player creation and keeps the cadence when a claim is late. The first grant shows a Room notice and can send a push alert. Later grants are claimable in Career without a Room notice or push alert. Dismissing the first notice does not change grant eligibility. At most one grant is available at a time, even if several windows have elapsed. The server records each payout once. A grant already available when the cadence changes remains claimable.
+The game makes a Cash grant available every **four Game Days (12 real hours)**. The server sets a new player’s first deadline 12 hours after player creation and keeps the cadence when a claim is late. The first grant shows a Room notice and can send a push alert. Later grants are claimable in Career without a Room notice or push alert. Dismissing the first notice does not change grant eligibility. At most one grant is available at a time, even if several windows have elapsed. The server records each payout once. A grant already available when the cadence changes remains claimable.
 
 ### Purpose
 
@@ -82,7 +82,7 @@ Cash is received from:
 
 - Selling watches to dealers.
 - Selling watches through the player marketplace.
-- The daily Cash grant.
+- The Cash grant.
 
 Cash should be legible as working capital. When it is tied up in watches or reserved for offers, the player has fewer available opportunities.
 
@@ -168,7 +168,7 @@ The MVP avoids hard career failure. A poor deal can reduce liquidity, but:
 - Reputation remains intact.
 - Opened locations remain accessible.
 - Owned watches can always be offered to dealers.
-- The daily Cash grant eventually adds new working capital.
+- The Cash grant eventually adds new working capital.
 
 Recovery should take a player back to meaningful decisions, not remove the consequences of weak judgment immediately.
 

@@ -55,7 +55,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 
 - The player starts as a rookie dealer in a bedroom in New York City.
 - One Game Day lasts three real hours. There is no energy system or action limit.
-- The game grants Cash every two Game Days (six real hours) to reopen opportunity.
+- The game grants Cash every four Game Days (12 real hours) to reopen opportunity.
 - A completed sale increases Cash immediately; the proceeds become Available Cash after bank clearance.
 - Bank clearance grows with the sale amount, from five minutes for entry-level transfers to twelve hours for the largest tier.
 - Gold can clear an earned sale immediately.
