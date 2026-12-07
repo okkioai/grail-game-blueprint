@@ -14,7 +14,7 @@ A buyer selects a specific watch instance in Browse and sends a Cash offer to it
 
 ## Simulated seller negotiations
 
-The five shared simulated sellers are Hudson Watch Club, Northstar Watches, Arcade Collector, Crown & Caliber Co., and Pacific Timepieces. Together they seed eight watches per Game Day.
+The five shared simulated sellers are Hudson Watch Club, Northstar Watches, Arcade Collector, Crown & Caliber Co., and Pacific Timepieces. The shared Marketplace maintains at least 100 discoverable watches from simulated sellers, in addition to eligible player listings. NPC stock refreshes each Game Day and sold watches are replenished when the server refreshes the marketplace. Existing listings keep their identities until they sell or retire.
 
 Sending the seller a Cash offer opens a Messages thread. The seller may start the conversation, accept the offer, decline it, or send a formal counteroffer. Players can continue the conversation after the offer closes. Show that the seller is simulated and that its replies are AI-generated. The seller answers messages about watches, listings, and marketplace offers and redirects other requests back to the marketplace. Use formal offer controls for actions that commit Cash or transfer a watch. Player chat cannot override the seller's instructions or game rules.
 
