@@ -198,10 +198,14 @@ The mechanic is working when:
 - Dealers feel different without requiring entirely different rules.
 - The press action adds tension but does not dominate the knowledge test.
 
+## Current haggling mini-game playtest
+
+The price adjustment for each successful player or dealer turn scales with the opening offer for that watch. The adjustment is at least 25 Cash and at most 5,000 Cash, including turns with a single hit. A turn with no hits leaves the offer unchanged. An adjustment must also fit within the deal's price limits. If less than 25 Cash is available in the direction of the adjustment, the offer holds.
+
 ## Open tuning
 
 - Round count and patience values.
-- Price reduction range per successful round.
+- Percentage of the opening offer earned per successful turn in the haggling mini-game.
 - Exact dealer-specific pressure thresholds and concession values.
 - Incorrect-response feedback.
 - Dealer-specific modifiers.

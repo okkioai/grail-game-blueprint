@@ -26,6 +26,7 @@ An open question does not make the entire system unconfirmed.
 | Dealer stock | Up to five watches, rotating over time | Storefronts stay readable and refreshable |
 | Inspection | Known facts appear on the first watch screen | No compulsory multi-tap ritual |
 | Negotiation | Three rebuttals, one strong answer | Visible watch knowledge becomes playable |
+| Haggling mini-game playtest stakes | Successful player and dealer turns move the offer by a share of the opening price, with a minimum of 25 Cash and a maximum of 5,000 Cash per turn | Misses leave the offer unchanged. The offer also holds if the deal limit leaves less than 25 Cash of room. Turn percentages remain open tuning. |
 | Negotiation input | Press and hold rather than slider/swipe | The signature action is one-thumb friendly |
 | Dealer patience | Runs down and ends in a final price | Haggling has a finite cost and shape |
 | Dealer selling | Every dealer buys every watch | The player always has a liquidity route |
