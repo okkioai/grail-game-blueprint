@@ -208,3 +208,8 @@ When a question is resolved:
 4. Update any affected wireframe states.
 5. Record the change in the commit message.
 
+
+
+### Home market discovery — 7 December 2026
+
+Confirmed: Keep collection count and estimated collection value visible on Home. Show the newest three available shared Marketplace listings after real updates, using server creation timestamps independently of Browse price ordering. Exclude unavailable and own stock. Use the approved logos and a user-controlled, view-aligned horizontal carousel with three position dots when three listings exist. Preserve existing Marketplace unlocks. No duplicate or fabricated cards for sparse markets. A listing opened here returns Home with Back.
