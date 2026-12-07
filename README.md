@@ -62,7 +62,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - Reputation never decreases in the MVP.
 - Reputation reveals locations; Gold opens them permanently.
 - Players can always travel back to previously opened locations.
-- Street dealers show up to five rotating watches.
+- Street dealers show up to ten rotating watches.
 - Watch facts appear immediately; inspection is not a compulsory tapping ritual.
 - Negotiation uses contextual rebuttals, a press-and-hold action, and dealer patience.
 - Every dealer buys every watch, with stronger offers from specialists.

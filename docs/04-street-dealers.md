@@ -26,13 +26,13 @@ In negotiation, Benny should:
 
 ### Confirmed rule
 
-A dealer shows **up to five watches** at a time. The selection changes over time and refreshes through the Game Day system.
+A dealer shows **up to ten watches** at a time. The selection changes over time and refreshes through the Game Day system.
 
-“Up to five” allows a dealer to feel temporarily scarce or selective without making the storefront appear broken. The exact count may change from one refresh to another.
+“Up to ten” allows a dealer to feel temporarily scarce or selective without making the storefront appear broken. The exact count may change from one refresh to another. Any story offer shown on the storefront counts toward the ten-watch limit.
 
 ### Stock should communicate character
 
-Dealer inventory should not feel like five random records from a global table. A dealer's specialty can influence:
+Dealer inventory should not feel like random records from a global table. A dealer's specialty can influence:
 
 - Watch families that appear more often.
 - Typical price range.
@@ -47,7 +47,7 @@ The specialty makes character knowledge commercially useful.
 
 1. The player selects a dealer in the current location.
 2. The dealer appears with a short line of dialogue and a visible specialty.
-3. Up to five available watches are shown with enough information to compare them.
+3. Up to ten available watches are shown with enough information to compare them.
 4. The player selects a watch.
 5. The watch fact sheet opens.
 6. The player chooses to negotiate, leave, or open **Sell**.
