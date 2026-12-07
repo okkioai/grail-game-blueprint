@@ -20,7 +20,7 @@ An open question does not make the entire system unconfirmed.
 | Career presentation | Cities appear above challenge-based Badges as circular progress tracks | Geographic progress leads the page while achievements make specific play goals visible |
 | Time | One Game Day equals three real hours | Eight opportunity-refresh cycles occur per real day |
 | Player actions | No energy system or action limit | The market refreshes, but the game does not stop play |
-| Cash support | The server makes one Cash grant claimable every two Game Days (six real hours). Missed windows leave one grant available | Predictable recovery without duplicate payouts across devices |
+| Cash support | The server makes one Cash grant claimable every 24 real hours. Only the first grant sends a notification. Missed windows leave one grant available | Predictable recovery without duplicate payouts across devices |
 | Bank clearance | A completed sale increases Cash immediately; Available Cash increases after an amount-based wait from five minutes to twelve hours | Gold can accelerate access to earned proceeds without creating Cash |
 | Cash display | The global economy shows Cash and Available Cash only | Sale transactions and offers explain why part of Cash is unavailable without adding more balances |
 | Dealer stock | Up to five watches, rotating over time | Storefronts stay readable and refreshable |
@@ -44,7 +44,7 @@ An open question does not make the entire system unconfirmed.
 | Watch capacity | Gold purchases permanent watch-space expansion; Reputation also provides a progression path | Paid capacity accelerates growth without making the free route impossible |
 | Gold storefront | Five fixed package price points from $1.99 to $49.99 | Players can purchase Gold directly without Cash, watches, or randomized contents in standard packages |
 | Home and navigation | The activity feed lives in Your room; the dock is Room, Watch Box, Market, Streets, and Career | Collection and Store access are anchored at home while persistent navigation stays compact |
-| Activity feed | Notify players about a new Game Day, a claimable Cash grant, and an incoming offer on a watch they own. Individual notices and completed-mission cards can be dismissed by swipe or button. Mission completion remains recorded. Pending grants and offers remain available in Career and Marketplace Sell. | Keep the feed clear while preserving access to pending actions |
+| Activity feed | Notify players about a new Game Day, their first claimable Cash grant, and an incoming offer on a watch they own. Individual notices and completed-mission cards can be dismissed by swipe or button. Mission completion remains recorded. Pending grants and offers remain available in Career and Marketplace Sell. | Keep the feed clear while preserving access to pending actions |
 | Opening street map | The bedroom and Fresh Mike are the only destinations rendered at the beginning; later destinations appear upward on the map only after missions unlock them | The physical map grows with the authored climb instead of showing disabled future locations |
 | Mission destination cue | The location required by the current objective pulses on the Streets map; after Mike's introduction, Benny appears and inherits that cue | The map visibly hands the player from one story destination to the next without exposing locked locations |
 | Mission 2 prototype | Mission 2 activates on the server immediately after Mission 1; the client waits five seconds before presenting Mike's new message, then Mike offers a provisional Datejust through a short shop conversation and hands the player into the normal dealer Buy flow | The server keeps progression simple and authoritative while the client creates a readable narrative beat; the exact watch model, configuration, facts, and price remain replaceable content assumptions |
@@ -77,7 +77,7 @@ An open question does not make the entire system unconfirmed.
 - Which Cash thresholds map to the clearance-time tiers?
 - What are the intermediate durations between five minutes and twelve hours?
 - Does every sale channel use the same curve?
-- Does the two-Game-Day Cash grant become Available Cash immediately?
+- Does the daily Cash grant become Available Cash immediately?
 - How much Gold clears a transfer?
 - Does the Gold cost depend on original duration, remaining duration, or a fixed tier?
 - Can more than one completed sale clear simultaneously?

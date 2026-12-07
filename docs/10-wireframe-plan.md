@@ -35,7 +35,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Collection summary and Watch Box entry.
 - Store entry from the room.
 
-**States:** Empty feed, a new Game Day, Cash grant ready to claim, and a buyer offer on a watch the player owns. Cash grant and offer notices link directly to claiming the grant or viewing incoming offers. They clear when the associated action is no longer available. A dismissed grant remains claimable from Career, and a dismissed buyer offer remains accessible from Marketplace Sell. Player actions and their outcomes do not add feed items.
+**States:** Empty feed, a new Game Day, the first Cash grant ready to claim, and a buyer offer on a watch the player owns. Cash grant and offer notices link directly to claiming the grant or viewing incoming offers. They clear when the associated action is no longer available. A dismissed grant remains claimable from Career, and a dismissed buyer offer remains accessible from Marketplace Sell. Player actions and their outcomes do not add feed items.
 
 ## WF-02 — Location and dealer selection
 
@@ -210,7 +210,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 ## WF-12 — Progression and grants
 
-**Purpose:** Make career advancement legible through Cities and challenge-based Badges while retaining the separate two-Game-Day Cash grant.
+**Purpose:** Make career advancement legible through Cities and challenge-based Badges while retaining the separate daily Cash grant.
 
 **Required elements:**
 
