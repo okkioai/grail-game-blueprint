@@ -20,7 +20,7 @@ An open question does not make the entire system unconfirmed.
 | Career presentation | Cities appear above challenge-based Badges as circular progress tracks | Geographic progress leads the page while achievements make specific play goals visible |
 | Time | One Game Day equals three real hours | Eight opportunity-refresh cycles occur per real day |
 | Player actions | No energy system or action limit | The market refreshes, but the game does not stop play |
-| Cash support | The server makes one Cash grant claimable every four Game Days (12 real hours). Only the first grant sends a notification. Missed windows leave one grant available | Predictable recovery without duplicate payouts across devices |
+| Cash support | The server makes one Cash grant claimable every four Game Days (12 real hours). Only the first grant sends a notification. Each new grant replaces the unclaimed one | Predictable recovery without duplicate payouts across devices |
 | Bank clearance | A completed sale increases Cash immediately; Available Cash increases after an amount-based wait from five minutes to twelve hours | Gold can accelerate access to earned proceeds without creating Cash |
 | Cash display | The global economy shows Cash and Available Cash only | Sale transactions and offers explain why part of Cash is unavailable without adding more balances |
 | Dealer stock | Up to five watches, rotating over time | Storefronts stay readable and refreshable |

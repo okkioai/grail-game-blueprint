@@ -47,7 +47,7 @@ Scarcity comes from Cash, inventory space, patience, entries, and opportunities�
 
 ### Confirmed rule
 
-The game makes a Cash grant available every **four Game Days (12 real hours)**. The server sets a new player’s first deadline 12 hours after player creation and keeps the cadence when a claim is late. The first grant shows a Room notice and can send a push alert. Later grants are claimable in Career without a Room notice or push alert. Dismissing the first notice does not change grant eligibility. At most one grant is available at a time, even if several windows have elapsed. The server records each payout once. A grant already available when the cadence changes remains claimable.
+The game makes a Cash grant available every **four Game Days (12 real hours)**. The server sets a new player’s first deadline 12 hours after player creation and keeps the cadence when a claim is late. The first grant shows a Room notice and can send a push alert. Later grants are claimable in Career without a Room notice or push alert. Dismissing the first notice does not change grant eligibility. Each unclaimed grant expires when the next grant becomes available. At most one grant is claimable at a time, even if several windows have elapsed. Missing the first window does not move its notice or push alert to a later grant. The server records each payout once. A grant already available when the cadence changes remains claimable.
 
 ### Purpose
 
