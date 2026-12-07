@@ -12,6 +12,14 @@ The server maintains one shared Marketplace. The server also maintains shared su
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner.
 
+## Simulated seller negotiations
+
+The five shared simulated sellers are Hudson Watch Club, Northstar Watches, Arcade Collector, Crown & Caliber Co., and Pacific Timepieces. Together they seed eight watches per Game Day.
+
+Sending the seller a Cash offer opens a Messages thread. The seller may start the conversation, accept the offer, decline it, or send a formal counteroffer. Players can continue the conversation after the offer closes. Show that the seller is simulated and that its replies are AI-generated. The seller answers messages about watches, listings, and marketplace offers and redirects other requests back to the marketplace. Use formal offer controls for actions that commit Cash or transfer a watch. Player chat cannot override the seller's instructions or game rules.
+
+**Playtest pricing.** The seller accepts at asking price or above. It can also accept a lower offer that reaches 88% of asking. A seller counter is based on the gap to asking, is at least $25 and at most $5,000 above the buyer’s offer, reaches the 88% floor, and stays below asking. These limits apply to simulated seller counters. If no counter fits, the offer is accepted at or above the floor and declined below it.
+
 ## Why offers come first
 
 Traditional listings require every seller to price and publish every watch. GRAIL instead treats ownership as latent supply and lets demand activate it.
