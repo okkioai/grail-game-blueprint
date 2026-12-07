@@ -59,6 +59,10 @@ Rewards should favor meaningful outcomes over repetitive button presses. Simply 
 - It does not decline after a weak deal.
 - It does not block return travel to an opened location.
 
+## Home career summary
+
+Home shows the player’s current profile, authoritative Reputation, rank, and progress to the next rank in a compact tappable card. The card opens Career; Career returns to Home with Back. The five-item dock is Room, Streets, Market, Watch box, and Chat. Chat opens the private-message inbox; each conversation retains its contextual Back action. Badges remain inside Career.
+
 ## Career badges
 
 The Career page separates progression into **Cities** and **Badges**. Cities show the player's commercial reach. Badges are challenge-based achievements for meaningful actions such as completing a first deal, selling a watch, landing strong rebuttals, winning an auction, completing a marketplace trade, and discovering models.
@@ -79,7 +83,7 @@ Mission progress never decreases. The client displays progress but does not decl
 
 Authenticated tester tools may reset the tester's own story profile into any mission in the released sequence. Selecting a mission clears that profile's prior mission events and mission-derived unlocks, then rebuilds the chosen mission from its versioned definition. This control is for reproducible testing and is not part of the player interface.
 
-The Home screen keeps one persistent mission-direction card for the first incomplete objective of the active mission. When that objective is an incoming message, Home shows the closed sender-specific message card instead of a generic objective card. Every other objective uses a neutral **Current objective** card with its mission context and a direct action to the relevant screen. The card disappears when no mission objective is active.
+The Home screen keeps one persistent mission-direction card for the first incomplete objective of the active mission. When that objective is an incoming message, Home shows the closed sender-specific message card instead of a generic objective card. Every other objective uses a concise neutral card with the current objective, essential requirements, and a direct action to the relevant screen. Home omits repeated labels and completed-step history; server mission progress is unchanged. The card disappears when no mission objective is active.
 
 The first mission is **The Introduction**:
 

@@ -16,23 +16,27 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Routes without a finished design adopt the shared shell and tokens while retaining their functional wireframe layouts and clearly labeled placeholder art.
 - Current blueprint behavior takes precedence when a design mockup shows older copy, navigation, currency, or transaction behavior.
 - Exact approved project assets should be exported from Figma. Missing watch/location art may use the closest approved watch/location image temporarily; missing character art remains a labeled styled placeholder and must not reuse another character.
-- The activity feed lives inside **Your room**. The persistent dock labels are Room, Watch Box, Market, Streets, and Career. Store remains reachable from Your room and every insufficient-Gold flow.
+- The activity feed lives inside **Your room**. The persistent dock labels are Room, Streets, Market, Watch box, and Chat. Career opens from the compact career summary on Home and returns to Home with Back. Chat opens the existing private-message inbox; individual conversations retain their contextual Back action. Store access follows the current playtest monetization decision.
 - A completed dealer purchase goes directly to a visible **Deal sealed / It’s yours** result with the settled price, savings, remaining Cash, and watch-box occupancy.
 - The rollout does not add a fake operating-system status bar and does not change economy, negotiation, progression, auction, or marketplace rules.
 
 ## WF-01 — Your room and activity feed
 
-**Purpose:** Give the player a personal New York home screen with collection and Store entry points plus one chronological view of recent game events.
+**Purpose:** Give the player a compact career summary and one concise view of current missions and actionable updates.
 
 **Required elements:**
 
 - Cash, Available Cash, Gold, and the game clock in the persistent top bar.
-- Every current event in reverse chronological order as a large activity card.
+- Live player identity, Reputation, rank, progress to the next rank, and a Career entry above updates. Badges remain inside Career.
+- The first claimable Cash grant stays first, with an outlined secondary Claim button and no gift icon.
+- One concise current mission direction with essential watch requirements and a direct primary action. Completed steps and repeated mission labels do not clutter Home.
+- Unread private-message previews and incoming offers use compact rows in reverse chronological order. Show only authoritative data; do not insert demo messages, money, or clearance timers.
 - Dismiss individual feed cards and completed-mission cards by swiping horizontally or using their dismiss button. Dismissing a completed-mission card preserves the recorded mission completion.
 - Event time without exposing real-world clock time.
-- Persistent bottom navigation to Room, Watch Box, Market, Streets, and Career.
+- Persistent bottom navigation to Room, Streets, Market, Watch box, and Chat.
+- Root Chat inbox retains the dock and unread indicator. Conversations keep Back to their originating context. Career opens from Home and uses Back to Home.
 - Gold-store entry from the Gold balance.
-- Collection summary and Watch Box entry.
+- Watch Box remains directly accessible in the dock.
 - Store entry from the room.
 
 **States:** Empty feed, a new Game Day, the first Cash grant ready to claim, and a buyer offer on a watch the player owns. Cash grant and offer notices link directly to claiming the grant or viewing incoming offers. They clear when the associated action is no longer available. A dismissed grant remains claimable from Career, and a dismissed buyer offer remains accessible from Marketplace Sell. Player actions and their outcomes do not add feed items.
