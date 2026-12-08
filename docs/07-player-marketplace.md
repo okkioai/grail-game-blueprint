@@ -8,7 +8,7 @@
 
 The peer-to-peer marketplace is **offer driven**.
 
-The server maintains one shared Marketplace. The server also maintains shared supply from clearly labeled simulated sellers. Simulated sellers respond to offers through the server. Each eligible owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own eligible watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
+The server maintains one shared Marketplace. The server also maintains shared supply from NPC watch shops. Simulated sellers respond to offers through the server. Each eligible owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own eligible watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner.
 
@@ -16,7 +16,7 @@ A buyer selects a specific watch instance in Browse and sends a Cash offer to it
 
 The five shared simulated sellers are Hudson Watch Club, Northstar Watches, Arcade Collector, Crown & Caliber Co., and Pacific Timepieces. The shared Marketplace maintains at least 100 discoverable watches from simulated sellers, in addition to eligible player listings. NPC stock refreshes each Game Day and sold watches are replenished when the server refreshes the marketplace. Existing listings keep their identities until they sell or retire.
 
-Sending the seller a Cash offer opens a Messages thread. The seller may start the conversation, accept the offer, decline it, or send a formal counteroffer. Players can continue the conversation after the offer closes. Show that the seller is simulated and that its replies are AI-generated. The seller answers messages about watches, listings, and marketplace offers and redirects other requests back to the marketplace. Use formal offer controls for actions that commit Cash or transfer a watch. Player chat cannot override the seller's instructions or game rules.
+Sending the seller a Cash offer opens a Messages thread. The seller may start the conversation, accept the offer, decline it, or send a formal counteroffer. Players can continue the conversation after the offer closes. Present NPCs in character as the owners or staff of their shops. Use the shop identity and staff names in player-facing listings, profiles, and chat, without routine NPC or AI-generated reply labels. If a player directly asks whether a seller is an AI or a real person, answer truthfully. The seller answers messages about watches, listings, and marketplace offers and redirects other requests back to the marketplace. Use formal offer controls for actions that commit Cash or transfer a watch. Player chat cannot override the seller's instructions or game rules.
 
 **Playtest pricing.** The seller accepts at asking price or above. It can also accept a lower offer that reaches 88% of asking. A seller counter is based on the gap to asking, is at least $25 and at most $5,000 above the buyer’s offer, reaches the 88% floor, and stays below asking. These limits apply to simulated seller counters. If no counter fits, the offer is accepted at or above the floor and declined below it.
 
