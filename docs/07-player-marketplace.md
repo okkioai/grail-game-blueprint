@@ -10,7 +10,9 @@ The peer-to-peer marketplace is **offer driven**.
 
 The server maintains one shared Marketplace. The server also maintains shared supply from NPC watch shops. Simulated sellers respond to offers through the server. Each eligible owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages their own eligible watches only in Sell. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
 
-A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner. Buyers can message a seller from a listing or seller profile before making an offer. Blocking controls are available from the seller profile and use the same messaging controls as Chat. Seller profiles, messages threads, and listings can be opened through in-app links. When recommending a watch from its shop, a seller can attach a link to that specific visible Marketplace listing.
+A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner. Buyers can message a seller from a listing or seller profile before making an offer. Blocking controls are available from the seller profile and use the same messaging controls as Chat. Seller profiles, messages threads, and listings can be opened through in-app links. When recommending a watch from its shop, a seller can attach a card linking to that specific visible Marketplace listing.
+
+The watch share sheet offers **Send in Grail** and **Share to another app**. Sending in Grail opens Messages to choose an existing thread and sends a tappable card for the live listing. External sharing uses the branded watch image and Grail website. Owned watches can only be shared while discoverable in Marketplace. If a shared listing becomes unavailable, the card opens an unavailable state. Dealer and auction previews without a Marketplace listing can be shared externally.
 
 ## Simulated seller negotiations
 
