@@ -149,6 +149,16 @@ Dealer sales have no player-set opening ask, pressure meter, patience meter, rep
 
 The full **Read → Rebut → Press → Decide** cycle, pressure states, and patience rules in this document apply to buying from a dealer unless a section explicitly says otherwise.
 
+## Dealer coin toss playtest
+
+Whenever a dealer purchase or sale reaches a final negotiated Cash offer, the dealer offers an optional coin toss alongside accepting the agreed price. There is no per-dealer frequency limit or random offer trigger in this playtest. Guaranteed story prices and fixed sourcing-request payouts remain payable as quoted.
+
+The dealer offers one stake drawn uniformly from 10%, 20%, or 30% of the agreed price, rounded down to whole Cash. The offer displays this stake alongside Accept and Reject. The stake remains fixed for that negotiation, including after a refresh. Each result has a 50% chance. A win reduces the price for a buyer or increases the proceeds for a seller by the stake. A loss adjusts the amount in the opposite direction. A purchase stake is available when the player can cover the higher price with Available Cash and has inventory space.
+
+Choosing Coin Toss opens a Call it! screen showing the dealer and stake above the quarter. Heads is selected by default. Tapping the quarter flips it and changes the call. The player can change sides or return to the offer until tapping Toss!, which commits the choice and starts the toss. The side is fixed for retries of that settlement.
+
+The server resolves the toss and records the adjusted amount in the same idempotent settlement as the transfer. The coin lands on the chosen side for a win and the opposite side for a loss. The coin reveal presents that stored outcome, then offers Continue to the regular deal summary.
+
 ## Screen hierarchy
 
 The buying negotiation screen must keep these elements visible:
