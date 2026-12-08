@@ -12,7 +12,7 @@ The server maintains one shared Marketplace. The server also maintains shared su
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner. Buyers can message a seller from a listing or seller profile before making an offer. Blocking controls are available from the seller profile and use the same messaging controls as Chat. Seller profiles, messages threads, and listings can be opened through in-app links. When recommending a watch from its shop, a seller can attach a card linking to that specific visible Marketplace listing.
 
-The watch share sheet offers **Send in Grail** and **Share to another app**. Sending in Grail opens Messages to choose an existing thread and sends a tappable card for the live listing. External sharing uses the branded watch image and Grail website. Owned watches can only be shared while discoverable in Marketplace. If a shared listing becomes unavailable, the card opens an unavailable state. Dealer and auction previews without a Marketplace listing can be shared externally.
+The watch share sheet offers **Send in Grail** and **Share to another app**. Close the sheet using the X at the top right. Sending in Grail opens Messages. Selecting an existing thread immediately sends a tappable card for the live listing and opens that conversation. External sharing uses the branded watch image and Grail website. Owned watches can only be shared while discoverable in Marketplace. If a shared listing becomes unavailable, the card opens an unavailable state. Dealer and auction previews without a Marketplace listing can be shared externally.
 
 ## Simulated seller negotiations
 
