@@ -65,9 +65,17 @@ Home shows the player’s current profile, authoritative Reputation, rank, and p
 
 ## Career badges
 
-The Career page separates progression into **Cities** and **Badges**. Cities show the player's commercial reach. Badges are challenge-based achievements for meaningful actions such as completing a first deal, selling a watch, landing strong rebuttals, winning an auction, completing a marketplace trade, and discovering models.
+Career uses the approved Home typography, colors and surfaces, with a compact profile, Reputation and rank, a prominent Leaderboard action, collection badges and a horizontal location gallery. The five-item dock remains available with Room selected; Career is reached from Home and has Back to Home. Cash grants and their claim controls do not appear in Career.
 
-Badge challenges may expand as content is added. Their requirements must be visible, their progress must come from authoritative game events or the deal ledger, and they do not spend Reputation or Gold.
+Career shows six watch-collection badges: Track Legend, Space Pioneer, Flight Captain, Secret Agent, Field Commander and Golden Age. Each detail includes a short series description, its interactive emblem and ten required watch cards. Existing event-based achievement data remains separate and is not reinterpreted as collection completion.
+
+The detail shows distinct required models currently owned, using the authoritative inventory snapshot. Multiple instances count once. A related reference does not substitute for an explicitly required model. Owned cards open the existing watch detail and return to their originating collection.
+
+Models not yet released remain visible as named **Coming later** cards with neutral silhouettes. Available missing models are dimmed; owned models show their artwork. Presentation metadata does not release models, create inventory or award server achievements. Runtime Grail names remain separate from internal historical research.
+
+Location cards use the Home gallery interaction, with a partial next-card preview, user-controlled horizontal swiping and page controls. The Bronx is labeled **Current location** when current. Manhattan is the next destination; Miami, Tokyo and Dubai are future previews. Locked illustrations are darkened and show a lock. Viewing them cannot unlock or travel to a destination; access continues to come from authoritative story progression.
+
+**Open implementation:** Release the planned watch models and implement authoritative collection-award validation. Post-completion persistence after selling a required watch remains unresolved. The presentation does not add condition, completeness, price or payment requirements.
 
 ## Location progression
 

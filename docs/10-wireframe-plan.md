@@ -40,7 +40,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Watch Box remains directly accessible in the dock.
 - Store entry from the room.
 
-**States:** Empty feed, a new Game Day, the first Cash grant ready to claim, and a buyer offer on a watch the player owns. Cash grant and offer notices link directly to claiming the grant or viewing incoming offers. They clear when the associated action is no longer available. A dismissed grant remains claimable from Career, and a dismissed buyer offer remains accessible from Marketplace Sell. Player actions and their outcomes do not add feed items.
+**States:** Empty feed, a new Game Day, the first Cash grant ready to claim, and a buyer offer on a watch the player owns. Cash grant and offer notices link directly to claiming the grant or viewing incoming offers. They clear when the associated action is no longer available. Dismissing a grant notice does not collect or cancel the underlying grant; Career does not show grant controls. A dismissed buyer offer remains accessible from Marketplace Sell. Player actions and their outcomes do not add feed items.
 
 ## WF-02 — Location and dealer selection
 
@@ -213,22 +213,24 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **States:** Open slot, full box, pending offer, newly acquired watch, selected watch, capacity expansion, undiscovered Album model, newly revealed Album model, previously owned but no-longer-held model, one focused Album card, and one flipped Album card.
 
-## WF-12 — Progression and grants
+## WF-12 — Career and collections
 
-**Purpose:** Make career advancement legible through Cities and challenge-based Badges while retaining the separate Cash grant.
+**Purpose:** Show career standing, motivate watch collecting and preview the destinations ahead.
 
 **Required elements:**
 
-- Current Reputation.
-- Cities above Badges.
-- A row of circular City progress indicators driven by story missions.
-- Automatic permanent city access when its required story mission is completed.
-- A row of circular Badge indicators with visible challenge requirements and partial progress.
-- Rewarded Gold where applicable.
-- Cash grant countdown and amount.
-- Permanent-access confirmation.
+- Home-style identity, Reputation, current rank and progress to the next rank.
+- Prominent yellow Leaderboard action using the approved shared yellow `#F4D639`.
+- Six darkened collection emblems, with a detail screen for each series.
+- Each detail: interactive badge, title, short theme description, distinct currently owned count and ten required-watch cards.
+- Owned, To collect and Coming later states. Future models retain Grail names and neutral silhouettes until released. Related references cannot satisfy an exact model requirement.
+- Owned-watch inspection returns to the originating collection and restores its scroll position.
+- Horizontal Home-style location gallery: The Bronx, Manhattan, Miami, Tokyo and Dubai. Show Current location on the current card and darkened locked future illustrations, with a lock, page controls and next-card preview.
+- Automatic permanent city access remains controlled by the required story mission. Previewing a card never grants access.
+- Five-item primary dock and Back to Home. Cash-grant controls and legacy challenge-goal cards are absent from Career.
+- Badge turning/tilting, tap to flip, momentum, keyboard access and reduced-motion behavior.
 
-**States:** City not started, city partially progressed, city opened, Badge not started, Badge in progress, Badge earned, grant upcoming, grant available, and grant received.
+**States:** Current and locked destination previews; owned and missing current models; named future models; badge front/reverse; reduced motion. Authoritative collection awarding and persistence after sale remain separate implementation work.
 
 ## WF-13 — Dealer sourcing request
 
