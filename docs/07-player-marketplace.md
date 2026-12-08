@@ -22,6 +22,14 @@ Sending the seller a Cash offer opens a Messages thread if the buyer hasn't alre
 
 **Playtest pricing.** The seller accepts at asking price or above. It can also accept a lower offer that reaches 88% of asking. A seller counter is based on the gap to asking, is at least $25 and at most $5,000 above the buyer’s offer, reaches the 88% floor, and stays below asking. These limits apply to simulated seller counters. If no counter fits, the offer is accepted at or above the floor and declined below it.
 
+## NPC buy offers
+
+**Confirmed rule.** NPC watch shops can make Cash offers on discoverable player-owned watches. For each player, roll a fresh interval of one to three real-world days between opportunities, including the first. A shop bids only on a watch within the range of watches it carries and only when it can reserve the Cash. If an opportunity passes without an eligible match, roll another interval. Hidden watches receive no new offers, and each watch can have at most one active NPC buy offer.
+
+Each bid is strictly below that instance’s estimated market value. The discount varies between offers, from a small reduction to a lowball. These are firm offers that the player can accept or ignore through the existing Marketplace Sell flow and notifications. Cash reservation, expiry and transfer use the standard Marketplace offer rules.
+
+**Open tuning.** The discount range and shop matching criteria can be adjusted after playtesting.
+
 ## Why offers come first
 
 Traditional listings require every seller to price and publish every watch. GRAIL instead treats ownership as latent supply and lets demand activate it.
