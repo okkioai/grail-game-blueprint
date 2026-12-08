@@ -149,6 +149,14 @@ Dealer sales have no player-set opening ask, pressure meter, patience meter, rep
 
 The full **Read → Rebut → Press → Decide** cycle, pressure states, and patience rules in this document apply to buying from a dealer unless a section explicitly says otherwise.
 
+## Final-offer coin toss
+
+At the end of a dealer buy or sell negotiation, the player can take the base price, walk away, or choose one stake for a fair coin toss. Show how much the player would pay or receive in both outcomes before commitment. A seller win increases the transaction price by the stake. A buyer win decreases it by the same amount. For example, a $200 stake on a $1,000 deal settles at $1,200 if the seller wins or $800 if the buyer wins.
+
+Selecting a stake commits the transaction. The server validates the base offer and stake, checks that a player buyer can afford the higher outcome and has an open Watch Box slot, and resolves and records the toss in the same settlement transaction. A retry returns the recorded outcome. The result names the winner from the player's perspective and shows the actual price paid or received. Fixed story prices and sourcing requests do not offer a toss.
+
+The first playtest offers stakes of 10%, 20%, and 30% of the final agreed price, rounded down to whole Cash. Omit duplicate or zero stakes. The three ratios are playtest tuning.
+
 ## Screen hierarchy
 
 The buying negotiation screen must keep these elements visible:

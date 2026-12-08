@@ -31,6 +31,7 @@ An open question does not make the entire system unconfirmed.
 | Dealer selling | Every dealer buys every watch | The player always has a liquidity route |
 | Dealer-sale entry | Selling begins at a dealer storefront; Watch Box does not expose a direct sell action | The player chooses the buyer before reviewing an offer |
 | Dealer-sale negotiation | The dealer opens with a Cash offer; the player may accept, keep the watch, or make one evidence-based case before a final offer | Dealer sales remain fast and legible without the buying flow's pressure meter, patience, repeated rounds, player-set ask, or manual concessions |
+| Dealer coin toss | After negotiating a buy or sell price, the player may choose one of three stakes relative to that price. The fair toss commits the deal at the base price plus the stake when the seller wins or minus the stake when the buyer wins. | Preview both outcomes before commitment. Buyers must cover the higher price. The server records one outcome per settlement. Fixed story prices and sourcing requests are excluded. |
 | Dealer sourcing | From Sell, a dealer may request a model and quote a maximum Cash price for the next two Game Days | The player can identify an exit, source across channels, and attempt an arbitrage deal before demand expires |
 | Auction outcomes | Live bidding ends on **Watch lost** or the acquisition celebration | The player sees the result as soon as the auction resolves |
 | Auction allowance | Two free entries per Game Day | Gold sells additional opportunity after a usable free allowance |
@@ -112,6 +113,8 @@ For dealer selling:
 
 - How much can one strong case improve the opening offer?
 - Should a weak or misdirected case ever harden the offer rather than hold it?
+
+For the dealer coin toss, tune the three relative stakes after playtesting. The initial ratios are 10%, 20%, and 30% of the final negotiated price.
 
 **Why it matters:** These rules determine whether negotiation feels strategic, readable, and replayable while keeping the dealer-sale liquidity route deliberately faster.
 

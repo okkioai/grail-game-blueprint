@@ -103,6 +103,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Current price.
 - Dealer patience.
 - Buy, continue, and walk away.
+- At the final offer, an optional coin toss with the stake choices and both payment amounts. Disable a stake when Available Cash cannot cover the higher price. The purchase result shows the outcome and amount paid.
 
 **States:** Choosing rebuttal, correct response, incorrect response, pressing, improved price, low patience, final price, accepted deal, and walk-away.
 
@@ -119,6 +120,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Value-supporting facts.
 - Selling pressure control.
 - Accept and leave actions.
+- At the final offer, an optional coin toss with the stake choices and both payout amounts. The sale result shows the outcome and the actual payout.
 - Cash, Available Cash, and bank-clearance result after the sale.
 
 **States:** Specialist offer, generalist offer, improved offer, final offer, sold, and declined.

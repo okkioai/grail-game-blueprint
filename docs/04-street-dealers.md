@@ -96,7 +96,7 @@ The game may withhold advanced or uncertain information in later versions, but t
 2. Enter negotiation.
 3. Respond to the dealer's price claim.
 4. Improve the price if the rebuttal and pressure action succeed.
-5. Accept the current price, continue, or leave.
+5. Accept the current price, continue, or leave. At the final negotiated price, the player can also settle with a coin toss.
 6. Confirm the Cash purchase.
 7. Move the watch into an available inventory slot.
 8. Award Reputation for the meaningful transaction.
@@ -118,8 +118,8 @@ This guarantees a liquidity route. The player is never permanently trapped with 
 3. Accept the opening offer, keep the watch, or choose **Make your case**.
 4. If making a case, select one favorable known fact from three commercially plausible responses.
 5. The dealer returns one final offer. A strong, directly relevant fact may improve it; a weak or misdirected case may leave it unchanged.
-6. Accept the final offer or keep the watch.
-7. On acceptance, transfer the watch, increase Cash, free the slot, and earn Reputation. The proceeds increase Available Cash after bank clearance or an optional Gold-based instant clearance.
+6. Accept the final offer, keep the watch, or settle it with a coin toss.
+7. On settlement, transfer the watch, increase Cash, free the slot, and earn Reputation. The proceeds increase Available Cash after bank clearance or an optional Gold-based instant clearance.
 
 Dealer sales do not use the buying negotiation's pressure meter, patience meter, player-set opening ask, repeated rounds, or manual concessions. Selling to a dealer should be faster and more reliable than waiting for a player buyer. The likely tradeoff is a lower return.
 
