@@ -24,9 +24,9 @@ Sending the seller a Cash offer opens a Messages thread if the buyer hasn't alre
 
 ## NPC buy offers
 
-**Confirmed rule.** NPC watch shops can make Cash offers on discoverable player-owned watches. For each player, roll a fresh interval of one to three real-world days between opportunities, including the first. A shop bids only on a watch within the range of watches it carries and only when it can reserve the Cash. If an opportunity passes without an eligible match, roll another interval. Hidden watches receive no new offers, and each watch can have at most one active NPC buy offer.
+**Confirmed rule.** NPC watch shops get two Cash offer opportunities per player per real-world day, spaced 12 hours apart. The first opportunity is scheduled once a player has a discoverable watch. A shop bids only on a watch within the range of watches it carries and only when it can reserve the Cash. If an opportunity passes without an eligible match, wait for the next scheduled opportunity. Missed opportunities do not accumulate. Hidden watches receive no new offers. Multiple shop bids may stay open on the same watch, including repeat bids by a shop. Accepting one closes competing offers on that exact watch.
 
-Each bid is strictly below that instance’s estimated market value. The discount varies between offers, from a small reduction to a lowball. These are firm offers that the player can accept or ignore through the existing Marketplace Sell flow and notifications. Cash reservation, expiry and transfer use the standard Marketplace offer rules.
+Each bid is strictly below that instance’s estimated market value. The discount varies between offers, from a small reduction to a lowball. These are firm offers that the player can accept or ignore through the existing Marketplace Sell flow and notifications. Cash reservation, expiry and transfer use the standard Marketplace offer rules. Simulated shops are exempt from the player offer-slot limit.
 
 **Open tuning.** The discount range and shop matching criteria can be adjusted after playtesting.
 
