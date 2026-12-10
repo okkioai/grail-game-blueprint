@@ -40,6 +40,7 @@ An open question does not make the entire system unconfirmed.
 | Marketplace trade | Buyer posts a Cash offer on one selected watch instance and its owner is notified | The seller explicitly accepts every sale, including offers at the asking price. The first valid acceptance transfers that exact watch |
 | Simulated marketplace sellers | Five NPC watch shops maintain at least 100 discoverable watches alongside eligible player listings. Present them in character across Marketplace and Messages, without NPC or AI labels or claims of real-world identity. The server replenishes sold NPC stock. Buyers can message a seller from a listing or profile before making an offer and can block from the seller profile. In-app links open seller profiles, threads, and listings. Seller recommendations can link to a currently visible watch in their shop. An offer opens the same Messages thread. The buyer can discuss price in chat and use formal actions to negotiate or trade | A simulated seller's formal counter is $25–$5,000 above the buyer's offer, between the playtest acceptance floor and asking price. The server validates the transaction |
 | NPC marketplace buy offers | NPC shops periodically bid on visible, eligible player watches at variable discounts below estimated market value. Roll gaps of one to three real-world days per player. | Use the existing incoming offer and Cash reservation rules. The discount range and matching criteria are playtest tuning. |
+| Marketplace offer expiry | New player and NPC shop offers expire 72 real-world hours after posting. Counteroffers keep the original deadline. Offers posted before rollout keep their original deadline. | Expiry releases the buyer’s reserved Cash and offer slot. |
 | Marketplace offer entry | Buyers select a watch in Browse and open its dedicated offer screen from the watch details | The Offers tab manages existing offers |
 | Offer capacity | Three active slots initially; Gold permanently adds more | Paid capacity expands parallel demand, not watch purchasing power |
 | Starting inventory | Six watch slots | Ownership has a clear opportunity cost |
@@ -147,7 +148,6 @@ For dealer selling:
 
 ### Marketplace
 
-- How long does an offer remain active?
 - When may a buyer cancel or edit it?
 - When is reserved Cash released?
 - What price bounds prevent extreme offers?

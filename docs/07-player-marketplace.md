@@ -80,6 +80,10 @@ Owners can hide an individual watch from Marketplace discovery to stop new offer
 
 On acquisition the server sets the asking price to the watch's estimated market value. This price stays fixed until the owner edits it. Hiding or relisting a watch preserves its price. The asking price signals the owner’s preference to buyers.
 
+## Offer expiry
+
+**Confirmed rule.** New Marketplace offers expire 72 real-world hours after posting. The same window applies to player and NPC shop offers. Counteroffers keep the original deadline. Expiry releases the buyer’s reserved Cash and offer slot. Offers posted before the rollout keep their original deadline.
+
 ## Cash reservation
 
 When an offer is posted, its full Cash value is reserved. That commitment reduces Available Cash and cannot be used to buy another watch or fund another offer.
@@ -120,7 +124,7 @@ The owner notification needs to answer:
 - Which of my watches is wanted?
 - How much Cash is being offered?
 - How does that compare with my acquisition cost or current alternatives?
-- Is there an expiry?
+- When does the offer expire?
 - Can another buyer acquire this watch first?
 - What happens immediately if I accept?
 
@@ -130,7 +134,6 @@ It should be possible to make the decision quickly without navigating through se
 
 The MVP specification still needs rules for:
 
-- Offer duration.
 - Buyer cancellation.
 - Cash release timing.
 - Minimum and maximum price bounds.
@@ -181,7 +184,7 @@ Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted
 
 ## Open tuning
 
-- Offer duration and cancellation timing.
+- Offer cancellation timing.
 - Whether buyers can edit an offer.
 - Number of permanent slots added per Gold purchase and the maximum capacity.
 - Gold cost for capacity.
