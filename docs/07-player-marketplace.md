@@ -26,9 +26,9 @@ Sending the seller a Cash offer opens a Messages thread if the buyer hasn't alre
 
 **Confirmed rule.** NPC watch shops get two Cash offer opportunities per player per real-world day, spaced 12 hours apart. The first opportunity is scheduled once a player has a discoverable watch. A shop bids only on a watch within the range of watches it carries and only when it can reserve the Cash. If an opportunity passes without an eligible match, wait for the next scheduled opportunity. Missed opportunities do not accumulate. Hidden watches receive no new offers. Multiple shop bids may stay open on the same watch, including repeat bids by a shop. Accepting one closes competing offers on that exact watch.
 
-Each bid is strictly below that instance’s estimated market value. The discount varies between offers, from a small reduction to a lowball. These are firm offers that the player can accept or ignore through the existing Marketplace Sell flow and notifications. Cash reservation, expiry and transfer use the standard Marketplace offer rules. Simulated shops are exempt from the player offer-slot limit.
+Each opening bid is strictly below that instance’s estimated market value. The discount varies between offers, from a small reduction to a lowball. A shop bid opens or updates the existing Messages thread with the watch and offer card. The shop can discuss the bid in that thread. The player can accept the bid or send a formal counteroffer. The shop may accept the player’s counteroffer, raise its own bid, or hold its previous price. Players must accept a revised shop bid explicitly. Cash reservation, expiry and transfer use the standard Marketplace offer rules. Simulated shops are exempt from the player offer-slot limit.
 
-**Open tuning.** The discount range and shop matching criteria can be adjusted after playtesting.
+**Open tuning.** The discount range, shop matching criteria and negotiation limits can be adjusted after playtesting. In the current playtest a shop can commit up to the watch’s estimated market value, subject to its Available Cash.
 
 ## Why offers come first
 
