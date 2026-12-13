@@ -77,11 +77,13 @@ Location cards use the Home gallery interaction, with a partial next-card previe
 
 **Confirmed set completion (13 December 2026).** A player earns a set badge only when the authoritative inventory contains every distinct required model at the same time. A ten-watch set requires all ten together. Selling the only copy of a required model before completion removes its credit until the player owns it again. Album reveals and past ownership never fill a missing slot. Tracking does not affect badge eligibility.
 
-Before committing a dealer sale, accepting a Marketplace bid or sending a seller counteroffer that can be accepted without further approval, show every set requiring that model, including untracked sets. Explain whether the sale removes the last copy or leaves another copy, and allow cancellation before committing.
+**Permanent set badges (13 December 2026).** The first time a player completes a set, they earn its badge forever. Record the award once in the player’s persistent profile. The badge stays earned even if the player later sells every watch in the set. Reassembling the set never grants a second badge. Show current ownership separately from the permanent award.
+
+Before committing a dealer sale, accepting a Marketplace bid or sending a seller counteroffer that can be accepted without further approval, show every set requiring that model, including untracked sets. Explain whether the sale removes the last copy or leaves another copy, and allow cancellation before committing. For completed sets, make clear that the player keeps the badge.
 
 **Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”.
 
-**Open implementation:** Release the planned watch models and implement authoritative collection-award validation. Post-completion persistence after selling a required watch remains unresolved. The presentation does not add condition, completeness, price or payment requirements.
+**Open implementation:** Release the planned watch models and implement authoritative collection-award validation. The server must preserve each earned badge across sessions independently of current inventory. The presentation does not add condition, completeness, price or payment requirements.
 
 ## Location progression
 
