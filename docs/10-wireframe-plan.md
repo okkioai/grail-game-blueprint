@@ -224,6 +224,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Six darkened collection emblems, with a detail screen for each series.
 - Each detail: interactive badge, title, short theme description, distinct currently owned count and ten required-watch cards.
 - Owned, To collect and Coming later states. Future models retain Grail names and neutral silhouettes until released. Related references cannot satisfy an exact model requirement.
+- The tracked set shows “Tracking” with no removal action. Other sets offer “Track this set” to replace the selection. Home always shows the tracked set.
 - Explain that all required models must be owned at the same time to earn the badge. Before completion, selling the last copy of a required model changes its card to To collect and reduces the count. A revealed Album card stays revealed.
 - Owned-watch inspection returns to the originating collection and restores its scroll position.
 - Horizontal Home-style location gallery: The Bronx, Manhattan, Miami, Tokyo and Dubai. Show Current location on the current card and darkened locked future illustrations, with a lock, page controls and next-card preview.

@@ -75,7 +75,9 @@ Models not yet released remain visible as named **Coming later** cards with neut
 
 Location cards use the Home gallery interaction, with a partial next-card preview, user-controlled horizontal swiping and page controls. The Bronx is labeled **Current location** when current. Manhattan is the next destination; Miami, Tokyo and Dubai are future previews. Locked illustrations are darkened and show a lock. Viewing them cannot unlock or travel to a destination; access continues to come from authoritative story progression.
 
-**Confirmed set completion (13 December 2026).** A player earns a set badge only when the authoritative inventory contains every distinct required model at the same time. A ten-watch set requires all ten together. Selling the only copy of a required model before completion removes its credit until the player owns it again. Album reveals and past ownership never fill a missing slot. Tracking a set is optional.
+**Confirmed set completion (13 December 2026).** A player earns a set badge only when the authoritative inventory contains every distinct required model at the same time. A ten-watch set requires all ten together. Selling the only copy of a required model before completion removes its credit until the player owns it again. Album reveals and past ownership never fill a missing slot. Tracking does not affect badge eligibility.
+
+**Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”.
 
 **Open implementation:** Release the planned watch models and implement authoritative collection-award validation. Post-completion persistence after selling a required watch remains unresolved. The presentation does not add condition, completeness, price or payment requirements.
 
