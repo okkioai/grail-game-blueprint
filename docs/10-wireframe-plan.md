@@ -221,8 +221,10 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 - Home-style identity, Reputation, current rank and progress to the next rank.
 - Prominent yellow Leaderboard action using the approved shared yellow `#F4D639`.
-- Six darkened collection emblems, with a detail screen for each series.
-- Each detail: interactive badge, title, short theme description, distinct currently owned count and ten required-watch cards.
+- Fifteen set emblems with individual details. Darken unearned badges.
+- After the watch, Reputation and any Album reveal, show each set gaining a distinct model in gallery order. Skip duplicate copies and unrelated watches. Introduce Saito Starter during the Room introduction before the first sale.
+- Fill the emblem and progress meter from the previous count to the new count. On first completion reveal full color, then spin the badge with confetti. Reduced motion shows the final state immediately. Keep earned emblems colorful even after sales.
+- Each detail: interactive badge, title, short theme description, distinct currently owned count and one card per requirement.
 - Owned, To collect and Coming later states. Future models retain Grail names and neutral silhouettes until released. Related references cannot satisfy an exact model requirement.
 - Before a sale or binding seller counteroffer, identify affected sets and whether a copy remains. Allow cancellation.
 - The tracked set shows “Tracking” with no removal action. Other sets offer “Track this set” to replace the selection. Home always shows the tracked set.

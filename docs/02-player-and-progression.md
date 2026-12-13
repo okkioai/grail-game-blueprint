@@ -63,11 +63,31 @@ Rewards should favor meaningful outcomes over repetitive button presses. Simply 
 
 Home shows the player’s current profile, authoritative Reputation, rank, and progress to the next rank in a compact tappable card. The card opens Career; Career returns to Home with Back. The five-item dock is Room, Streets, Market, Watch box, and Chat. Chat opens the private-message inbox; each conversation retains its contextual Back action. Badges remain inside Career.
 
+Home tracks exactly one set. “View all” opens the gallery. The set row opens its detail where the player can replace their selection. Default to Saito Starter. Watch details list every matching set and identify the tracked one.
+
 ## Career badges
+
+| Launch set | Size | Required models |
+| --- | --- | --- |
+| Saito Starter | 1 | saito:terrapin |
+| First Date | 3 | saito:metro, longpre:valcour-classique, longpre:bellevoile |
+| Shallow Water | 4 | saito:hadal, saito:leviathan, saito:reef, saito:ronin |
+| Wedding Weekend | 4 | longpre:noctelle, longpre:valcour, longpre:rivelle, cerar:epure |
+| Secret Agent | 3 | saito:waypoint-gmt, sigma:tidemaster-professional, crownex:aquamariner-5513 |
+| Space Pioneer | 3 | sigma:orbiter, sigma:moonrunner-professional, brenwick:orvion-24 |
+| Class of 1970 | 4 | crownex:datecrest-1601, longpre:velor-68, kingswell:council, pascal-perrane:ovelin |
+| Track Legend | 5 | saito:sprint, kingswell:lapcrest, kingswell:ironlap, kingswell:rallymark, crownex:circuit-screw-down |
+| Field Commander | 5 | saito:summit, longpre:sentrel, kingswell:moorwatch, crownex:summit-1016, sigma:service |
+| Flight Captain | 7 | longpre:aerolis, brenwick:skyran-43, brenwick:skyran, brenwick:aervik, cerar:aviateur, longpre:aerival, longpre:astreon |
+| Deep Water | 5 | sigma:abyss-professional, longpre:nereval-origin, crownex:aquamariner-date-1680, brenwick:pelvar, kingswell:crowntide |
+| Golden Age | 5 | pascal-perrane:orvanel, sigma:heritage, longpre:valcour-classique, longpre:bellevoile, pascal-perrane:virelle |
+| Court to Gala | 7 | pascal-perrane:annelor, pascal-perrane:orvanel-ii, pascal-perrane:nerivon, pascal-perrane:valcadre, pascal-perrane:virelle, pascal-perrane:rivanel, pascal-perrane:rivanel-i |
+| Awards Night | 4 | pascal-perrane:talvire, pascal-perrane:aurenne, pascal-perrane:rivanel-i, pascal-perrane:merival-iii |
+| Three Generations | 3 | pascal-perrane:merival, pascal-perrane:merival-ii, pascal-perrane:merival-iii |
 
 Career uses the approved Home typography, colors and surfaces, with a compact profile, Reputation and rank, a prominent Leaderboard action, collection badges and a horizontal location gallery. The five-item dock remains available with Room selected; Career is reached from Home and has Back to Home. Cash grants and their claim controls do not appear in Career.
 
-Career shows six watch-collection badges: Track Legend, Space Pioneer, Flight Captain, Secret Agent, Field Commander and Golden Age. Each detail includes a short series description, its interactive emblem and ten required watch cards. Existing event-based achievement data remains separate and is not reinterpreted as collection completion.
+Career shows 15 sets. Each detail includes the theme, interactive emblem and one card per required model. The six existing designs retain their artwork. Use temporary lettered emblems for the other nine. Existing event-based achievement data remains separate and is not reinterpreted as collection completion.
 
 The detail shows distinct required models currently owned, using the authoritative inventory snapshot. Multiple instances count once. A related reference does not substitute for an explicitly required model. Owned cards open the existing watch detail and return to their originating collection.
 
@@ -83,7 +103,7 @@ Before committing a dealer sale, accepting a Marketplace bid or sending a seller
 
 **Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”.
 
-**Open implementation:** Release the planned watch models and implement authoritative collection-award validation. The server must preserve each earned badge across sessions independently of current inventory. The presentation does not add condition, completeness, price or payment requirements.
+The server records awards when ownership changes, including Saito Starter when Fresh Mike gives the player the Terrapin. The presentation does not add condition, completeness, price or payment requirements.
 
 ## Location progression
 
