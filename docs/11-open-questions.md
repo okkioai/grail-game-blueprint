@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Set badges (13 December 2026) | Earning a badge requires simultaneous ownership of all distinct models in the set. | Check one authoritative inventory snapshot. Past ownership and duplicate copies cannot fill missing requirements. Selling after the badge is earned remains a separate open question. |
 | Current playtest monetization | Pause Gold, the storefront, and all Gold-funded actions until explicitly reenabled | Retain existing balances and unlocked capacity. Cash watch trading, daily auction refills, timed clearance, and Reputation-based capacity continue. The Gold rules below are deferred for this playtest. |
 | Player role | Rookie dealer in a New York City bedroom | Progress begins from a modest, personal headquarters |
 | Reputation | Permanent and never decreases in the MVP | Poor deals cost liquidity, not career progress |
@@ -219,4 +220,4 @@ Confirmed: Keep collection count and estimated collection value visible on Home.
 
 ### Career collections and destination gallery — 8 December 2026
 
-Confirmed: Use Track Legend, Space Pioneer, Flight Captain, Secret Agent, Field Commander and Golden Age as six collection series, with ten required models each. Explain each series under its title. Show current distinct-model ownership and named future cards without releasing watches or awarding achievements in the client. Keep the approved badge inspection gestures and accessible reduced-motion/keyboard controls. Use the Home gallery pattern for current and locked future locations; preserve story-driven access. Cash grants are absent from Career. Collection-award validation and persistence after sale remain open implementation decisions.
+Confirmed: Use Track Legend, Space Pioneer, Flight Captain, Secret Agent, Field Commander and Golden Age as six collection series, with ten required models each. Explain each series under its title. Show current distinct-model ownership and named future cards without releasing watches or awarding achievements in the client. Keep the approved badge inspection gestures and accessible reduced-motion/keyboard controls. Use the Home gallery pattern for current and locked future locations; preserve story-driven access. Cash grants are absent from Career. The simultaneous ownership rule is confirmed. Server-side award implementation and badge retention after a subsequent sale remain open.
