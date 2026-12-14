@@ -116,7 +116,7 @@ Reputation communicates career standing and may be used as a visible mission obj
 
 ## The Essentials onboarding (14 December 2026)
 
-This opening replaces the previous mission tutorial for all players. Fresh Mike gives new players the Saito Terrapin. After the welcome card, his message leads to Collection Sets. Inspect The Essentials, try tracking it on Home, then visit Benny through Streets. Sell him the Terrapin. Follow his tip to the Auction House for the Saito Reef. Mike then recommends finding the Longpré Valcour Classique in the Market, messaging Hudson Watch Club and negotiating a Cash offer. Buy the Saito Metro from Mike.
+This opening replaces the previous mission tutorial for all players. Fresh Mike gives new players the Saito Terrapin. After the welcome card, his message leads to Collection Sets. Inspect The Essentials, try tracking it on Home, then visit Benny through Streets. Sell him the Terrapin. Follow his tip to the Auction House for the Saito Reef. Mike then recommends finding the Longpré Valcour Classique in the Market, messaging Mara Ellis and negotiating a Cash offer. Buy the Saito Metro from Mike.
 
 Credit all qualifying models currently held, whatever their source. Resume from the first missing piece. Preserve returning players’ inventory, existing trades, story history, unlocks, balances, Reputation and previous badges. Do not reissue the starter or require a second sale. Save progress on the account. Preserve normal capacity and price checks.
 

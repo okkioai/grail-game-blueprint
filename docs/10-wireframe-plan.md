@@ -144,7 +144,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **Purpose:** Review every owned watch eligible for the player marketplace, manage its visibility and asking price, and respond to buyer offers.
 
-**Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar.
+**Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar. Simulated sellers use the same layout with each character’s personal name and circular avatar across listings, seller profiles and chat.
 
 **States:** Open to offers, hidden from Market, no offers, and offer ready for explicit seller acceptance.
 

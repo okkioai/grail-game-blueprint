@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Marketplace profiles (14 December 2026) | Use the five existing characters’ personal names and distinct illustrated snapshots in place of shop handles and initials. | Players recognize the same seller from listing to chat. Mara Ellis offers the tutorial Valcour. Keep account IDs, existing trades and game rules intact. |
 | Onboarding (14 December 2026) | All players follow The Essentials in chapter 02. This supersedes the earlier opening mission sequence and Saito Starter. | Preserve prior progress. Award the badge and 150 Reputation once for holding the Reef, Valcour Classique and Metro together. Choose another set after completion. |
 | Set sale notice (13 December 2026) | Warn before committing a watch required by any set, including untracked sets. | Identify all matching sets and distinguish the last copy from a spare. Allow the player to cancel. |
 | Set tracking (13 December 2026) | Always track exactly one set. Players can replace it but cannot clear it. | Default to the first set when no valid choice exists. Tracking affects the Home display only, never eligibility for other badges. |
