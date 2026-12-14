@@ -28,7 +28,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 - Cash, Available Cash, Gold, and the game clock in the persistent top bar.
 - Live player identity, Reputation, rank, progress to the next rank, and a Career entry above updates. Badges remain inside Career.
-- The first claimable Cash grant stays first, with an outlined secondary Claim button and no gift icon.
+- The current claimable Cash grant stays first in Updates, with an outlined secondary Claim button and no gift icon.
 - One concise current mission direction with essential watch requirements and a direct primary action. Completed steps and repeated mission labels do not clutter Home.
 - Unread private-message previews and incoming offers use compact rows in reverse chronological order. Show only authoritative data; do not insert demo messages, money, or clearance timers.
 - Dismiss individual feed cards and completed-mission cards by swiping horizontally or using their dismiss button. Dismissing a completed-mission card preserves the recorded mission completion.
@@ -40,7 +40,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Watch Box remains directly accessible in the dock.
 - Store entry from the room.
 
-**States:** Empty feed, a new Game Day, the first Cash grant ready to claim, and a buyer offer on a watch the player owns. Cash grant and offer notices link directly to claiming the grant or viewing incoming offers. They clear when the associated action is no longer available. Dismissing a grant notice does not collect or cancel the underlying grant; Career does not show grant controls. A dismissed buyer offer remains accessible from Marketplace Sell. Player actions and their outcomes do not add feed items.
+**States:** Empty feed, a new Game Day, a Cash grant ready to claim, and a buyer offer on a watch the player owns. Cash grant and offer notices link directly to claiming the grant or viewing incoming offers. They clear when the associated action is no longer available. Dismissing the card leaves a compact Claim button beside Updates. Career has no grant controls. A dismissed buyer offer remains accessible from Marketplace Sell. Player actions and their outcomes do not add feed items.
 
 ## WF-02 — Location and dealer selection
 
@@ -302,4 +302,3 @@ Every wireframe review should ask:
 - Are empty, failure, and stale-data states represented?
 - Does the screen avoid unnecessary ritual?
 - Does it remain readable on a small phone?
-

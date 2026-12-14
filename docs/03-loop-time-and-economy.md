@@ -47,7 +47,7 @@ Scarcity comes from Cash, inventory space, patience, entries, and opportunities�
 
 ### Confirmed rule
 
-The game makes a Cash grant available every **four Game Days (12 real hours)**. The server sets a new player’s first deadline 12 hours after player creation and keeps the cadence when a claim is late. The first grant shows a Room notice and can send a push alert. Later grants are claimable in Career without a Room notice or push alert. Dismissing the first notice does not change grant eligibility. Each unclaimed grant expires when the next grant becomes available. At most one grant is claimable at a time, even if several windows have elapsed. Missing the first window does not move its notice or push alert to a later grant. The server records each payout once. A grant already available when the cadence changes remains claimable.
+The game makes a Cash grant available every **four Game Days (12 real hours)**. The server sets a new player’s first deadline 12 hours after player creation and keeps the cadence when a claim is late. Every available grant has a Claim button at the top of Home’s Updates section. Dismissing the card leaves a compact Claim button beside Updates. Send a push alert on the first grant and every fourth window thereafter (1, 5, 9, …), counting missed windows. Each unclaimed grant expires when the next grant becomes available. At most one grant is claimable at a time, even if several windows have elapsed. Expired alerts do not carry over. The server records each payout once. A grant already available when the cadence changes remains claimable.
 
 ### Purpose
 
@@ -198,4 +198,3 @@ Timers should name their cadence explicitly. “Next Game Day” and “Next Cas
 - Cash reservation and cancellation behavior.
 - Inflation controls for the player marketplace.
 - Whether dealer refreshes are identical at every Game Day boundary.
-
