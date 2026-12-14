@@ -16,7 +16,7 @@ The watch share sheet offers **Send in Grail** and **Share to another app**. Clo
 
 ## Simulated seller negotiations
 
-During The Essentials, Mara Ellis keeps a Valcour Classique available for the player after the Reef. This tutorial listing uses the shop’s guided conversation and formal offers. Cash reservations, expiration, capacity, seller counters and settlement remain server controlled. Other players cannot take the tutorial copy.
+During The Essentials, Mara Ellis keeps a Valcour Classique available for the player after the Reef. Mike directs the player to search for “Valcour”. Show the private listing in matching Market search results and leave it out of unfiltered Browse and Home previews. The player messages Mara before making a formal offer. Cash reservations, expiration, capacity, seller counters and settlement remain server controlled. Other players cannot take the tutorial copy.
 
 The five simulated sellers use personal profiles. Mara Ellis represents Hudson Watch Club, Evan Park represents Northstar Watches, Nico Reyes represents Arcade Collector, Vivian Shaw represents Crown & Caliber Co., and Kai Tanaka represents Pacific Timepieces. Keep the existing accounts, conversations and listings. The shared Marketplace maintains at least 100 discoverable watches from simulated sellers, in addition to eligible player listings. NPC stock refreshes each Game Day and sold watches are replenished when the server refreshes the marketplace. Existing listings keep their identities until they sell or retire.
 

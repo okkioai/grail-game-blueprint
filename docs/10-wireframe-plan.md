@@ -27,7 +27,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 **Required elements:**
 
 - Cash, Available Cash, Gold, and the game clock in the persistent top bar.
-- Live player identity, Reputation, rank, progress to the next rank, and a Career entry above updates. Badges remain inside Career.
+- Live player identity, Reputation, rank, progress to the next rank, and a Career entry above updates. The Room career summary and the Career screen share a prominent Leaderboard button. Back returns to the screen that opened the leaderboard.
 - The current claimable Cash grant stays first in Updates, with an outlined secondary Claim button and no gift icon.
 - One concise current mission direction with essential watch requirements and a direct primary action. Completed steps and repeated mission labels do not clutter Home.
 - Unread private-message previews and incoming offers use compact rows in reverse chronological order. Show only authoritative data; do not insert demo messages, money, or clearance timers.
@@ -228,7 +228,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Each detail: interactive badge, title, short theme description, distinct currently owned count and one card per requirement.
 - Owned, To collect and Coming later states. Future models retain Grail names and neutral silhouettes until released. Related references cannot satisfy an exact model requirement.
 - Before a sale or binding seller counteroffer, identify affected sets and whether a copy remains. Allow cancellation.
-- The tracked set shows “Tracking” with no removal action. Other sets offer “Track this set” to replace the selection. Home always shows the tracked set.
+- The tracked set shows “Tracking” with no removal action. Other sets offer “Track this set” to replace the selection. Tracking a set returns the player to Home and briefly highlights the newly tracked set. Respect reduced motion.
 - Explain that all required models must be owned at the same time to earn the badge. Selling the last copy of a required model changes its card to To collect and reduces the current ownership count. Keep the earned emblem visible even at zero owned. For example, a player can see “Badge earned” and “2 of 3 owned” together. A revealed Album card stays revealed.
 - Owned-watch inspection returns to the originating collection and restores its scroll position.
 - Horizontal Home-style location gallery: The Bronx, Manhattan, Miami, Tokyo and Dubai. Show Current location on the current card and darkened locked future illustrations, with a lock, page controls and next-card preview.
