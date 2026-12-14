@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Onboarding (14 December 2026) | All players follow The Essentials in chapter 02. This supersedes the earlier opening mission sequence and Saito Starter. | Preserve prior progress. Award the badge and 150 Reputation once for holding the Reef, Valcour Classique and Metro together. Choose another set after completion. |
 | Set sale notice (13 December 2026) | Warn before committing a watch required by any set, including untracked sets. | Identify all matching sets and distinguish the last copy from a spare. Allow the player to cancel. |
 | Set tracking (13 December 2026) | Always track exactly one set. Players can replace it but cannot clear it. | Default to the first set when no valid choice exists. Tracking affects the Home display only, never eligibility for other badges. |
 | Set badges (13 December 2026) | Earning a badge requires simultaneous ownership of all distinct models in the set. | Check one authoritative inventory snapshot. Past ownership and duplicate copies cannot fill missing requirements. The first completion permanently awards the badge. Selling any or all required watches changes only the current ownership count. Repeated completion cannot award a duplicate. |

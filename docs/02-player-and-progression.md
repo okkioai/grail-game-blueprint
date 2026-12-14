@@ -63,13 +63,13 @@ Rewards should favor meaningful outcomes over repetitive button presses. Simply 
 
 Home shows the player’s current profile, authoritative Reputation, rank, and progress to the next rank in a compact tappable card. The card opens Career; Career returns to Home with Back. The five-item dock is Room, Streets, Market, Watch box, and Chat. Chat opens the private-message inbox; each conversation retains its contextual Back action. Badges remain inside Career.
 
-Home tracks exactly one set. “View all” opens the gallery. The set row opens its detail where the player can replace their selection. Default to Saito Starter. Watch details list every matching set and identify the tracked one.
+Home tracks exactly one set. “View all” opens the gallery. The set row opens its detail where the player can replace their selection. Default to The Essentials. Watch details list every matching set and identify the tracked one.
 
 ## Career badges
 
 | Collection set | Size | Required models |
 | --- | --- | --- |
-| Saito Starter | 1 | saito:terrapin |
+| The Essentials | 3 | saito:reef, longpre:valcour-classique, saito:metro |
 | First Date | 3 | saito:metro, longpre:valcour-classique, longpre:bellevoile |
 | Shallow Water | 4 | saito:hadal, saito:leviathan, saito:reef, saito:ronin |
 | Wedding Weekend | 4 | longpre:noctelle, longpre:valcour, longpre:rivelle, cerar:epure |
@@ -106,7 +106,7 @@ Before committing a dealer sale, accepting a Marketplace bid or sending a seller
 
 **Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”.
 
-The server records awards when ownership changes, including Saito Starter when Fresh Mike gives the player the Terrapin. The presentation does not add condition, completeness, price or payment requirements.
+The server records awards when ownership changes, including the first completion of The Essentials. Existing Saito Starter awards stay on record. The presentation does not add condition, completeness, price or payment requirements.
 
 ## Location progression
 
@@ -114,7 +114,17 @@ Cities unlock permanently through completion of specific story missions. Gold an
 
 Reputation communicates career standing and may be used as a visible mission objective, but reaching a Reputation value alone does not open a city. Gold remains an optional capacity and acceleration currency rather than a gate on core advancement.
 
-## Story missions
+## The Essentials onboarding (14 December 2026)
+
+This opening replaces the previous mission tutorial for all players. Fresh Mike gives new players the Saito Terrapin. After the welcome card, his message leads to Collection Sets. Inspect The Essentials, try tracking it on Home, then visit Benny through Streets. Sell him the Terrapin. Follow his tip to the Auction House for the Saito Reef. Mike then recommends finding the Longpré Valcour Classique in the Market, messaging Hudson Watch Club and negotiating a Cash offer. Buy the Saito Metro from Mike.
+
+Credit all qualifying models currently held, whatever their source. Resume from the first missing piece. Preserve returning players’ inventory, existing trades, story history, unlocks, balances, Reputation and previous badges. Do not reissue the starter or require a second sale. Save progress on the account. Preserve normal capacity and price checks.
+
+The first simultaneous ownership of all three models awards the permanent badge and 150 Reputation in addition to ordinary trade rewards. There is no Cash award. Players can sell the watches for Cash and keep the badge. Return to Collection Sets to choose another set to track, with no Darius message. Choosing a new goal ends the tutorial and leaves normal play open.
+
+## Previous story missions
+
+These missions remain for compatibility with earlier clients and saved histories. The Essentials above takes precedence for the current onboarding flow.
 
 Missions are the ordered story path of GRAIL. Every player follows the same versioned sequence and has exactly one active mission. Account creation and profile reset activate Mission 1. Each mission presents visible objectives, advances only from authoritative game events or the deal ledger, completes once, and may permanently unlock characters, opportunities, narrative scenes, or cities.
 
