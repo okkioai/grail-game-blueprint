@@ -67,7 +67,7 @@ Home tracks exactly one set. “View all” opens the gallery. The set row opens
 
 ## Career badges
 
-| Launch set | Size | Required models |
+| Collection set | Size | Required models |
 | --- | --- | --- |
 | Saito Starter | 1 | saito:terrapin |
 | First Date | 3 | saito:metro, longpre:valcour-classique, longpre:bellevoile |
@@ -84,10 +84,13 @@ Home tracks exactly one set. “View all” opens the gallery. The set row opens
 | Court to Gala | 7 | pascal-perrane:annelor, pascal-perrane:orvanel-ii, pascal-perrane:nerivon, pascal-perrane:valcadre, pascal-perrane:virelle, pascal-perrane:rivanel, pascal-perrane:rivanel-i |
 | Awards Night | 4 | pascal-perrane:talvire, pascal-perrane:aurenne, pascal-perrane:rivanel-i, pascal-perrane:merival-iii |
 | Three Generations | 3 | pascal-perrane:merival, pascal-perrane:merival-ii, pascal-perrane:merival-iii |
+| Land, Sea & Air | 3 | zephyr:circuit, palermo:abisso-gmt, rheinwerk:field-officer-20 |
+| Against the Clock | 3 | zephyr:el-pulso-38, rheinwerk:estuary-chronograph, palermo:vela-rossa |
+| Masterpieces | 3 | zephyr:observatory-135, rheinwerk:estuary-perpetual, palermo:levante-calendario |
 
 Career uses the approved Home typography, colors and surfaces, with a compact profile, Reputation and rank, a prominent Leaderboard action, collection badges and a horizontal location gallery. The five-item dock remains available with Room selected; Career is reached from Home and has Back to Home. Cash grants and their claim controls do not appear in Career.
 
-Career shows 15 sets. Each detail includes the theme, interactive emblem and one card per required model. The six existing designs retain their artwork. Use temporary lettered emblems for the other nine. Existing event-based achievement data remains separate and is not reinterpreted as collection completion.
+Career shows 18 sets. Each detail includes the theme, interactive emblem and one card per required model. The six existing designs retain their artwork. Use temporary lettered emblems for the other twelve. Existing event-based achievement data remains separate and is not reinterpreted as collection completion.
 
 The detail shows distinct required models currently owned, using the authoritative inventory snapshot. Multiple instances count once. A related reference does not substitute for an explicitly required model. Owned cards open the existing watch detail and return to their originating collection.
 

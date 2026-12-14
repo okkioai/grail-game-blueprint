@@ -20,7 +20,8 @@ An open question does not make the entire system unconfirmed.
 | Reputation | Permanent and never decreases in the MVP | Poor deals cost liquidity, not career progress |
 | Story missions | Every player advances through the same ordered, versioned mission sequence; one mission is always active, creation/reset starts Mission 1, and authoritative game events atomically activate the next released mission | Story progress is persistent, cannot be skipped or completed twice, and never leaves the player without authored direction |
 | Locations | Story missions unlock cities permanently; Gold and Reputation do not open core cities directly | Geographic reach follows the authored narrative while Gold remains optional capacity and acceleration |
-| Launch sets and acquisition celebration (13 December 2026) | Use the 15 sets in chapter 02, starting with the gifted Terrapin. Show progress for each newly filled slot and celebrate each new permanent badge once. | Supersedes the six ten-model roster and makes completion possible within the Watch Box limit. |
+| Cross-brand sets (14 December 2026) | Append Land, Sea & Air, Against the Clock and Masterpieces to the original 15 sets in chapter 02. | Each requires one watch from each of Zephyr, Rheinwerk and Palermo. Keep existing requirements, tracked selections and earned badges. |
+| Launch sets and acquisition celebration (13 December 2026) | The original 15 sets in chapter 02 begin with the gifted Terrapin. Show progress for each newly filled slot and celebrate each new permanent badge once. | Supersedes the six ten-model roster and makes completion possible within the Watch Box limit. |
 | Career presentation (8 December 2026) | Compact profile and Reputation, prominent Leaderboard, six ten-model watch collections with short descriptions, then a swipeable location gallery. Future locations and unowned emblems are darkened. Career retains the five-item dock and Back to Home. No Career Cash grant or legacy goal cards. | Make collecting and geographic ambition visible while preserving authoritative story access and inventory |
 | Time | One Game Day equals three real hours | Eight opportunity-refresh cycles occur per real day |
 | Player actions | No energy system or action limit | The market refreshes, but the game does not stop play |
@@ -223,7 +224,7 @@ Confirmed: Keep collection count and estimated collection value visible on Home.
 
 ### Career collections and destination gallery — 8 December 2026
 
-Confirmed: Use the launch roster in chapter 02. Explain each series under its title. Show current distinct-model ownership and named future cards without releasing watches or awarding achievements in the client. Keep the approved badge inspection gestures and accessible reduced-motion/keyboard controls. Use the Home gallery pattern for current and locked future locations; preserve story-driven access. Cash grants are absent from Career. The simultaneous ownership rule is confirmed. Earned badges are permanent. The server records awards on acquisition.
+Confirmed: Use the current roster in chapter 02. Explain each series under its title. Show current distinct-model ownership and named future cards without releasing watches or awarding achievements in the client. Keep the approved badge inspection gestures and accessible reduced-motion/keyboard controls. Use the Home gallery pattern for current and locked future locations; preserve story-driven access. Cash grants are absent from Career. The simultaneous ownership rule is confirmed. Earned badges are permanent. The server records awards on acquisition.
 
 ### Cash grants on Home (14 December 2026)
 
