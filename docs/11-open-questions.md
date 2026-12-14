@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Offer revisions (14 December 2026) | Show the active offer on each watch and allow the buyer to revise it. | Keep one active offer per buyer and watch, with the same slot and expiry. |
 | Market search (14 December 2026) | After the Reef, Mike sends the player to search the Market for the Valcour and negotiate with Mara. | Show the private tutorial listing in matching searches. Keep existing ownership credit and one-time awards. |
 | Marketplace profiles (14 December 2026) | Use the five existing characters’ personal names and distinct illustrated snapshots in place of shop handles and initials. | Players recognize the same seller from listing to chat. Mara Ellis offers the tutorial Valcour. Keep account IDs, existing trades and game rules intact. |
 | Onboarding (14 December 2026) | All players follow The Essentials in chapter 02. This supersedes the earlier opening mission sequence and Saito Starter. | Preserve prior progress. Award the badge and 150 Reputation once for holding the Reef, Valcour Classique and Metro together. Choose another set after completion. |

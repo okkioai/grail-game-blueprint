@@ -160,6 +160,8 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Active slot count.
 - Post action.
 
+Show the buyer’s active amount on Browse cards. For that watch, replace Make an offer with Revise offer and prefill the existing amount. Show any seller counter before confirmation.
+
 **States:** Valid offer, insufficient Cash, no free slot, Gold expansion prompt, and posted offer.
 
 ## WF-09 — Active marketplace offers

@@ -132,6 +132,10 @@ The owner notification needs to answer:
 
 It should be possible to make the decision quickly without navigating through several unrelated screens.
 
+## Revising an offer
+
+A buyer can have one active offer per watch instance. Show the current amount in Market and let the buyer revise it. A confirmed revision replaces the previous amount, keeps the original expiration and slot, and adjusts reserved Cash by the difference. Once the offer closes, the buyer can make a fresh offer if the watch is still available.
+
 ## Marketplace safeguards
 
 The MVP specification still needs rules for:
@@ -187,7 +191,6 @@ Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted
 ## Open tuning
 
 - Offer cancellation timing.
-- Whether buyers can edit an offer.
 - Number of permanent slots added per Gold purchase and the maximum capacity.
 - Gold cost for capacity.
 - Price bounds and abuse controls.
