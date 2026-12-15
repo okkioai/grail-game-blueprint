@@ -1,6 +1,6 @@
 # Core loop, time, and economy
 
-> **Current playtest.** Gold, its storefront, and all optional Gold-funded actions are paused in the current playtest. No new Gold is earned. Existing balances and unlocked capacity are retained. Cash trading, timed bank clearance, and Reputation-based Watch Box expansion continue.
+> **Current playtest.** Gold, its storefront, and all optional Gold-funded actions are paused in the current playtest. No new Gold is earned. Existing balances and unlocked capacity are retained. Cash trading and timed bank clearance continue. Reputation does not increase Watch Box capacity.
 
 [← Blueprint index](../README.md)
 
@@ -102,7 +102,6 @@ Gold is earned through progression and can also be purchased. It may be used to:
 
 - Enter more than two auctions in a Game Day.
 - Permanently unlock more active marketplace offer slots.
-- Permanently purchase more watch space.
 - Clear an earned sale immediately instead of waiting for the bank.
 
 Gold never:
@@ -131,7 +130,7 @@ The initial package ladder is:
 | Gold Safe | $19.99 |
 | Gold Vault | $49.99 |
 
-Exact Gold quantities and larger-package bonuses remain open until the Gold costs of watch space, offer slots, auction entries, and bank clearance are simulated together. The launch storefront does not require a $99.99 package.
+Exact Gold quantities and larger-package bonuses remain open until the Gold costs of offer slots, auction entries, and bank clearance are simulated together. The launch storefront does not require a $99.99 package.
 
 The store shows the current Gold balance, exact package contents, local purchase price, and honest value comparison. Standard packages do not contain Cash, watches, randomized rewards, or mystery contents.
 

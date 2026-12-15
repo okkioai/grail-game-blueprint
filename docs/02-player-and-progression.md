@@ -14,7 +14,7 @@ The room is both the first headquarters and the emotional baseline for the caree
 |---|---|---|
 | Cash | Working capital for the first deals | Exact starting amount |
 | Watches | One Saito Terrapin, gifted by Fresh Mike | Exact condition and completeness |
-| Inventory | Five watch slots; the Terrapin occupies one | Expansion pacing |
+| Inventory | Five watch slots; the Terrapin occupies one | Fixed capacity |
 | Reputation | Near zero | Exact initial value and first threshold |
 | Gold | Optional capacity and acceleration currency | Initial grant and early reward cadence |
 | Location | New York City bedroom and first local market | Exact dealer count and neighborhood presentation |
@@ -47,7 +47,6 @@ Rewards should favor meaningful outcomes over repetitive button presses. Simply 
 
 ### What Reputation unlocks
 
-- Larger watch boxes at selected career thresholds.
 - Higher-value opportunities and dealers.
 - Future progression features that communicate expertise and reach.
 
@@ -204,9 +203,9 @@ The visible progress period matters. A city should become an earned aspiration r
 
 ## Inventory progression
 
-The player begins with five watch slots. Larger watch boxes can unlock through Reputation as permanent progression. Gold can also purchase permanent watch-space expansion, provided the free progression path remains usable.
+New players have five Watch Box slots. Reputation, badges and Gold do not unlock additional slots. Players retain any capacity already unlocked.
 
-Inventory expansion should be meaningful but not eliminate scarcity too quickly. The strategic question—what deserves a slot?—should survive throughout the game.
+A full Watch Box requires a sale before the next acquisition.
 
 ## Player flow: opening a location
 
@@ -237,6 +236,5 @@ It also needs incomplete, in-progress, and earned Badge states.
 - Reputation rewards by action.
 - Mission ordering, objective pacing, and city-unlock timing.
 - Number of MVP locations.
-- Timing and price of inventory expansions.
 - Whether the player's room itself visually upgrades within the MVP.
 

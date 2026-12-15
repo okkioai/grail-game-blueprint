@@ -54,7 +54,7 @@ An open question does not make the entire system unconfirmed.
 | Starting inventory (15 December 2026) | New players start with five Watch Box slots, including the slot occupied by the Terrapin. | Preserve existing capacity and earned expansions. |
 | Starting watch | Every new player begins with a Saito Terrapin gifted by Fresh Mike; it is the sole starter catalog reference | Mission 1 teaches dealer selling with this exact instance before later watches enter the loop |
 | Watch album | Watch Box has Inventory and Album views; the Album shows four model cards per row with every model name visible, images permanently reveal after first ownership, and a revealed card lifts to a centered focus state before a second tap flips it for brand and model history | Collection discovery persists beyond current ownership without consuming watch slots, while the two-step focus interaction keeps dense cards readable |
-| Watch capacity | Gold purchases permanent watch-space expansion; Reputation also provides a progression path | Paid capacity accelerates growth without making the free route impossible |
+| Watch capacity (15 December 2026) | Five fixed slots for new players. No unlocks through Reputation, badges or Gold. Retain existing capacity. | A full Watch Box requires a sale to make space. |
 | Gold storefront | Five fixed package price points from $1.99 to $49.99 | Players can purchase Gold directly without Cash, watches, or randomized contents in standard packages |
 | Home and navigation (7 December 2026) | Compact Home career summary above concise actionable updates. Dock: Room, Streets, Market, Watch box, Chat. Career opens from the Home summary, with Back to Home; badges remain in Career | Keep player progress visible while distinguishing persistent status from grants, the current mission, unread chats, and incoming offers |
 | Activity feed | Keep the current claimable Cash grant first in Updates. A compact Claim button remains after dismissal. show unread private-message previews and incoming offers as compact rows around the one current mission direction. Individual notices and completed-mission cards can be dismissed by swipe or button. Mission completion remains recorded. Dismissing a notice does not collect or cancel its underlying grant or offer. Offers remain available in Marketplace Sell; Career has no Cash-grant controls. | Keep the feed clear while preserving access to pending actions |
@@ -167,13 +167,8 @@ For dealer selling:
 
 ### Inventory
 
-- At which Reputation thresholds do larger boxes unlock?
-- How many slots does each expansion add?
-- Is Gold expansion permanent?
-- How early can a player buy capacity?
 - How does the game handle an auction when the final slot disappears?
-- Does Gold buy individual watch spaces or staged box upgrades?
-- What is the maximum Gold-purchased capacity?
+- Flight Captain and Court to Gala each require seven simultaneous watches. How should five-slot players complete those sets?
 
 **Why it matters:** Capacity must create strategy without becoming a constant frustration or disappearing too early.
 

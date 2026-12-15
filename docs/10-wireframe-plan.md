@@ -209,9 +209,9 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Condition, completeness, and configuration.
 - No direct dealer-sell action; selling begins by visiting a dealer and choosing Sell.
 - Marketplace status.
-- Capacity progress or expansion.
+- Occupied and available slots, with no expansion prompt.
 
-**States:** Open slot, full box, pending offer, newly acquired watch, selected watch, capacity expansion, undiscovered Album model, newly revealed Album model, previously owned but no-longer-held model, one focused Album card, and one flipped Album card.
+**States:** Open slot, full box, pending offer, newly acquired watch, selected watch, undiscovered Album model, newly revealed Album model, previously owned but no-longer-held model, one focused Album card, and one flipped Album card.
 
 ## WF-12 — Career and collections
 

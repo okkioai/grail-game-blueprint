@@ -1,6 +1,6 @@
 # Inventory, watches, and content
 
-> **Current playtest.** During the Gold pause, paid inventory expansion is unavailable. Players retain previously unlocked slots and can still earn slots through Reputation.
+> **Confirmed rule (15 December 2026).** Watch Box capacity is fixed. Players keep previously unlocked capacity.
 
 [← Blueprint index](../README.md)
 
@@ -10,7 +10,7 @@
 
 The player begins with **five watch slots**.
 
-Every owned watch occupies one slot and ties up Cash. A full box prevents another acquisition until the player sells a watch or expands capacity.
+Every owned watch occupies one slot and ties up Cash. A full box prevents another acquisition until the player sells a watch.
 
 The limitation is not administrative clutter. It creates the question: **does this opportunity deserve one of my slots?**
 
@@ -28,7 +28,7 @@ Each occupied slot should make the watch commercially legible:
 - Marketplace offer status.
 - Dealer sale entry point.
 
-The screen must also make empty slots obvious and explain how capacity expands.
+The screen must also make empty slots and the current capacity clear.
 
 ## Watch album
 
@@ -54,11 +54,11 @@ When the box is full:
 - A new purchase cannot complete.
 - Cash must not leave the account.
 - An auction win must not be possible unless capacity was validated before bidding.
-- The player should be directed toward selling, declining, or expanding.
+- The player should be directed toward selling or declining.
 
 The warning should appear before the final commitment, not as a surprise afterward.
 
-## Capacity progression
+## Fixed capacity
 
 Reputation can unlock larger watch boxes as permanent progression. Gold can also purchase permanent watch-space expansion.
 
@@ -206,8 +206,5 @@ For the MVP, depth is more valuable than breadth. A smaller catalog should still
 - Number of variations per family.
 - Value ranges and rarity weights.
 - Which facts appear on each watch state.
-- Reputation thresholds for larger boxes.
-- Gold cost of permanent capacity.
-- Whether Gold purchases individual slots or staged box upgrades, and the maximum capacity.
 - How additional configuration images should extend the one-image-per-reference baseline.
 

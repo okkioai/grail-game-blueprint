@@ -15,7 +15,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 - Rookie dealer starting in a New York City bedroom.
 - Cash, Gold, and permanent Reputation.
 - Five-slot starting watch box.
-- Permanent watch-space and marketplace-offer capacity purchasable with Gold alongside free progression.
+- Fixed Watch Box capacity and separate marketplace offer capacity.
 - Mission-based permanent city progression, Career badges, and return travel.
 - One Game Day every three real hours.
 - Cash grant every four Game Days (12 real hours), with a notification for the first grant only.
@@ -59,7 +59,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 - First valid acceptance wins.
 - Reserved Cash.
 - Three starting active offer slots.
-- Gold-based capacity expansion.
+- Gold-based marketplace offer capacity expansion.
 
 ### Content
 
