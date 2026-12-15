@@ -227,7 +227,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Fill the emblem and progress meter from the previous count to the new count. On first completion reveal full color, then spin the badge with confetti. Reduced motion shows the final state immediately. Keep earned emblems colorful even after sales.
 - Each detail: interactive badge, title, short theme description, distinct currently owned count and one card per requirement.
 - Owned, To collect and Coming later states. Future models retain Grail names and neutral silhouettes until released. Related references cannot satisfy an exact model requirement.
-- Before a sale or binding seller counteroffer, identify affected sets and whether a copy remains. Allow cancellation.
+- Before a sale or binding seller counteroffer, show one modal with each affected tracked, unearned set’s badge and name. Explain whether a copy remains. Include yellow Continue and secondary Cancel buttons. Skip the modal if no set qualifies.
 - The tracked set shows “Tracking” with no removal action. Other sets offer “Track this set” to replace the selection. Tracking a set returns the player to Home and briefly highlights the newly tracked set. Respect reduced motion.
 - Explain that all required models must be owned at the same time to earn the badge. Selling the last copy of a required model changes its card to To collect and reduces the current ownership count. Keep the earned emblem visible even at zero owned. For example, a player can see “Badge earned” and “2 of 3 owned” together. A revealed Album card stays revealed.
 - Owned-watch inspection returns to the originating collection and restores its scroll position.
@@ -236,7 +236,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Five-item primary dock and Back to Home. Cash-grant controls and legacy challenge-goal cards are absent from Career.
 - Badge turning/tilting, tap to flip, momentum, keyboard access and reduced-motion behavior.
 
-**States:** Current and locked destination previews; owned and missing current models; named future models; badge front/reverse; reduced motion. Show the earned state from the permanent award record, including after a sale. A sale warning for a completed set confirms that the badge stays earned.
+**States:** Current and locked destination previews; owned and missing current models; named future models; badge front/reverse; reduced motion. Show the earned state from the permanent award record, including after a sale. Exclude earned sets from sale warnings.
 
 ## WF-13 — Dealer sourcing request
 

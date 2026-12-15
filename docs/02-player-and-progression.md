@@ -102,7 +102,7 @@ Location cards use the Home gallery interaction, with a partial next-card previe
 
 **Permanent set badges (13 December 2026).** The first time a player completes a set, they earn its badge forever. Record the award once in the player’s persistent profile. The badge stays earned even if the player later sells every watch in the set. Reassembling the set never grants a second badge. Show current ownership separately from the permanent award.
 
-Before committing a dealer sale, accepting a Marketplace bid or sending a seller counteroffer that can be accepted without further approval, show every set requiring that model, including untracked sets. Explain whether the sale removes the last copy or leaves another copy, and allow cancellation before committing. For completed sets, make clear that the player keeps the badge.
+Before committing a dealer sale, accepting a Marketplace bid or sending or revising a binding seller counteroffer, warn only about sets the player tracks and has yet to earn. Show the name and badge of each qualifying set that requires this model in one in-app dialog. Explain whether the sale removes the last copy or leaves another copy. Offer a yellow Continue button and a Cancel button. Skip the set warning if no set qualifies. An earned badge permanently exempts that set, even if the player later loses a required watch.
 
 **Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”.
 
