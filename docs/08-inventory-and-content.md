@@ -60,11 +60,7 @@ The warning should appear before the final commitment, not as a surprise afterwa
 
 ## Fixed capacity
 
-Reputation can unlock larger watch boxes as permanent progression. Gold can also purchase permanent watch-space expansion.
-
-The free path must remain credible. Gold is an acceleration option, not the only practical way to continue dealing.
-
-Expansion should be paced so that inventory remains a meaningful constraint at higher levels. Whether Gold purchases individual slots or staged box upgrades remains open.
+New players have five Watch Box slots. Reputation, badges and Gold do not increase capacity. Keep previously unlocked slots and hide slot purchase and expansion prompts. When the box is full, the player must sell a watch before acquiring another one.
 
 ## MVP catalog size
 
