@@ -14,7 +14,7 @@ The room is both the first headquarters and the emotional baseline for the caree
 |---|---|---|
 | Cash | Working capital for the first deals | Exact starting amount |
 | Watches | One Saito Terrapin, gifted by Fresh Mike | Exact condition and completeness |
-| Inventory | Six watch slots; the Terrapin occupies one | Expansion pacing |
+| Inventory | Five watch slots; the Terrapin occupies one | Expansion pacing |
 | Reputation | Near zero | Exact initial value and first threshold |
 | Gold | Optional capacity and acceleration currency | Initial grant and early reward cadence |
 | Location | New York City bedroom and first local market | Exact dealer count and neighborhood presentation |
@@ -204,7 +204,7 @@ The visible progress period matters. A city should become an earned aspiration r
 
 ## Inventory progression
 
-The player begins with six watch slots. Larger watch boxes can unlock through Reputation as permanent progression. Gold can also purchase permanent watch-space expansion, provided the free progression path remains usable.
+The player begins with five watch slots. Larger watch boxes can unlock through Reputation as permanent progression. Gold can also purchase permanent watch-space expansion, provided the free progression path remains usable.
 
 Inventory expansion should be meaningful but not eliminate scarcity too quickly. The strategic question—what deserves a slot?—should survive throughout the game.
 

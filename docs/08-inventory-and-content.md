@@ -8,7 +8,7 @@
 
 ### Confirmed rule
 
-The player begins with **six watch slots**.
+The player begins with **five watch slots**.
 
 Every owned watch occupies one slot and ties up Cash. A full box prevents another acquisition until the player sells a watch or expands capacity.
 

@@ -14,7 +14,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 
 - Rookie dealer starting in a New York City bedroom.
 - Cash, Gold, and permanent Reputation.
-- Six-slot starting watch box.
+- Five-slot starting watch box.
 - Permanent watch-space and marketplace-offer capacity purchasable with Gold alongside free progression.
 - Mission-based permanent city progression, Career badges, and return travel.
 - One Game Day every three real hours.

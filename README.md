@@ -18,7 +18,7 @@ This repository is the living design blueprint for the MVP. It records the rules
 
 You are not opening loot boxes or collecting static cards. You are building a dealing career.
 
-At first, every purchase matters. Six inventory slots make space scarce. A poor deal can tie up most of your Cash. A sharp rebuttal can improve a price. A specialist dealer may offer the fastest exit. An auction may tempt you past your margin. A player on the other side of the market may be looking for exactly what you own.
+At first, every purchase matters. Five inventory slots make space scarce. A poor deal can tie up most of your Cash. A sharp rebuttal can improve a price. A specialist dealer may offer the fastest exit. An auction may tempt you past your margin. A player on the other side of the market may be looking for exactly what you own.
 
 Over time, profitable decisions create buying power. Meaningful actions earn permanent Reputation. Reputation reveals better locations, and Gold opens them. The rooms become more impressive, the characters more connected, and the watches more consequential—but the heart of the game remains the same: **is this a good deal?**
 
@@ -72,7 +72,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - The Gold storefront launches with fixed packages from $1.99 to $49.99; package quantities remain an economy-tuning decision.
 - Player-owned watches are automatically discoverable in the marketplace, except for specific instances supplied by story missions.
 - Buyers post model-specific Cash offers; matching owners receive notifications.
-- The player begins with six watch slots and three active marketplace offer slots.
+- The player begins with five watch slots and three active marketplace offer slots.
 - The MVP targets roughly six to ten recognizable watch families.
 
 ## Blueprint index

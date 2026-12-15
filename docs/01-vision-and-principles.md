@@ -58,7 +58,7 @@ The product supports both quick check-ins and longer sessions:
 The MVP uses a small set of understandable constraints:
 
 - Limited Cash.
-- Six starting inventory slots.
+- Five starting inventory slots.
 - Dealer patience during negotiation.
 - Two free auction entries per Game Day.
 - Three free active marketplace offer slots.

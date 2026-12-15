@@ -51,7 +51,7 @@ An open question does not make the entire system unconfirmed.
 | Marketplace offer expiry | New player and NPC shop offers expire 72 real-world hours after posting. Counteroffers keep the original deadline. Offers posted before rollout keep their original deadline. | Expiry releases the buyer’s reserved Cash and offer slot. |
 | Marketplace offer entry | Buyers select a watch in Browse and open its dedicated offer screen from the watch details | The Offers tab manages existing offers |
 | Offer capacity | Three active slots initially; Gold permanently adds more | Paid capacity expands parallel demand, not watch purchasing power |
-| Starting inventory | Six watch slots | Ownership has a clear opportunity cost |
+| Starting inventory (15 December 2026) | New players start with five Watch Box slots, including the slot occupied by the Terrapin. | Preserve existing capacity and earned expansions. |
 | Starting watch | Every new player begins with a Saito Terrapin gifted by Fresh Mike; it is the sole starter catalog reference | Mission 1 teaches dealer selling with this exact instance before later watches enter the loop |
 | Watch album | Watch Box has Inventory and Album views; the Album shows four model cards per row with every model name visible, images permanently reveal after first ownership, and a revealed card lifts to a centered focus state before a second tap flips it for brand and model history | Collection discovery persists beyond current ownership without consuming watch slots, while the two-step focus interaction keeps dense cards readable |
 | Watch capacity | Gold purchases permanent watch-space expansion; Reputation also provides a progression path | Paid capacity accelerates growth without making the free route impossible |
