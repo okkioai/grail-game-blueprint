@@ -233,7 +233,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Owned-watch inspection returns to the originating collection and restores its scroll position.
 - Horizontal Home-style location gallery: The Bronx, Manhattan, Miami, Tokyo and Dubai. Show Current location on the current card and darkened locked future illustrations, with a lock, page controls and next-card preview.
 - Automatic permanent city access remains controlled by the required story mission. Previewing a card never grants access.
-- Five-item primary dock and Back to Home. Cash-grant controls and legacy challenge-goal cards are absent from Career.
+- Back to Home with no primary dock. Cash-grant controls and legacy challenge-goal cards are absent from Career.
 - Badge turning/tilting, tap to flip, momentum, keyboard access and reduced-motion behavior.
 
 **States:** Current and locked destination previews; owned and missing current models; named future models; badge front/reverse; reduced motion. Show the earned state from the permanent award record, including after a sale. Exclude earned sets from sale warnings.

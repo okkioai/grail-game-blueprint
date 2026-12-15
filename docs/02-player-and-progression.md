@@ -88,7 +88,7 @@ Home tracks exactly one set. “View all” opens the gallery. The set row opens
 | Against the Clock | 3 | zephyr:el-pulso-38, rheinwerk:estuary-chronograph, palermo:vela-rossa |
 | Masterpieces | 3 | zephyr:observatory-135, rheinwerk:estuary-perpetual, palermo:levante-calendario |
 
-Career uses the approved Home typography, colors and surfaces, with a compact profile, Reputation and rank, a prominent Leaderboard action, collection badges and a horizontal location gallery. The five-item dock remains available with Room selected; Career is reached from Home and has Back to Home. Cash grants and their claim controls do not appear in Career.
+Career uses the approved Home typography, colors and surfaces, with a compact profile, Reputation and rank, a prominent Leaderboard action, collection badges and a horizontal location gallery. Career opens from Home without the primary dock. Back returns to Home. Cash grants and their claim controls do not appear in Career.
 
 Career shows 18 sets. Each detail includes the theme, interactive emblem and one card per required model. The six existing designs retain their artwork. Use temporary lettered emblems for the other twelve. Existing event-based achievement data remains separate and is not reinterpreted as collection completion.
 
