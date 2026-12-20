@@ -83,6 +83,8 @@ The mechanic should not become a narrow reflex test. Knowledge and reading chara
 
 ## Step 4: Dealer response
 
+**Confirmed purchase limit:** A dealer can take back a discount during haggling, up to the original asking price. Neither the displayed offer nor the agreed purchase price can exceed that ask. A separately accepted coin toss adjusts the agreed price afterward and can take the final charge above the ask.
+
 When the rebuttal and press succeed, the dealer lowers the price and answers with another fact or claim about the watch.
 
 The response serves three jobs:
