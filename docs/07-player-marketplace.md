@@ -84,7 +84,7 @@ Browse draws from the shared server inventory and excludes the viewer’s own wa
 
 Browse supports sorting and filtering before pagination. Keep the current search when changing or clearing filters. Minimum and maximum asking prices are inclusive and either can be left blank. Returning from a listing retains the chosen sort and filters.
 
-Playtest configuration: Recommended keeps the existing daily rotation. Offer price in both directions, newest listings first, and popularity by distinct human buyers who made offers on a model over the last seven days. The popularity window is provisional. Allow filtering by brand and setting the maximum price to the player's available Cash.
+Playtest configuration: Recommended keeps the existing daily rotation. Offer price in both directions, newest listings first, and popularity by distinct human buyers who made offers on a model over the last seven days. The popularity window is provisional. Players search by brand in the existing search field and can combine that search with any sort and price range. The maximum price can be set to the player's available Cash.
 
 Owners can hide an individual watch from Marketplace discovery to stop new offers. Hidden watches stay visible to their owner in Sell and can be made discoverable again. Existing offers are still available to review until resolved or expired.
 
