@@ -8,6 +8,10 @@ Negotiation should be the signature action of GRAIL: readable, tense, repeatable
 
 The player does not drag a price slider. They read a claim, choose evidence, and press to apply pressure while deciding how far to push a dealer whose patience is running out.
 
+## Dealer opening prices (current playtest)
+
+Players may buy directly at the quoted Cash price from the watch details or start a negotiation. Regular dealer sales offer Accept, Reject and Haggle before the first spin. Haggle uses the current three-round dealer-first standoff in place of the single case described below for this playtest. Keep the guided first haggle and fixed mission payouts intact. Direct deals earn normal transaction rewards without a successful haggle bonus or coin toss.
+
 ## The cycle
 
 ```text

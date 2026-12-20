@@ -93,7 +93,7 @@ The game may withhold advanced or uncertain information in later versions, but t
 ## Buying from a dealer
 
 1. Review the watch and known facts.
-2. Enter negotiation.
+2. Choose **Buy** at the displayed asking price to go straight to the Cash purchase in step 6, or **Negotiate** to continue below.
 3. Respond to the dealer's price claim.
 4. Improve the price if the rebuttal and pressure action succeed.
 5. Accept the current price, continue, or leave.
@@ -112,6 +112,8 @@ Every dealer buys every watch. A specialist gives a stronger opening offer for a
 This guarantees a liquidity route. The player is never permanently trapped with an unwanted watch simply because no perfect buyer appears.
 
 ### Selling flow
+
+**Current playtest (PRO-453)** — Outside the guided first haggle and fixed payouts, show the opening price, known acquisition cost and projected gain or loss. **Accept** settles at that price, **Reject** keeps the watch, and **Haggle** starts the existing dealer-first standoff for the case step below.
 
 1. Select an owned watch from an opened dealer's **Sell** view.
 2. Review the dealer's opening Cash offer and the reason for it.

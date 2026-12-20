@@ -86,7 +86,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Available Cash.
 - Known facts.
 - Inventory warning.
-- Negotiate and leave actions.
+- Buy at the displayed asking price, negotiate, or leave using back navigation.
 
 **States:** Normal, insufficient Cash, full inventory, and incomplete information if later used.
 
@@ -115,7 +115,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Selected watch.
 - Acquisition cost.
 - Dealer specialty fit.
-- Opening Cash offer.
+- Opening Cash offer with projected profit or loss when cost is known. Regular playtest sales show Accept, Reject and Haggle before the standoff.
 - Value-supporting facts.
 - Selling pressure control.
 - Accept and leave actions.
