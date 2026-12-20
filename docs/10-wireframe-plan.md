@@ -189,6 +189,8 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Accept and ignore.
 - Bank-clearance result after a successful transfer.
 
+When a player shares their own listing with a shop, keep the conversation open. Show any new bid as a standard offer card in that thread. A pass is conversational. Reuse existing live cards on repeat shares.
+
 **States:** New offer, multiple eligible watches, already accepted elsewhere, successful transfer, stale watch state, and expired offer.
 
 ## WF-11 — Watch box
