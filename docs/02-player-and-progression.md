@@ -135,6 +135,8 @@ Authenticated tester tools may reset the tester's own story profile into any mis
 
 The Home screen keeps one persistent mission-direction card for the first incomplete objective of the active mission. When that objective is an incoming message, Home shows the closed sender-specific message card instead of a generic objective card. Every other objective uses a concise neutral card with the current objective, essential requirements, and a direct action to the relevant screen. Home omits repeated labels and completed-step history; server mission progress is unchanged. The card disappears when no mission objective is active.
 
+**Mission briefing recovery (PRO-456).** From Next step on Home, a player can reread the active dealer’s instructions and see the current action after an interruption or restart. Keep incoming messages on their existing message control. Reading and dismissing a briefing never advances an objective, restarts a conversation, or grants rewards. Use the current saved objective to resume play.
+
 The first mission is **The Introduction**:
 
 1. A closed text-message card from Fresh Mike appears prominently on the Home screen as “New message from Mike.” Selecting **View** opens a dialogue overlay above the dimmed Home screen with Mike's 2D character art, a typed text bubble, and an action leading to the Streets map.
