@@ -82,6 +82,10 @@ Watches supplied as specific story instances stay out of the player marketplace.
 
 Browse draws from the shared server inventory and excludes the viewer’s own watches. The Marketplace displays only the seller’s public handle and avatar. Browse shows the first 20 matching watches and adds up to 20 more with each **See more** action. Returning from a listing restores the search, loaded results, and scroll position.
 
+Browse supports sorting and filtering before pagination. Keep the current search when changing or clearing filters. Minimum and maximum asking prices are inclusive and either can be left blank. Returning from a listing retains the chosen sort and filters.
+
+Playtest configuration: Recommended keeps the existing daily rotation. Offer price in both directions, newest listings first, and popularity by distinct human buyers who made offers on a model over the last seven days. The popularity window is provisional. Allow filtering by brand and setting the maximum price to the player's available Cash.
+
 Owners can hide an individual watch from Marketplace discovery to stop new offers. Hidden watches stay visible to their owner in Sell and can be made discoverable again. Existing offers are still available to review until resolved or expired.
 
 On acquisition the server sets the asking price to the watch's estimated market value. This price stays fixed until the owner edits it. Hiding or relisting a watch preserves its price. The asking price signals the owner’s preference to buyers.

@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Marketplace Browse (20 December 2026) | Players can sort and filter matching listings, including by asking price. | Apply filters and sort before pagination. Preserve search, sort and filters when returning from a watch. |
 | Dealer purchase haggling (20 December 2026) | The opening ask is the maximum negotiated purchase price. | Dealers can recover discounts. Only a separately accepted coin toss can raise the final charge above the ask. Dealer sales are unchanged. |
 | Market search (14 December 2026) | After the Reef, Mike sends the player to search the Market for the Valcour and negotiate with Mara. | Show the private tutorial listing in matching searches. Keep existing ownership credit and one-time awards. |
 | Marketplace profiles (14 December 2026) | Use the five existing characters’ personal names and distinct illustrated snapshots in place of shop handles and initials. | Players recognize the same seller from listing to chat. Mara Ellis offers the tutorial Valcour. Keep account IDs, existing trades and game rules intact. |
