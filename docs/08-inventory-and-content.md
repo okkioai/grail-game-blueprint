@@ -60,7 +60,7 @@ The warning should appear before the final commitment, not as a surprise afterwa
 
 ## Fixed capacity
 
-New players have five Watch Box slots. Reputation, badges and Gold do not increase capacity. Keep previously unlocked slots and hide slot purchase and expansion prompts. When the box is full, the player must sell a watch before acquiring another one.
+New players have five Watch Box slots. Reputation, badges and Gold do not increase capacity. Keep previously unlocked slots. After the last real slot, show an unnumbered yellow plus tile. Tapping it explains that extra slots will be available to buy in a future update and that selling a watch frees space now. This preview does not count toward capacity or initiate a purchase. When the box is full, the player must sell a watch before acquiring another one.
 
 ## MVP catalog size
 
