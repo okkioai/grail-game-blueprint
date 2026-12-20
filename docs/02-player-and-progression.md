@@ -95,7 +95,7 @@ The detail shows distinct required models currently owned, using the authoritati
 
 **Set watch details (PRO-455).** Selecting a released model in a set opens a compact Marketplace-style detail screen with its brand, name and model specifications. Show missing artwork in grayscale and owned artwork in color. Once Marketplace is unlocked, **Find in market** opens an exact reference search. An empty result keeps the search editable and Back returns to the originating set. This view grants no ownership or discovery credit.
 
-Models not yet released remain visible as named **Coming later** cards with neutral silhouettes. Available missing models are dimmed; owned models show their artwork. Presentation metadata does not release models, create inventory or award server achievements. Runtime Grail names remain separate from internal historical research.
+Every set uses available catalog models. Watches absent from the player’s Watch Box appear in grayscale. Owned watches appear in color. Presentation metadata does not release models, create inventory or award server achievements. Runtime Grail names remain separate from internal historical research.
 
 Location cards use the Home gallery interaction, with a partial next-card preview, user-controlled horizontal swiping and page controls. The Bronx is labeled **Current location** when current. Manhattan is the next destination; Miami, Tokyo and Dubai are future previews. Locked illustrations are darkened and show a lock. Viewing them cannot unlock or travel to a destination; access continues to come from authoritative story progression.
 
