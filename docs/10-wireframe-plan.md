@@ -49,7 +49,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **Required elements:**
 
-- Location list or map.
+- Location list or map. On the Bronx map, display a large live game clock to the right of The Bronx on the same line, separate from Available Cash. Use compact 12-hour time such as 12:34AM and the existing three-hour Game Day.
 - Reputation requirement.
 - Permanent-open state.
 - Dealer portraits and specialties.
