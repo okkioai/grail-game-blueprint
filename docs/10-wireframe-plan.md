@@ -29,7 +29,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Cash, Available Cash, Gold, and the game clock in the persistent top bar.
 - Live player identity, Reputation, rank, progress to the next rank, and a Career entry above updates. The Room career summary shows the player's global Leaderboard position and a right arrow in a tappable row. After a purchase or sale, finish counting Reputation before revealing any improvement in Leaderboard position with a confetti burst. Skip the extra celebration if the position is unchanged. Reduced motion shows final values immediately. Career retains its yellow Leaderboard button. Back returns to the screen that opened the leaderboard.
 - The current claimable Cash grant stays first in Updates, with an outlined secondary Claim button and no gift icon.
-- A Briefing link beside Next step reopens the active dealer instructions in a sheet with the current objective. Preserve the original message control on message steps.
+- A **See more** link beside Next step reopens the active dealer instructions in a sheet with the current objective. Preserve the original message control on message steps.
 - One concise current mission direction with essential watch requirements and a direct primary action. Completed steps and repeated mission labels do not clutter Home.
 - Unread private-message previews and incoming offers use compact rows in reverse chronological order. Show only authoritative data; do not insert demo messages, money, or clearance timers.
 - Dismiss individual feed cards and completed-mission cards by swiping horizontally or using their dismiss button. Dismissing a completed-mission card preserves the recorded mission completion.
