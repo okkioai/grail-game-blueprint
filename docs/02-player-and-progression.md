@@ -97,6 +97,8 @@ The detail shows distinct required models currently owned, using the authoritati
 
 Every set uses available catalog models. Watches absent from the player’s Watch Box appear in grayscale. Owned watches appear in color. Presentation metadata does not release models, create inventory or award server achievements. Runtime Grail names remain separate from internal historical research.
 
+A small info icon beside the current rank on Career opens a list of Reputation sources and explains the rank interval. Location previews with no playable unlock are labeled **Coming soon**. A rank increase alone does not open a location.
+
 Location cards use the Home gallery interaction, with a partial next-card preview, user-controlled horizontal swiping and page controls. The Bronx is labeled **Current location** when current. Manhattan is the next destination; Miami, Tokyo and Dubai are future previews. Locked illustrations are darkened and show a lock. Viewing them cannot unlock or travel to a destination; access continues to come from authoritative story progression.
 
 **Confirmed set completion (13 December 2026).** A player earns a set badge only when the authoritative inventory contains every distinct required model at the same time. A ten-watch set requires all ten together. Selling the only copy of a required model before completion removes its credit until the player owns it again. Album reveals and past ownership never fill a missing slot. Tracking does not affect badge eligibility.

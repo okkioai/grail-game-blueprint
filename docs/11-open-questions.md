@@ -42,6 +42,7 @@ An open question does not make the entire system unconfirmed.
 | Dealer selling | Every dealer buys every watch | The player always has a liquidity route |
 | Dealer-sale entry | Selling begins at a dealer storefront; Watch Box does not expose a direct sell action | The player chooses the buyer before reviewing an offer |
 | Dealer-sale negotiation | The dealer opens with a Cash offer; the player may accept, keep the watch, or make one evidence-based case before a final offer | Dealer sales remain fast and legible without the buying flow's pressure meter, patience, repeated rounds, player-set ask, or manual concessions |
+| Career help (PRO-457) | Show Rep sources behind a small info icon and label unreleased locations Coming soon. | Rank progress and location availability are separate. |
 | Mission briefing recovery (PRO-456) | Reopen the active briefing from Home using saved mission progress. | Players can recover instructions without replaying progression or rewards. |
 | Set model details (PRO-455) | Released pieces open compact model details with Find in market. Keep missing pieces grayscale. | Players can find exact listings without typing and return to the same set. |
 | Dealer opening prices (PRO-453 playtest) | Buy directly at ask or negotiate. On a regular sale accept the opening bid, reject it, or enter the existing dealer-first standoff. Keep guided and fixed sales unchanged. | Players can trade immediately without claiming negotiation bonuses or unlocking a coin toss. |

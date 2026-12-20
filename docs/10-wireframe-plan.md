@@ -222,7 +222,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 
 **Required elements:**
 
-- Home-style identity, Reputation, current rank and progress to the next rank.
+- Home-style identity, Reputation, current rank and progress to the next rank. A small circled info icon next to Current rank opens the Rep guide. Label future destinations Coming soon.
 - Prominent yellow Leaderboard action using the approved shared yellow `#F4D639`.
 - Eighteen set emblems with individual details. Darken unearned badges.
 - After the watch, Reputation and any Album reveal, show each set gaining a distinct model in gallery order. Skip duplicate copies and unrelated watches. Introduce The Essentials through Mike’s message and the actual Collection Sets gallery. Show tracking guidance, then Back guidance. Use the existing Streets, dealer, Haggle, auction, Market and chat screens for the steps in chapter 02.
