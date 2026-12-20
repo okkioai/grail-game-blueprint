@@ -14,6 +14,14 @@ A buyer selects a specific watch instance in Browse and sends a Cash offer to it
 
 The watch share sheet offers **Send in Grail** and **Share to another app**. Close the sheet using the X at the top right. Sending in Grail opens Messages. Selecting an existing thread immediately sends a tappable card for the live listing and opens that conversation. External sharing uses the branded watch image and Grail website. Owned watches can only be shared while discoverable in Marketplace. If a shared listing becomes unavailable, the card opens an unavailable state. Dealer and auction previews without a Marketplace listing can be shared externally.
 
+## Shared stock coverage
+
+Every active watch model must appear in public NPC stock within each rolling 48 real-world hours. Count distinct copies offered, including those subsequently sold. Private tutorial stock and player listings do not satisfy the guarantee. This is a shared opportunity to buy, with no personal reservation. Keep ordinary refreshes, seller cooldowns and live offers intact.
+
+Each Game Day prioritize models absent for 36 hours, cover approaching shortages before 48 hours, and exceed the normal listing floor when needed. Spread supply across rotations and use current availability and distinct buyer demand to prioritize spare capacity. Keep the schedule private.
+
+**Open tuning.** Use distinct active human players in the preceding 48 hours. Initial copies per thousand, rounded up, are Common 50, Uncommon 30, Rare 10, Epic 6 (provisional interpolation), Legendary 4. Minimum two Rare copies and one for every other tier.
+
 ## Simulated seller negotiations
 
 During The Essentials, Mara Ellis keeps a Valcour Classique available for the player after the Reef. Mike directs the player to search for “Valcour”. Show the private listing in matching Market search results and leave it out of unfiltered Browse and Home previews. The player messages Mara before making a formal offer. Cash reservations, expiration, capacity, seller counters and settlement remain server controlled. Other players cannot take the tutorial copy.
