@@ -210,7 +210,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 - Estimated range.
 - Condition, completeness, and configuration.
 - No direct dealer-sell action; selling begins by visiting a dealer and choosing Sell.
-- Marketplace status.
+- Show “Listed for” with the current asking price and Edit, or “Hidden from Market” with List. Allow owners to edit the price, hide the listing, or confirm the saved or revised price when relisting. Show incoming offers separately. Mission watches have no listing controls.
 - Occupied and available slots, with no expansion prompt.
 
 **States:** Open slot, full box, pending offer, newly acquired watch, selected watch, undiscovered Album model, newly revealed Album model, previously owned but no-longer-held model, one focused Album card, and one flipped Album card.
