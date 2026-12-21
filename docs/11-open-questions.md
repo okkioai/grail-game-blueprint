@@ -12,7 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
-| New York trading playtest | Complementary demand and mixed stock for Mike and Benny (04). Perfect rounds add 10% movement, ordinary sale headroom rises to 8%, and five perfect taps protect $100 profit on eligible purchases (05). | Reward timing and dealer selection before the optional toss. |
+| New York trading playtest | Complementary demand and mixed stock for Mike and Benny (04). White taps earn 150%, perfect centers 175%, and two centers add 10% to the round. Sales allow 25% headroom with no end-of-haggle guarantee (05). | Reward timing and dealer selection before the optional toss. |
 | Marketplace Browse (20 December 2026) | Players can combine brand search with sorting and asking price filters. Brand uses the existing search field. | Apply filters and sort before pagination. Preserve search, sort and filters when returning from a watch. |
 | Dealer purchase haggling (20 December 2026) | The opening ask is the maximum negotiated purchase price. | Dealers can recover discounts. Only a separately accepted coin toss can raise the final charge above the ask. Dealer sales are unchanged. |
 | Market search (14 December 2026) | After the Reef, Mike sends the player to search the Market for the Valcour and negotiate with Mara. | Show the private tutorial listing in matching searches. Keep existing ownership credit and one-time awards. |

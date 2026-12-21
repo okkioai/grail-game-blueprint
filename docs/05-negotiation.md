@@ -157,7 +157,7 @@ The full **Read → Rebut → Press → Decide** cycle, pressure states, and pat
 
 ## New York haggle playtest
 
-In regular trades each round with two perfect player taps earns 10% extra price movement within the normal limits. Dealer moves are unchanged. Raise the negotiated sale ceiling to 8% above the opening offer, retaining the minimum one price step of headroom. On a completed sale haggle, five or six perfect player taps guarantee at least the actual purchase cost plus $100, even above that ceiling, if the player bought at or below market value. Keep any better offer. Apply this floor before the optional toss, which can still turn a profit into a loss. Exclude gifts, guided trades, fixed payouts and sourcing requests from the guarantee.
+Each player tap moves the displayed price immediately. A miss earns zero, an ordinary hit earns the base tap amount, a hit anywhere in the visible white band earns 150%, and a perfect center hit (the full marker inside the band) earns 175%. Two perfect centers earn an additional 10% on that round, within price limits. Dealer moves and purchase limits are unchanged. Negotiated sales allow up to 25% above the opening offer, rounded to the usual price step with at least one step of room. The last price is the offer. There is no minimum profit, tap-count check or final adjustment. The optional coin toss still follows the offer.
 
 ## Dealer coin toss playtest
 
