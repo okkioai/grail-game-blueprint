@@ -8,7 +8,7 @@
 
 The peer-to-peer marketplace is **offer driven**.
 
-The server maintains one shared Marketplace. The server also maintains shared supply from NPC watch shops. Simulated sellers respond to offers through the server. Each eligible owned watch is listed automatically and is discoverable in Browse by other players while visible. A player manages eligible watches in Sell or from the individual watch’s Overview in Watch Box. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
+The server maintains one shared Marketplace. The server also maintains shared supply from NPC watch shops. Simulated sellers respond to offers through the server. Each eligible watch in trading inventory is listed automatically and is discoverable in Browse by other players while visible. A player manages eligible watches in Sell or from the individual watch’s Overview in Watch Box. Each seller has a public Marketplace handle and avatar, independent of their sign-in identity.
 
 A buyer selects a specific watch instance in Browse and sends a Cash offer to its owner. Buyers can message a seller from a listing or seller profile before making an offer. Blocking controls are available from the seller profile and use the same messaging controls as Chat. Seller profiles, messages threads, and listings can be opened through in-app links. When recommending a watch from its shop, a seller can attach a card linking to that specific visible Marketplace listing.
 
@@ -36,7 +36,7 @@ Sending the seller a Cash offer opens a Messages thread if the buyer hasn't alre
 
 ## NPC buy offers
 
-**Confirmed rule.** NPC watch shops get two scheduled Cash offer opportunities per player per real-world day, spaced 12 hours apart. The first opportunity is scheduled once a player has a discoverable watch. A shop bids only on a watch within the range of watches it carries and only when it can reserve the Cash. If an opportunity passes without an eligible match, wait for the next scheduled opportunity. Missed opportunities do not accumulate. Hidden watches receive no new offers. Multiple shop bids may stay open on the same watch, including repeat bids by a shop. Accepting one closes competing offers on that exact watch.
+**Confirmed rule.** NPC watch shops get two scheduled Cash offer opportunities per player per real-world day, spaced 12 hours apart. The first opportunity is scheduled once a player has a discoverable watch. A shop bids only on a watch within the range of watches it carries and only when it can reserve the Cash. If an opportunity passes without an eligible match, wait for the next scheduled opportunity. Missed opportunities do not accumulate. Personal Collection and previously hidden watches receive no new offers. Multiple shop bids may stay open on the same watch, including repeat bids by a shop. Accepting one closes competing offers on that exact watch.
 
 **Confirmed rule.** Sharing your own visible listing in a conversation with a shop gives that shop a separate opportunity to bid. This never uses or resets the two scheduled opportunities. Sharing another seller’s listing or typing a price cannot initiate a bid. Shops are selective. Consider their taste, range, current stock, interest and Available Cash. A shop can pass even if it could afford the watch. Do not create another chat bid while the shop already has a live offer on that instance. Apply a cooldown per player, shop and watch after a pass or bid. Repeated shares during that period do not reroll interest. A successful bid uses the normal offer card, reservation, expiry and counteroffer rules. A pass requires no action by the player.
 
@@ -96,7 +96,7 @@ Browse supports sorting and filtering before pagination. Keep the current search
 
 Playtest configuration: Recommended keeps the existing daily rotation. Offer price in both directions, newest listings first, and popularity by distinct human buyers who made offers on a model over the last seven days. The popularity window is provisional. Players search by brand in the existing search field and can combine that search with any sort and price range. The maximum price can be set to the player's available Cash.
 
-Owners can hide an individual watch from Marketplace discovery to stop new offers. Hidden watches stay visible to their owner in Sell and can be made discoverable again. Existing offers are still available to review until resolved or expired.
+Move to Personal Collection replaces Hide from Market. Stored watches leave Browse and Sell and cannot receive offers. Returning to inventory restores the saved asking price. See 08 for the playtest rules for existing listings and active offers.
 
 On acquisition the server sets the asking price to the watch's estimated market value. This price stays fixed until the owner edits it. Hiding or relisting a watch preserves its price. The asking price signals the owner’s preference to buyers.
 
@@ -197,7 +197,7 @@ The marketplace needs these core views:
 
 1. **Offer creation from a selected watch:** watch details, Cash amount, and capacity.
 2. **Active offers:** reserved Cash, match status, and management actions.
-3. **Sell:** all eligible owned watches, discoverability, editable asking price, and grouped buyer offers with an explicit accept action.
+3. **Sell:** eligible trading inventory, Move to Personal Collection, editable asking price, and grouped buyer offers with an explicit accept action.
 4. **Seller notification:** targeted watch, offer value, and accept/ignore decision.
 
 Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted states must be designed deliberately.

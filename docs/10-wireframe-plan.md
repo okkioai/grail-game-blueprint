@@ -147,11 +147,11 @@ Show the perfect-round bonus in the existing round feedback when earned.
 
 ## Marketplace Sell
 
-**Purpose:** Review every owned watch eligible for the player marketplace, manage its visibility and asking price, and respond to buyer offers.
+**Purpose:** Review eligible trading inventory, move watches to Personal Collection, edit asking prices, and respond to buyer offers.
 
 **Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar. Simulated sellers use the same layout with each character’s personal name and circular avatar across listings, seller profiles and chat.
 
-**States:** Open to offers, hidden from Market, no offers, and offer ready for explicit seller acceptance.
+**States:** Open to offers, moved to Personal Collection, no offers, and offer ready for explicit seller acceptance.
 
 ## WF-08 — Marketplace offer creation
 
@@ -205,7 +205,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 **Required elements:**
 
 - Inventory and Album views under the unchanged Watch Box title.
-- Five starting inventory slots.
+- Five starting inventory slots and a separate Personal Collection section showing both slots and occupancy.
 - An Album card for every catalog model, arranged four per row with the model name always visible.
 - Album artwork absent until first ownership, then permanently revealed even after sale.
 - The first tap on a revealed card lifts it into a larger centered focus state above the Album; the next tap flips it to expose concise brand and model-history notes.
@@ -215,7 +215,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 - Estimated range.
 - Condition, completeness, and configuration.
 - No direct dealer-sell action; selling begins by visiting a dealer and choosing Sell.
-- Show “Listed for” with the current asking price and Edit, or “Hidden from Market” with List. Allow owners to edit the price, hide the listing, or confirm the saved or revised price when relisting. Show incoming offers separately. Mission watches have no listing controls.
+- Show the listing price, Edit and Move to Personal Collection. Show incoming offers separately. Mission watches have no listing controls. Personal watches offer Return to Inventory. For the playtest, show a swap choice for a full destination and confirm closing active offers.
 - Occupied and available slots followed by an unnumbered yellow plus tile. Open an informational dialog about future slot purchases and selling to free a slot. Keep the tile out of the capacity count.
 
 **States:** Open slot, full box, pending offer, newly acquired watch, selected watch, undiscovered Album model, newly revealed Album model, previously owned but no-longer-held model, one focused Album card, and one flipped Album card.

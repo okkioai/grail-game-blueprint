@@ -8,9 +8,13 @@
 
 ### Confirmed rule
 
-The player begins with **five watch slots**.
+The player begins with **five trading slots and two Personal Collection slots**.
 
-Every owned watch occupies one slot and ties up Cash. A full box prevents another acquisition until the player sells a watch.
+Each purchase needs a free trading slot. Moving an eligible owned watch into Personal Collection frees a trading slot. Both sections count toward ownership, value, sets and Album history.
+
+### Personal Collection playtest assumptions
+
+Only marketplace-eligible instances can move. Mission-issued watches stay in inventory. Personal watches are protected from every sale until returned. Allow an atomic swap when the destination is full. Confirm closing active offers before storing a watch and release reserved funds. Migrate up to two previously hidden eligible watches without pending offers. Keep any others unlisted in inventory until the owner acts.
 
 The limitation is not administrative clutter. It creates the question: **does this opportunity deserve one of my slots?**
 
@@ -54,13 +58,13 @@ When the box is full:
 - A new purchase cannot complete.
 - Cash must not leave the account.
 - An auction win must not be possible unless capacity was validated before bidding.
-- The player should be directed toward selling or declining.
+- The player should be directed toward moving a watch to Personal Collection, selling or declining.
 
 The warning should appear before the final commitment, not as a surprise afterward.
 
 ## Fixed capacity
 
-New players have five Watch Box slots. Reputation, badges and Gold do not increase capacity. Keep previously unlocked slots. After the last real slot, show an unnumbered yellow plus tile. Tapping it explains that extra slots will be available to buy in a future update and that selling a watch frees space now. This preview does not count toward capacity or initiate a purchase. When the box is full, the player must sell a watch before acquiring another one.
+New players have five Watch Box slots. Reputation, badges and Gold do not increase capacity. Keep previously unlocked slots. After the last real slot, show an unnumbered yellow plus tile. Tapping it explains that extra slots will be available to buy in a future update and that selling a watch frees space now. This preview does not count toward capacity or initiate a purchase. When the box is full, the player must free a trading slot by moving or selling a watch before acquiring another one.
 
 ## MVP catalog size
 

@@ -72,7 +72,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - The Gold storefront launches with fixed packages from $1.99 to $49.99; package quantities remain an economy-tuning decision.
 - Player-owned watches are automatically discoverable in the marketplace, except for specific instances supplied by story missions.
 - Buyers post model-specific Cash offers; matching owners receive notifications.
-- The player begins with five watch slots and three active marketplace offer slots.
+- The player begins with five trading slots, two Personal Collection slots and three active marketplace offer slots.
 - The MVP targets roughly six to ten recognizable watch families.
 
 ## Blueprint index
@@ -113,7 +113,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 
 8. [Inventory, watches, and content](docs/08-inventory-and-content.md)
 
-   Six-slot watch box, catalog structure, variation axes, facts, and dealer writing.
+   Watch Box and Personal Collection, catalog structure, variation axes, facts, and dealer writing.
 
 9. [MVP scope](docs/09-mvp-scope.md)
 
