@@ -205,7 +205,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 **Required elements:**
 
 - Inventory and Album views under the unchanged Watch Box title.
-- Five starting inventory slots and a separate Personal Collection section showing both slots and occupancy.
+- Five starting inventory slots and two gold Personal Collection slots directly below the regular inventory grid. Show occupancy and use gold for empty and occupied slots.
 - An Album card for every catalog model, arranged four per row with the model name always visible.
 - Album artwork absent until first ownership, then permanently revealed even after sale.
 - The first tap on a revealed card lifts it into a larger centered focus state above the Album; the next tap flips it to expose concise brand and model-history notes.
@@ -215,7 +215,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 - Estimated range.
 - Condition, completeness, and configuration.
 - No direct dealer-sell action; selling begins by visiting a dealer and choosing Sell.
-- Show the listing price, Edit and Move to Personal Collection. Show incoming offers separately. Mission watches have no listing controls. Personal watches offer Return to Inventory. For the playtest, show a swap choice for a full destination and confirm closing active offers.
+- Show the listing price, Edit and Move to Personal Collection. Show incoming offers separately. Mission watches have no listing controls. Owners see Return to Inventory. Buyers see Price on request and Ask for a price, opening a draft in Chat with the watch attached on send. For the playtest, show a swap choice for a full destination and confirm closing active offers.
 - Occupied and available slots followed by an unnumbered yellow plus tile. Open an informational dialog about future slot purchases and selling to free a slot. Keep the tile out of the capacity count.
 
 **States:** Open slot, full box, pending offer, newly acquired watch, selected watch, undiscovered Album model, newly revealed Album model, previously owned but no-longer-held model, one focused Album card, and one flipped Album card.

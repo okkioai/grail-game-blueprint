@@ -14,7 +14,7 @@ Each purchase needs a free trading slot. Moving an eligible owned watch into Per
 
 ### Personal Collection playtest assumptions
 
-Only marketplace-eligible instances can move. Mission-issued watches stay in inventory. Personal watches are protected from every sale until returned. Allow an atomic swap when the destination is full. Confirm closing active offers before storing a watch and release reserved funds. Migrate up to two previously hidden eligible watches without pending offers. Keep any others unlisted in inventory until the owner acts.
+Only marketplace-eligible instances can move. Mission-issued watches stay in inventory. Personal watches are protected from every sale until returned. Allow an atomic swap when the destination is full. Confirm closing active offers before storing a watch and release reserved funds. Keep previously hidden watches unlisted in inventory until the owner chooses to move or relist them. Personal Collection is visible on the Market by inquiry only (07).
 
 The limitation is not administrative clutter. It creates the question: **does this opportunity deserve one of my slots?**
 

@@ -96,9 +96,9 @@ Browse supports sorting and filtering before pagination. Keep the current search
 
 Playtest configuration: Recommended keeps the existing daily rotation. Offer price in both directions, newest listings first, and popularity by distinct human buyers who made offers on a model over the last seven days. The popularity window is provisional. Players search by brand in the existing search field and can combine that search with any sort and price range. The maximum price can be set to the player's available Cash.
 
-Move to Personal Collection replaces Hide from Market. Stored watches leave Browse and Sell and cannot receive offers. Returning to inventory restores the saved asking price. See 08 for the playtest rules for existing listings and active offers.
+Move to Personal Collection replaces Hide from Market. Personal watches appear in Browse and on the seller profile as Price on request. Never publish the saved asking price. Ask for a price opens an editable listing inquiry in Chat. No offer, purchase, dealer sale, shop sale or NPC bid is possible until the owner returns the watch to inventory. Exclude unpriced listings from numeric price filters and put them last in either price sort. Returning to inventory restores the saved asking price. See 08 for the playtest rules for existing listings and active offers.
 
-On acquisition the server sets the asking price to the watch's estimated market value. This price stays fixed until the owner edits it. Hiding or relisting a watch preserves its price. The asking price signals the owner’s preference to buyers.
+On acquisition the server sets the asking price to the watch's estimated market value. This price stays fixed until the owner edits it. Moving a watch preserves its price privately. The asking price signals the owner’s preference to buyers.
 
 ## Offer expiry
 
