@@ -12,7 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
-| Wearing | Automatically wear the first personal watch. Wear switches the choice. | Show the worn watch in the left gold slot and feature it in the public Marketplace profile. When removed, wear the remaining watch if available. |
+| Wearing | Automatically wear the first personal watch. Wear switches the choice. | Show the worn watch in the left gold slot and feature it in the public Marketplace profile without pricing text. When removed, wear the remaining watch if available. |
 | Personal Collection | Every player gets two dedicated slots in addition to trading capacity. Moving a watch here replaces Hide from Market. | Two gold slots below inventory. Exclude these watches from dealer and shop sales. Show Price on request in Market and allow chat inquiries only. See 08 for playtest assumptions. |
 | New York trading playtest | Complementary demand and mixed stock for Mike and Benny (04). White taps earn 150%, perfect centers 175%, and two centers add 10% to the round. Sales allow 25% headroom with no end-of-haggle guarantee (05). | Reward timing and dealer selection before the optional toss. |
 | Marketplace Browse (20 December 2026) | Players can combine brand search with sorting and asking price filters. Brand uses the existing search field. | Apply filters and sort before pagination. Preserve search, sort and filters when returning from a watch. |
