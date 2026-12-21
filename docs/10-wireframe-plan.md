@@ -299,6 +299,10 @@ When a player shares their own listing with a shop, keep the conversation open. 
 
 **States:** Normal store, purchase in progress, successful purchase, cancelled purchase, failed purchase, reconciled interrupted purchase, and unavailable regional product.
 
+## Shop order capacity
+
+At three open orders, disable Take order and show “Max 3 open orders” in its place. Keep Pass, watch selection and Orders available. Restore Take order as soon as fewer than three orders remain. Show the same three orders in the inbox, badge and counter after reopening the game.
+
 ## Shop walk-away feedback
 
 Explain the price and watch penalties in the Rep help panel. On a confirmed rejection at the counter or in Orders, show the actual Rep lost next to Walk-away. Roll the score and bar down in red, including across a rank boundary. At zero, leave the meter still. Reserve confetti for gains. With Reduce Motion enabled, show the final score immediately. Include losses in the shift total.

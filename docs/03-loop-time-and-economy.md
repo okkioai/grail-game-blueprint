@@ -18,6 +18,10 @@ The MVP is built around one repeatable cycle:
 
 The loop is intentionally circular. There is no separate combat game or unrelated resource layer. The deal itself generates the next deal.
 
+### Client orders
+
+Players can hold up to three open client orders across all shifts. A sale against an order, a walk-away on that order or its expiry frees a slot. At capacity, declining a new request for lack of space consumes no visit. When loading an older save, discard expired orders first and keep only the three most recently accepted open orders with their original deadlines. Removing excess orders has no effect on visits, Cash, watches or Reputation.
+
 ## Game Days
 
 ### Confirmed rule
