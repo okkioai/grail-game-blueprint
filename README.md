@@ -45,8 +45,8 @@ Reinvest profit and build Reputation
 
 | Resource | Meaning | Used for |
 |---|---|---|
-| **Cash** | Total working capital, including sale proceeds still clearing | Buying and selling watches; funding marketplace offers once available |
-| **Gold** | Access and acceleration | Opening locations, instant bank clearance, extra auction entries, and capacity |
+| **Cash** | Total working capital | Buying and selling watches and funding marketplace offers |
+| **Gold** | Access and acceleration | Opening locations, extra auction entries, and capacity |
 | **Reputation** | Current career standing | Revealing locations and unlocking long-term progression |
 
 The separation is fundamental. **Gold never buys watches and never converts directly to Cash.** Real-money spending may increase access and opportunity, but the watch economy remains a Cash economy.
@@ -56,9 +56,8 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - The player starts as a rookie dealer in a bedroom in New York City.
 - One Game Day lasts three real hours. There is no energy system or action limit.
 - The game grants Cash every four Game Days (12 real hours) to reopen opportunity.
-- A completed sale increases Cash immediately; the proceeds become Available Cash after bank clearance.
-- Bank clearance grows with the sale amount, from five minutes for entry-level transfers to twelve hours for the largest tier.
-- Gold can clear an earned sale immediately.
+- Completed sales increase Cash and Available Cash immediately. Active offers still reserve Cash.
+- Your shop has ten client visits per Game Day and up to three open orders across shifts.
 - Shop walk-aways cost 5 Rep for price or 10 for a wrong watch. Rep stops at zero.
 - Reputation reveals locations; Gold opens them permanently.
 - Players can always travel back to previously opened locations.

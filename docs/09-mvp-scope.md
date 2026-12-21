@@ -19,8 +19,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 - Mission-based permanent city progression, Career badges, and return travel.
 - One Game Day every three real hours.
 - Cash grant every four Game Days (12 real hours), with a notification for the first grant only.
-- Cash and Available Cash with amount-based bank clearance from five minutes to twelve hours.
-- Gold-based instant clearance of earned sale proceeds.
+- Sale proceeds immediately increase both Cash and Available Cash. Active offers still reserve Cash.
 - Gold storefront with five launch package price points from $1.99 to $49.99.
 
 ### Street dealing

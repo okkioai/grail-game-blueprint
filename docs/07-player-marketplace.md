@@ -79,7 +79,7 @@ The Offers tab manages existing offers. A buyer must select a watch before makin
 1. **Sell** shows every eligible watch the player owns, with any existing buyer offers grouped under the targeted watch.
 2. The selected watch’s owner receives a notification with the watch and Cash amount.
 3. The owner explicitly accepts or ignores the offer. An offer that meets an asking price still requires seller acceptance.
-4. The first valid transaction for the watch wins. The watch transfers immediately, and the seller’s proceeds follow bank clearance rules.
+4. The first valid transaction for the watch wins. The watch transfers immediately, and the seller can spend the proceeds immediately.
 5. Any other active offers for that watch close and their reserved Cash is released.
 
 ## Automatic discoverability

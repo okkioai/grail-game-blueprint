@@ -15,6 +15,9 @@ An open question does not make the entire system unconfirmed.
 | Wearing | Automatically wear the first personal watch. Wear switches the choice. | Show the worn watch in the left gold slot and feature it in the public Marketplace profile without pricing text. When removed, wear the remaining watch if available. |
 | Personal Collection | Every player gets two dedicated slots in addition to trading capacity. Moving a watch here replaces Hide from Market. | Two gold slots below inventory. Exclude these watches from dealer and shop sales. Show Price on request in Market and allow chat inquiries only. See 08 for playtest assumptions. |
 | New York trading playtest | Complementary demand and mixed stock for Mike and Benny (04). White taps earn 150%, perfect centers 175%, and two centers add 10% to the round. Sales allow 25% headroom with no end-of-haggle guarantee (05). | Reward timing and dealer selection before the optional toss. |
+| Your shop (20 December 2026) | Retail sales use the player's actual Watch Box, Cash and Reputation. | Settle each sale once. Show the sold watch, profit, Reputation and a receipt. |
+| Shop requests (21 December 2026) | Aim for half sellable from current stock and half sourced, subject to actual inventory. | Require a feasible price, keep visits stable across resumes and vary clients, requests and pacing across Game Days. |
+| Your shop (21 December 2026) | One shift of 10 clients per Game Day. | Keep progress across visits and restarts. The next Game Day brings a new shift. |
 | Client orders (21 December 2026) | Your shop allows three open orders at a time across Game Days. | Keep the three newest unexpired orders on older saves. Block new ones until a slot opens. Dealer sourcing requests are separate. |
 | Marketplace Browse (20 December 2026) | Players can combine brand search with sorting and asking price filters. Brand uses the existing search field. | Apply filters and sort before pagination. Preserve search, sort and filters when returning from a watch. |
 | Dealer purchase haggling (20 December 2026) | The opening ask is the maximum negotiated purchase price. | Dealers can recover discounts. Only a separately accepted coin toss can raise the final charge above the ask. Dealer sales are unchanged. |
@@ -24,7 +27,7 @@ An open question does not make the entire system unconfirmed.
 | Set sale notice (15 December 2026) | Warn only for tracked sets whose badges the player has yet to earn. | Show each qualifying badge and name, distinguish the last copy from a spare, and offer yellow Continue and secondary Cancel buttons in the app. Skip the warning if no set qualifies. |
 | Set tracking (13 December 2026) | Always track exactly one set. Players can replace it but cannot clear it. | Default to the first set when no valid choice exists. Tracking affects the Home display only, never eligibility for other badges. |
 | Set badges (13 December 2026) | Earning a badge requires simultaneous ownership of all distinct models in the set. | Check one authoritative inventory snapshot. Past ownership and duplicate copies cannot fill missing requirements. The first completion permanently awards the badge. Selling any or all required watches changes only the current ownership count. Repeated completion cannot award a duplicate. |
-| Current playtest monetization | Pause Gold, the storefront, and all Gold-funded actions until explicitly reenabled | Retain existing balances and unlocked capacity. Cash watch trading, daily auction refills, timed clearance, and Reputation-based capacity continue. The Gold rules below are deferred for this playtest. |
+| Current playtest monetization | Pause Gold, the storefront, and all Gold-funded actions until explicitly reenabled | Retain existing balances and unlocked capacity. Cash watch trading, daily auction refills, and Reputation-based capacity continue. The Gold rules below are deferred for this playtest. |
 | Player role | Rookie dealer in a New York City bedroom | Progress begins from a modest, personal headquarters |
 | Reputation (21 December 2026) | A shop walk-away costs 5 Rep for price or 10 for a wrong watch. The penalties never stack. | Apply once at the counter or in Orders, with a floor of zero. Passing is free. Keep earned unlocks. |
 | Story missions | Every player advances through the same ordered, versioned mission sequence; one mission is always active, creation/reset starts Mission 1, and authoritative game events atomically activate the next released mission | Story progress is persistent, cannot be skipped or completed twice, and never leaves the player without authored direction |
@@ -36,8 +39,8 @@ An open question does not make the entire system unconfirmed.
 | Time | All players share Grail Time. A three-hour Game Day starts at 8 AM Grail Time every three hours from midnight UTC. | Eight synchronized refreshes per real day. Personal timers keep their deadlines. |
 | Player actions | No energy system or action limit | The market refreshes, but the game does not stop play |
 | Cash support | The server makes one Cash grant claimable every fourth shared refresh (00:00 and 12:00 UTC), starting at the next grant boundary after joining. Show Claim in Home Updates for every grant. Notify on windows 1, 5, 9 and every four thereafter, including skipped windows in the count. Each new grant replaces the unclaimed one | Predictable recovery without duplicate payouts across devices |
-| Bank clearance | A completed sale increases Cash immediately; Available Cash increases after an amount-based wait from five minutes to twelve hours | Gold can accelerate access to earned proceeds without creating Cash |
-| Cash display | The global economy shows Cash and Available Cash only | Sale transactions and offers explain why part of Cash is unavailable without adding more balances |
+| Sale proceeds (21 December 2026) | Every completed sale immediately increases Cash and Available Cash once. | Release existing sale holds, retain active offer reservations and remove clearance messages from receipts. |
+| Cash display | The global economy shows Cash and Available Cash only | Active offers explain why part of Cash is unavailable without adding more balances |
 | Dealer stock | Up to ten watches, rotating over time | A deeper selection gives players more watches to compare while keeping stock refreshable |
 | Inspection | Known facts appear on the first watch screen | No compulsory multi-tap ritual |
 | Negotiation | Three rebuttals, one strong answer | Visible watch knowledge becomes playable |
@@ -101,17 +104,9 @@ An open question does not make the entire system unconfirmed.
 
 **Why it matters:** Too much Cash makes profit irrelevant; too little fails to recover a stuck player.
 
-### Bank clearance
+### Cash grants
 
-- Which Cash thresholds map to the clearance-time tiers?
-- What are the intermediate durations between five minutes and twelve hours?
-- Does every sale channel use the same curve?
 - Does the Cash grant become Available Cash immediately?
-- How much Gold clears a transfer?
-- Does the Gold cost depend on original duration, remaining duration, or a fixed tier?
-- Can more than one completed sale clear simultaneously?
-
-**Why it matters:** Bank clearance is the primary repeatable time-skip purchase. It must create a meaningful choice without leaving a player unable to continue dealing.
 
 ### Reputation
 
@@ -215,7 +210,7 @@ For dealer selling:
 
 1. **Dealer transaction vertical slice** — fact sheet, buying negotiation, inventory, and dealer sale.
 2. **Negotiation tuning prototype** — rebuttal consequences, pressure meter, and patience curves.
-3. **Economy simulation** — Cash flow, dealer spreads, inventory lock-up, bank-clearance tiers, Gold costs, storefront quantities, and four-Game-Day recovery.
+3. **Economy simulation** — Cash flow, dealer spreads, inventory lock-up, Gold costs, storefront quantities, and four-Game-Day recovery.
 4. **Auction prototype** — bid rhythm, NPC ceilings, and projected margin.
 5. **Marketplace service model** — matching, reservation, server-authoritative acceptance, and abuse cases.
 6. **Progression model** — Mission cadence, city-unlock timing, Reputation rewards, Gold rewards, and expansion timing.

@@ -123,7 +123,7 @@ This guarantees a liquidity route. The player is never permanently trapped with 
 4. If making a case, select one favorable known fact from three commercially plausible responses.
 5. The dealer returns one final offer. A strong, directly relevant fact may improve it; a weak or misdirected case may leave it unchanged.
 6. Accept the final offer or keep the watch.
-7. On acceptance, transfer the watch, increase Cash, free the slot, and earn Reputation. The proceeds increase Available Cash after bank clearance or an optional Gold-based instant clearance.
+7. On acceptance, transfer the watch, increase Cash, free the slot, and earn Reputation. The proceeds increase Available Cash immediately.
 
 Dealer sales do not use the buying negotiation's pressure meter, patience meter, player-set opening ask, repeated rounds, or manual concessions. Selling to a dealer should be faster and more reliable than waiting for a player buyer. The likely tradeoff is a lower return.
 

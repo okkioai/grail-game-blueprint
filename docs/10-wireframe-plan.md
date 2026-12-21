@@ -124,7 +124,7 @@ Show the perfect-round bonus in the existing round feedback when earned.
 - Value-supporting facts.
 - Selling pressure control.
 - Accept and leave actions.
-- Cash, Available Cash, and bank-clearance result after the sale.
+- Sale price and updated Available Cash.
 
 **States:** Specialist offer, generalist offer, improved offer, final offer, sold, and declined.
 
@@ -192,7 +192,7 @@ Show the perfect-round bonus in the existing round feedback when earned.
 - Acquisition cost or alternative-value context.
 - First-acceptance warning.
 - Accept and ignore.
-- Bank-clearance result after a successful transfer.
+- Updated Available Cash after a successful transfer.
 
 When a player shares their own listing with a shop, keep the conversation open. Show any new bid as a standard offer card in that thread. A pass is conversational. Reuse existing live cards on repeat shares.
 
@@ -263,21 +263,9 @@ When a player shares their own listing with a shop, keep the conversation open. 
 
 **States:** No current request, new request, active request, matching watch owned, non-matching variant, fulfilled request, and expired request.
 
-## WF-14 — Bank clearance
+## WF-14 — Retired
 
-**Purpose:** Explain why completed sale proceeds belong to the player but are not yet available to spend, and offer a clear Gold-based instant-clearance choice.
-
-**Required elements:**
-
-- Cash.
-- Available Cash.
-- Completed sale amount.
-- Remaining bank-clearance time.
-- Clearance tier based on transaction size.
-- Gold cost for instant clearance.
-- Normal wait and instant-clear actions.
-
-**States:** Five-minute entry-level transfer, intermediate transfer, twelve-hour highest-tier transfer, partially elapsed timer, insufficient Gold, instantly cleared, and normally cleared.
+All confirmed sales settle immediately. Omit clearance screens, countdowns and availability messages.
 
 ## WF-15 — Gold storefront
 
@@ -299,10 +287,6 @@ When a player shares their own listing with a shop, keep the conversation open. 
 
 **States:** Normal store, purchase in progress, successful purchase, cancelled purchase, failed purchase, reconciled interrupted purchase, and unavailable regional product.
 
-## Shop order capacity
-
-At three open orders, disable Take order and show “Max 3 open orders” in its place. Keep Pass, watch selection and Orders available. Restore Take order as soon as fewer than three orders remain. Show the same three orders in the inbox, badge and counter after reopening the game.
-
 ## Shop walk-away feedback
 
 Explain the price and watch penalties in the Rep help panel. On a confirmed rejection at the counter or in Orders, show the actual Rep lost next to Walk-away. Roll the score and bar down in red, including across a rank boundary. At zero, leave the meter still. Reserve confetti for gains. With Reduce Motion enabled, show the final score immediately. Include losses in the shift total.
@@ -319,3 +303,15 @@ Every wireframe review should ask:
 - Are empty, failure, and stale-data states represented?
 - Does the screen avoid unnecessary ritual?
 - Does it remain readable on a small phone?
+
+## Your shop
+
+Open Your shop from the map. Show the current shift, Orders and Watch Box. Back from the counter returns to the shop. Back from the shop returns to the map.
+
+Use the existing Watch Box automatically. Present requests in the client’s own words without marking the answer or identifying the hidden match category.
+
+Show ten progress segments and the number of visits left. Use Start shift before the first visit, Resume shift during the shift and Shift summary after the tenth visit. Show the next Game Day on completion and let the player return to Your shop. Keep open orders readable while the counter is closed.
+
+At three open orders, disable Take order and show “Max 3 open orders” in its place. Keep Pass, watch selection and Orders available. Restore Take order as soon as fewer than three orders remain. Show the same three orders in the inbox, badge and counter after reopening the game.
+
+After a sale, show the watch, buyer, profit and Reputation earned. The receipt shows sale price and purchase cost. Tap for details or continue to the next appointment or shift summary.
