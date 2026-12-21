@@ -155,6 +155,10 @@ Dealer sales have no player-set opening ask, pressure meter, patience meter, rep
 
 The full **Read → Rebut → Press → Decide** cycle, pressure states, and patience rules in this document apply to buying from a dealer unless a section explicitly says otherwise.
 
+## New York haggle playtest
+
+In regular trades each round with two perfect player taps earns 10% extra price movement within the normal limits. Dealer moves are unchanged. Raise the negotiated sale ceiling to 8% above the opening offer, retaining the minimum one price step of headroom. On a completed sale haggle, five or six perfect player taps guarantee at least the actual purchase cost plus $100, even above that ceiling, if the player bought at or below market value. Keep any better offer. Apply this floor before the optional toss, which can still turn a profit into a loss. Exclude gifts, guided trades, fixed payouts and sourcing requests from the guarantee.
+
 ## Dealer coin toss playtest
 
 Whenever a dealer purchase or sale reaches a final negotiated Cash offer, the dealer offers an optional coin toss alongside accepting the agreed price. There is no per-dealer frequency limit or random offer trigger in this playtest. Guaranteed story prices and fixed sourcing-request payouts remain payable as quoted.

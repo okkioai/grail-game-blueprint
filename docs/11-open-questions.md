@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| New York trading playtest | Complementary demand and mixed stock for Mike and Benny (04). Perfect rounds add 10% movement, ordinary sale headroom rises to 8%, and five perfect taps protect $100 profit on eligible purchases (05). | Reward timing and dealer selection before the optional toss. |
 | Marketplace Browse (20 December 2026) | Players can combine brand search with sorting and asking price filters. Brand uses the existing search field. | Apply filters and sort before pagination. Preserve search, sort and filters when returning from a watch. |
 | Dealer purchase haggling (20 December 2026) | The opening ask is the maximum negotiated purchase price. | Dealers can recover discounts. Only a separately accepted coin toss can raise the final charge above the ask. Dealer sales are unchanged. |
 | Market search (14 December 2026) | After the Reef, Mike sends the player to search the Market for the Valcour and negotiate with Mara. | Show the private tutorial listing in matching searches. Keep existing ownership credit and one-time awards. |
@@ -141,7 +142,7 @@ For dealer selling:
 ### Dealer economy
 
 - How much stronger is a specialist's offer?
-- How large is the buy/sell spread?
+- How often do the New York playtest spreads produce profitable trades across price tiers?
 - Do dealer prices change across Game Days?
 - Does leaving a negotiation preserve its state?
 - Can the same watch return after a refresh?

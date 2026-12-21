@@ -107,6 +107,8 @@ If inventory is full, the game should stop the final purchase before Cash moves 
 
 ### Confirmed rule
 
+**New York trading playtest** — Mike loves Sport, Dive and Chronograph and likes Travel, Design and Technology. Benny loves Classic, Dress and Prestige and likes Aviation, Military and Expedition. They open at 94%, 88% and 82% of market value for loved, liked and other watches respectively. Show High Demand and a short dealer reaction for favorites. Each ten-watch regular assortment mixes four favorites, two liked watches and four others. Allow more room to bargain on the last group and target 15% below-market stock overall. Preserve story offers.
+
 Every dealer buys every watch. A specialist gives a stronger opening offer for a watch in their area.
 
 This guarantees a liquidity route. The player is never permanently trapped with an unwanted watch simply because no perfect buyer appears.
@@ -223,7 +225,7 @@ Dealer portrait, stock, specialty, and refresh time should be visible without co
 - Number of dealers per location.
 - Exact stock refresh behavior.
 - Price spread by dealer personality.
-- How strongly specialty affects sale and purchase prices.
+- How well the New York playtest rates transfer to future cities.
 - Whether relationship memory affects prices in the MVP.
 - Whether projected resale ranges appear at launch.
 - Whether the sourcing-request maximum is guaranteed or negotiable.
