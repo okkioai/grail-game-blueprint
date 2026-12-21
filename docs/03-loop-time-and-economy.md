@@ -138,9 +138,9 @@ Exact Gold quantities and larger-package bonuses remain open until the Gold cost
 
 The store shows the current Gold balance, exact package contents, local purchase price, and honest value comparison. Standard packages do not contain Cash, watches, randomized rewards, or mystery contents.
 
-### Reputation: permanent progress
+### Reputation and shop risk
 
-Reputation is earned through meaningful play and used as a requirement for progression. It is not spent and does not decrease in the MVP.
+Players earn Reputation through play and cannot spend it. A shop client rejecting the price costs 5 Rep. Offering a wrong watch costs 10 Rep instead. Apply the loss once, capped at the current score. The player keeps the watch and Cash. See [player progression](02-player-and-progression.md) for exceptions.
 
 ## Why the separation matters
 

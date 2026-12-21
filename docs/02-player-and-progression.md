@@ -25,7 +25,9 @@ The player should have enough freedom to make a meaningful first choice, but not
 
 ### Confirmed rule
 
-Reputation is permanent career XP. It increases through meaningful participation and never decreases in the MVP.
+Reputation measures current career standing. A confirmed walk-away in Your shop costs 5 Rep when the client rejects the price or 10 Rep when the watch is a poor match or violates a requirement. Apply only the wrong-watch penalty if both apply. This covers counter visits and offers on open orders.
+
+Apply the loss once per resolved visit, down to a minimum of zero. Rank follows the current score. Previously earned badges, cleared missions and opened locations remain available. Passing, taking or letting an order expire, leaving a dealer negotiation, and unconfirmed or failed submissions cost no Rep.
 
 ### What it represents
 
@@ -55,7 +57,7 @@ Rewards should favor meaningful outcomes over repetitive button presses. Simply 
 - It cannot be spent.
 - It cannot be bought directly with Cash.
 - It cannot be converted to Gold.
-- It does not decline after a weak deal.
+- A completed sale never incurs a walk-away penalty.
 - It does not block return travel to an opened location.
 
 ## Home career summary

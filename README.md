@@ -20,7 +20,7 @@ You are not opening loot boxes or collecting static cards. You are building a de
 
 At first, every purchase matters. Five inventory slots make space scarce. A poor deal can tie up most of your Cash. A sharp rebuttal can improve a price. A specialist dealer may offer the fastest exit. An auction may tempt you past your margin. A player on the other side of the market may be looking for exactly what you own.
 
-Over time, profitable decisions create buying power. Meaningful actions earn permanent Reputation. Reputation reveals better locations, and Gold opens them. The rooms become more impressive, the characters more connected, and the watches more consequential—but the heart of the game remains the same: **is this a good deal?**
+Over time, profitable decisions create buying power. Successful deals build Reputation. Rejected offers in Your shop can lower it. Reputation reveals better locations, and Gold opens them. The rooms become more impressive, the characters more connected, and the watches more consequential—but the heart of the game remains the same: **is this a good deal?**
 
 ## The MVP loop
 
@@ -47,7 +47,7 @@ Reinvest profit and build Reputation
 |---|---|---|
 | **Cash** | Total working capital, including sale proceeds still clearing | Buying and selling watches; funding marketplace offers once available |
 | **Gold** | Access and acceleration | Opening locations, instant bank clearance, extra auction entries, and capacity |
-| **Reputation** | Permanent career progress | Revealing locations and unlocking long-term progression |
+| **Reputation** | Current career standing | Revealing locations and unlocking long-term progression |
 
 The separation is fundamental. **Gold never buys watches and never converts directly to Cash.** Real-money spending may increase access and opportunity, but the watch economy remains a Cash economy.
 
@@ -59,7 +59,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - A completed sale increases Cash immediately; the proceeds become Available Cash after bank clearance.
 - Bank clearance grows with the sale amount, from five minutes for entry-level transfers to twelve hours for the largest tier.
 - Gold can clear an earned sale immediately.
-- Reputation never decreases in the MVP.
+- Shop walk-aways cost 5 Rep for price or 10 for a wrong watch. Rep stops at zero.
 - Reputation reveals locations; Gold opens them permanently.
 - Players can always travel back to previously opened locations.
 - Street dealers show up to ten rotating watches.

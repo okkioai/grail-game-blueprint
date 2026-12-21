@@ -13,7 +13,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 ### Player foundation
 
 - Rookie dealer starting in a New York City bedroom.
-- Cash, Gold, and permanent Reputation.
+- Cash, Gold, and Reputation with penalties for shop walk-aways.
 - Five-slot starting watch box.
 - Fixed Watch Box capacity and separate marketplace offer capacity.
 - Mission-based permanent city progression, Career badges, and return travel.
@@ -73,7 +73,7 @@ It does not need to simulate the entire watch industry. It needs to make finding
 The following are intentionally outside this design pass:
 
 - Detailed onboarding sequence.
-- Reputation loss or career regression.
+- Reputation loss outside shop walk-aways, or revoking earned unlocks.
 - Energy, stamina, or daily action limits.
 - A comprehensive real-world watch catalog.
 - Direct Gold purchase of watches.

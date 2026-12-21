@@ -65,11 +65,11 @@ The MVP uses a small set of understandable constraints:
 
 These limits should create tradeoffs without turning the game into a waiting room.
 
-### 5. Progress is permanent
+### 5. Earned unlocks are permanent
 
-Reputation does not decrease in the MVP. Opened locations remain available. The player can revisit earlier markets at any time.
+A rejected offer in Your shop can lower Reputation. Opened locations remain available. The player can revisit earlier markets at any time.
 
-This makes experimentation safer and progression easier to understand. A poor deal may cost Cash, but it does not erase career progress.
+Players can pass on a client without losing Reputation. Badges and completed missions remain earned.
 
 ### 6. Monetization expands opportunity
 
@@ -97,7 +97,7 @@ The MVP is not:
 - A tap-heavy inspection simulator.
 - A trivia game based on obscure external knowledge.
 - A game where real-money currency directly buys the best watches.
-- A punishing career simulation with Reputation loss and permanent setbacks.
+- Permanent loss of earned badges, mission progress or opened locations.
 - An energy-gated game that ends a session after a fixed number of actions.
 
 ## Success test

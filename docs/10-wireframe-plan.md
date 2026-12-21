@@ -299,6 +299,10 @@ When a player shares their own listing with a shop, keep the conversation open. 
 
 **States:** Normal store, purchase in progress, successful purchase, cancelled purchase, failed purchase, reconciled interrupted purchase, and unavailable regional product.
 
+## Shop walk-away feedback
+
+Explain the price and watch penalties in the Rep help panel. On a confirmed rejection at the counter or in Orders, show the actual Rep lost next to Walk-away. Roll the score and bar down in red, including across a rank boundary. At zero, leave the meter still. Reserve confetti for gains. With Reduce Motion enabled, show the final score immediately. Include losses in the shift total.
+
 ## Review checklist
 
 Every wireframe review should ask:
