@@ -12,6 +12,10 @@ The player begins with **five trading slots and two Personal Collection slots**.
 
 Each purchase needs a free trading slot. Moving an eligible owned watch into Personal Collection frees a trading slot. Both sections count toward ownership, value, sets and Album history.
 
+### Wearing
+
+The first watch added to Personal Collection is worn automatically. The watch the player is wearing always occupies the left gold slot. Wear switches the selected personal watch into that slot. Keep the choice across sessions. If it leaves, wear the remaining personal watch or the replacement if there is no other watch. An empty collection has no worn watch. Wearing does not change pricing, trading rules or ownership.
+
 ### Personal Collection playtest assumptions
 
 Only marketplace-eligible instances can move. Mission-issued watches stay in inventory. Personal watches are protected from every sale until returned. Allow an atomic swap when the destination is full. Confirm closing active offers before storing a watch and release reserved funds. Keep previously hidden watches unlisted in inventory until the owner chooses to move or relist them. Personal Collection is visible on the Market by inquiry only (07).

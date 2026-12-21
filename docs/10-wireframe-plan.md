@@ -205,7 +205,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 **Required elements:**
 
 - Inventory and Album views under the unchanged Watch Box title.
-- Five starting inventory slots and two gold Personal Collection slots directly below the regular inventory grid. Show occupancy and use gold for empty and occupied slots.
+- Five starting inventory slots and two gold Personal Collection slots directly below the regular inventory grid. Show occupancy and use gold for empty and occupied slots. Label the occupied left slot Wearing. Offer Wear on the other personal watch to exchange positions.
 - An Album card for every catalog model, arranged four per row with the model name always visible.
 - Album artwork absent until first ownership, then permanently revealed even after sale.
 - The first tap on a revealed card lifts it into a larger centered focus state above the Album; the next tap flips it to expose concise brand and model-history notes.
