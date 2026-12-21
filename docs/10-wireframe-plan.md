@@ -49,7 +49,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **Required elements:**
 
-- Location list or map. On the Bronx map, display a large live game clock to the right of The Bronx on the same line, separate from Available Cash. Use compact 12-hour time such as 12:34AM and the existing three-hour Game Day. Use dawn, daylight, dusk and night artwork synchronized to that clock. Keep destinations, title and controls fixed. Preview changeovers are 5 AM, 8 AM, 5 PM and 8 PM in game time. These visual changes do not affect market or mission rules.
+- Location list or map. On the Bronx map, display the live, shared Grail Time clock to the right of The Bronx on the same line, separate from Available Cash. Use compact 12-hour time such as 12:34AM and the existing three-hour Game Day. Use dawn, daylight, dusk and night artwork synchronized to that clock. Keep destinations, title and controls fixed. Preview changeovers are 5 AM, 8 AM, 5 PM and 8 PM in game time. These visual changes do not affect market or mission rules.
 - Reputation requirement.
 - Permanent-open state.
 - Dealer portraits and specialties.

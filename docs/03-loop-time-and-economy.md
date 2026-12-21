@@ -24,6 +24,10 @@ The loop is intentionally circular. There is no separate combat game or unrelate
 
 One Game Day lasts **three real hours**. There are eight Game Days in a normal 24-hour day.
 
+**Grail Time** is one shared clock for all players. Each three-hour market window begins at 8:00 AM Grail Time, aligned with 00:00, 03:00, 06:00 UTC and so on. Time advances at eight times real speed. Joining, reopening the app, travelling and daylight saving changes do not reset the clock. Use server time when available. Offline play follows the same schedule.
+
+Map lighting, dealer stock refreshes, auction rotations and free entry resets follow these shared boundaries. Personal progress and the contents of each player's stock can differ. Keep active auction deadlines, order and offer lifetimes, and the account-based Cash grant schedule intact.
+
 ### Purpose
 
 The Game Day is a market refresh clock. It gives the world rhythm and creates reasons to return without restricting how much the player can do.
