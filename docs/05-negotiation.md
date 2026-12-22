@@ -157,7 +157,9 @@ The full **Read → Rebut → Press → Decide** cycle, pressure states, and pat
 
 ## New York haggle playtest
 
-Each player tap moves the displayed price immediately. A miss earns zero, an ordinary hit earns the base tap amount, a hit anywhere in the visible white band earns 150%, and a perfect center hit (the full marker inside the band) earns 175%. Two perfect centers earn an additional 10% on that round, within price limits. Dealer moves and purchase limits are unchanged. Negotiated sales allow up to 25% above the opening offer, rounded to the usual price step with at least one step of room. The last price is the offer. There is no minimum profit, tap-count check or final adjustment. The optional coin toss still follows the offer.
+Each player tap moves the displayed price immediately. A miss earns zero, an ordinary hit earns the base tap amount, a hit anywhere in the visible white band earns 150%, and a perfect center hit (the full marker inside the band) earns 175%. Two perfect centers earn an additional 10% on that round, within price limits. All percentage limits use the original opening price. Buying unlocks cumulative discounts of 10%, 18% and 23%. Selling unlocks cumulative increases of 10%, 18% and 25%, with the existing price-step rounding and minimum one step on the final sale ceiling. Keep stricter story limits.
+
+Dealer hits can move the price back by at most 7%, 6% and 4% of the opening quote in rounds one through three. Round limits down to whole Cash. On the final dealer turn, preserve an existing player advantage in either direction. The provisional protected amount is 1% of opening, at least one dollar, capped at the actual advantage. Never create an advantage for a player who has none. The last price is the offer. There is no minimum profit, tap-count check or final adjustment. The optional coin toss still follows the offer.
 
 ## Dealer coin toss playtest
 
@@ -221,7 +223,7 @@ The mechanic is working when:
 ## Open tuning
 
 - Round count and patience values.
-- Price reduction range per successful round.
+- Size of the protected advantage on the last dealer turn.
 - Exact dealer-specific pressure thresholds and concession values.
 - Incorrect-response feedback.
 - Dealer-specific modifiers.

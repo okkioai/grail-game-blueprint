@@ -107,7 +107,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 **States:** Choosing rebuttal, correct response, incorrect response, pressing, improved price, low patience, final price, accepted deal, and walk-away.
 
-Show the perfect-round bonus in the existing round feedback when earned.
+Show the perfect-round bonus in the existing round feedback when earned. Explain the increasing player limits, shrinking dealer moves and protected final advantage in Haggle help for purchases and sales.
 
 ## WF-06 — Sell to dealer
 
