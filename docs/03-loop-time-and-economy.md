@@ -22,7 +22,7 @@ The loop is intentionally circular. There is no separate combat game or unrelate
 
 **Confirmed rule.** Your shop has one shift of 10 client visits per Game Day. The next Game Day replaces any unused visits with a new shift. Leaving the shop or reopening the game preserves the current day’s progress.
 
-The counter draws ten distinct clients in random order. A sale, walk-away, pass or accepted request uses one visit. As in the current playtest, making an offer on an open order replaces a counter visit once the offer resolves. Viewing an order or a failed submission uses no visit. After ten visits, the player can review orders and stock while waiting for the next Game Day. Orders retain their original expiry times.
+The counter draws ten distinct clients in random order. A sale, walk-away, pass or accepted request uses one visit. As in the current playtest, making an offer on an open order replaces a counter visit once the offer resolves. Viewing an order or a failed submission uses no visit. After ten visits, the player can still settle orders without consuming a visit from the next Game Day. The summary counts confirmed order sales, Cash, profit and Reputation once on the day of settlement, including any walk-away penalties. Orders retain their original expiry times.
 
 Players can hold up to three open client orders across all shifts. A sale against an order, a walk-away on that order or its expiry frees a slot. At capacity, declining a new request for lack of space consumes no visit. When loading an older save, discard expired orders first and keep only the three most recently accepted open orders with their original deadlines. Removing excess orders has no effect on visits, Cash, watches or Reputation.
 
@@ -32,7 +32,7 @@ Plan the shift around sellable inventory. Aim for three strong and two flexible 
 
 Preserve the current client, completed visits and accepted orders. Reconsider only unseen visits after stock changes. Save the lineup across restarts. Avoid repeating open requests, recent sales, characters, motivations or requests. Keep the mix and pacing hidden. Playtest targets are seven Game Days between identical requests, five between the same client's similar stories, at most two appearances for one watch model and at most two consecutive sourcing requests when possible.
 
-Client budgets, price premiums and sale rewards remain playtest tuning. An order currently expires two full Game Days after acceptance.
+At the counter and on orders, A deal adds 5% to market value, Fair adds 10% and Full price adds 15%. Round to the nearest dollar. Buying below market increases realized profit. Client budgets and sale rewards remain playtest tuning. An order currently expires two full Game Days after acceptance.
 
 ## Game Days
 

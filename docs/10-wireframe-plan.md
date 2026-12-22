@@ -310,7 +310,7 @@ Open Your shop from the map. Show the current shift, Orders and Watch Box. Back 
 
 Use the existing Watch Box automatically. Present requests in the client’s own words without marking the answer or identifying the hidden match category.
 
-Show ten progress segments and the number of visits left. Use Start shift before the first visit, Resume shift during the shift and Shift summary after the tenth visit. Show the next Game Day on completion and let the player return to Your shop. Keep open orders readable while the counter is closed.
+Show ten progress segments and the number of visits left. Use Start shift before the first visit, Resume shift during the shift and Shift summary after the tenth visit. Show the next Game Day on completion and let the player return to Your shop. Allow order fulfillment after closing. Update the shift summary and overview immediately. Mark same-day orders fulfilled on the original client row and show orders carried over from earlier days separately when settled after closing. Keep the visit meter at ten. Show A deal (+5%), Fair (+10%) and Full price (+15%) relative to market value.
 
 At three open orders, disable Take order and show “Max 3 open orders” in its place. Keep Pass, watch selection and Orders available. Restore Take order as soon as fewer than three orders remain. Show the same three orders in the inbox, badge and counter after reopening the game.
 
