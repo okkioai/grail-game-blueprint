@@ -111,7 +111,7 @@ Show the perfect-round bonus in the existing round feedback when earned. Explain
 
 ## WF-06 — Sell to dealer
 
-- Mark favorites High Demand in the watch box, give a brief dealer reaction at opening, and update the live price and margin after each tap. Show the negotiated price unchanged before the optional toss.
+- Mark favorites High Demand in the watch box, give a brief dealer reaction at opening, and show one combined price roll and margin update after the third tap of each player turn. Show the negotiated price unchanged before the optional toss.
 
 **Purpose:** Provide a fast, dependable exit from an owned watch.
 
