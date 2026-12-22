@@ -315,3 +315,7 @@ Show ten progress segments and the number of visits left. Use Start shift before
 At three open orders, disable Take order and show “Max 3 open orders” in its place. Keep Pass, watch selection and Orders available. Restore Take order as soon as fewer than three orders remain. Show the same three orders in the inbox, badge and counter after reopening the game.
 
 After a sale, show the watch, buyer, profit and Reputation earned. The receipt shows sale price and purchase cost. Tap for details or continue to the next appointment or shift summary.
+
+## App updates
+
+Only require an update after the supported release is available to all affected testers. For incompatible Shop submissions, explain that the offer was not sent, offer to open TestFlight, and let players return to the rest of the game. Preserve the watch, order, visit, Cash and Reputation. Allow a separate app-wide update screen for a minimum supported build, with a TestFlight action and a retry. Both requirements start disabled. Keep earlier clients that cannot show this prompt on compatible behavior.
