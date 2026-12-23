@@ -35,7 +35,22 @@ Reputation is the market's recognition that the player is becoming a real dealer
 
 ### Actions that can earn Reputation
 
-The exact reward table remains open, but the system is expected to recognize:
+**Confirmed 23 December 2026.** Keep existing numerical Rep. Future dealer purchases grant 20, dealer sales 30, successful haggles an additional 10, auction wins 50 and Marketplace trades 40 per party. Existing trades are not repriced. Shop penalties are unchanged.
+
+Career thresholds in title order from Street Hustler through Kingpin are 0, 300, 750, 1,500, 2,500, 4,000, 6,000, 8,500, 11,500, 15,000, 19,000, 24,000, 30,000, 38,000 and 50,000 Rep. Each additional 10,000 grants another Kingpin level. Recompute titles and standings from the resulting score.
+
+Each active set pays once with its permanent badge. Apply the same rewards to previously earned badges even after sales, crediting only unpaid differences. Preserve retired Saito Starter badges without a new payout. Show the adjustment once. Keep Cash and inventory unchanged.
+
+| Difficulty | Rep | Sets |
+| --- | ---: | --- |
+| Beginner | 500 | The Essentials |
+| Easy | 750 | First Date, Shallow Water |
+| Medium | 1,500 | Wedding Weekend, Secret Agent |
+| Hard | 2,500 | Space Pioneer, Class of 1970, Track Legend, Field Commander, Deep Water, Land, Sea & Air, Against the Clock |
+| Expert | 4,000 | Flight Captain, Golden Age |
+| Legendary | 6,000 | Court to Gala, Awards Night, Three Generations, Masterpieces |
+
+Other possible sources remain open. The system is expected to recognize:
 
 - Buying a watch.
 - Selling a watch.
@@ -99,7 +114,7 @@ The detail shows distinct required models currently owned, using the authoritati
 
 Every set uses available catalog models. Watches absent from the player’s Watch Box appear in grayscale. Owned watches appear in color. Presentation metadata does not release models, create inventory or award server achievements. Runtime Grail names remain separate from internal historical research.
 
-A small info icon beside the current rank on Career opens a list of Reputation sources and explains the rank interval. Location previews with no playable unlock are labeled **Coming soon**. A rank increase alone does not open a location.
+A small info icon beside the current rank on Career opens a list of Reputation sources and explains the progressive rank thresholds. Location previews with no playable unlock are labeled **Coming soon**. A rank increase alone does not open a location.
 
 Location cards use the Home gallery interaction, with a partial next-card preview, user-controlled horizontal swiping and page controls. The Bronx is labeled **Current location** when current. Manhattan is the next destination; Miami, Tokyo and Dubai are future previews. Locked illustrations are darkened and show a lock. Viewing them cannot unlock or travel to a destination; access continues to come from authoritative story progression.
 
@@ -125,7 +140,7 @@ This opening replaces the previous mission tutorial for all players. Fresh Mike 
 
 Credit all qualifying models currently held, whatever their source. Resume from the first missing piece. Preserve returning players’ inventory, existing trades, story history, unlocks, balances, Reputation and previous badges. Do not reissue the starter or require a second sale. Save progress on the account. Preserve normal capacity and price checks.
 
-The first simultaneous ownership of all three models awards the permanent badge and 150 Reputation in addition to ordinary trade rewards. There is no Cash award. Players can sell the watches for Cash and keep the badge. Return to Collection Sets to choose another set to track, with no Darius message. Choosing a new goal ends the tutorial and leaves normal play open.
+The first simultaneous ownership of all three models awards the permanent badge and 500 Reputation in addition to ordinary trade rewards. There is no Cash award. Players can sell the watches for Cash and keep the badge. Return to Collection Sets to choose another set to track, with no Darius message. Choosing a new goal ends the tutorial and leaves normal play open.
 
 ## Previous story missions
 

@@ -27,7 +27,8 @@ An open question does not make the entire system unconfirmed.
 | Dealer purchase haggling (20 December 2026) | The opening ask is the maximum negotiated purchase price. | Dealers can recover discounts. Only a separately accepted coin toss can raise the final charge above the ask. Dealer sales are unchanged. |
 | Market search (14 December 2026) | After the Reef, Mike sends the player to search the Market for the Valcour and negotiate with Mara. | Show the private tutorial listing in matching searches. Keep existing ownership credit and one-time awards. |
 | Marketplace profiles (14 December 2026) | Use the five existing characters’ personal names and distinct illustrated snapshots in place of shop handles and initials. | Players recognize the same seller from listing to chat. Mara Ellis offers the tutorial Valcour. Keep account IDs, existing trades and game rules intact. |
-| Onboarding (14 December 2026) | All players follow The Essentials in chapter 02. This supersedes the earlier opening mission sequence and Saito Starter. | Preserve prior progress. Award the badge and 150 Reputation once for holding the Reef, Valcour Classique and Metro together. Choose another set after completion. |
+| Set rewards and career ranks (23 December 2026) | Apply chapter 02's six tiers and progressive thresholds. Keep existing numeric Rep and add outstanding badge rewards once. | Show the reward before and after completion. Recalculate standings. New trade rates apply prospectively. |
+| Onboarding (14 December 2026) | All players follow The Essentials in chapter 02. This supersedes the earlier opening mission sequence and Saito Starter. | Preserve prior progress. Award the badge and 500 Reputation once for holding the Reef, Valcour Classique and Metro together. Choose another set after completion. |
 | Set sale notice (15 December 2026) | Warn only for tracked sets whose badges the player has yet to earn. | Show each qualifying badge and name, distinguish the last copy from a spare, and offer yellow Continue and secondary Cancel buttons in the app. Skip the warning if no set qualifies. |
 | Set tracking (13 December 2026) | Always track exactly one set. Players can replace it but cannot clear it. | Default to the first set when no valid choice exists. Tracking affects the Home display only, never eligibility for other badges. |
 | Set badges (13 December 2026) | Earning a badge requires simultaneous ownership of all distinct models in the set. | Check one authoritative inventory snapshot. Past ownership and duplicate copies cannot fill missing requirements. The first completion permanently awards the badge. Selling any or all required watches changes only the current ownership count. Repeated completion cannot award a duplicate. |
@@ -114,8 +115,7 @@ An open question does not make the entire system unconfirmed.
 
 ### Reputation
 
-- Which actions grant Reputation?
-- How much does each action grant?
+- Which additional actions beyond chapter 02 should grant Reputation, and how much?
 - Are failed negotiations or auction drop-outs rewarded?
 - How are repetitive low-value actions prevented from becoming the best progression strategy?
 - What are the city and inventory thresholds?
