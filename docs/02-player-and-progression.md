@@ -35,7 +35,7 @@ Reputation is the market's recognition that the player is becoming a real dealer
 
 ### Actions that can earn Reputation
 
-**Confirmed 23 December 2026.** Keep existing numerical Rep. Future dealer purchases grant 20, dealer sales 30, successful haggles an additional 10, auction wins 50 and Marketplace trades 40 per party. Existing trades are not repriced. Shop penalties are unchanged.
+**Confirmed 23 December 2026.** Keep existing numerical Rep. Future dealer purchases grant 20, dealer sales 30, successful haggles an additional 10, auction wins 50 and Marketplace trades 40 per party. For the haggle bonus, compare the settled price before any coin toss to the dealer’s opening quote. The player must buy below the ask or sell above the bid. Fixed payouts and dealer requests earn only the base reward. Existing trades are not repriced. Shop penalties are unchanged.
 
 Career thresholds in title order from Street Hustler through Kingpin are 0, 300, 750, 1,500, 2,500, 4,000, 6,000, 8,500, 11,500, 15,000, 19,000, 24,000, 30,000, 38,000 and 50,000 Rep. Each additional 10,000 grants another Kingpin level. Recompute titles and standings from the resulting score.
 
