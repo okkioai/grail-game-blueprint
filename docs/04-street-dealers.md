@@ -24,6 +24,8 @@ In negotiation, Benny should:
 
 ## Dealer stock
 
+For signed-in play the server issues the dealer assortment and prices each Game Day. Sold slots stay empty across devices until refresh. Keep haggle timing and animation on the device. Validate settlement against the dealer offer on the server.
+
 ### Confirmed rule
 
 A dealer shows **up to ten watches** at a time. The selection changes over time and refreshes through the Game Day system.

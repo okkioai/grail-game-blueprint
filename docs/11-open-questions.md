@@ -60,6 +60,8 @@ An open question does not make the entire system unconfirmed.
 | Set model details (PRO-455) | Released pieces open compact model details with Find in market. Keep missing pieces grayscale. | Players can find exact listings without typing and return to the same set. |
 | Dealer opening prices (PRO-453 playtest) | Buy directly at ask or negotiate. On a regular sale accept the opening bid, reject it, or enter the existing dealer-first standoff. Keep guided and fixed sales unchanged. | Players can trade immediately without claiming negotiation bonuses or unlocking a coin toss. |
 | Dealer coin toss playtest | Offer an optional, server-settled 50/50 coin toss on every final negotiated dealer purchase and sale offer | The player can accept, reject, or toss for one fixed stake drawn from 10%, 20%, or 30% of the agreed price. Before settling, the player selects Heads or Tails and taps Toss! |
+| Dealer authority | The server issues stock and opening asks and validates settlement. | Keep timed haggling on the device. |
+| Account auctions | The server controls the lineup, rotation, daily allowance, bidding and results. | Preserve active auctions across devices and Game Day changes. |
 | Regular auction lots | Require market value above $30,000 after watch adjustments and rounding. | Opening bids may be lower. Keep scripted story lots available. |
 | Auction outcomes | Live bidding ends on **Watch lost** or the acquisition celebration | The player sees the result as soon as the auction resolves |
 | Auction allowance | Two free entries per Game Day | Gold sells additional opportunity after a usable free allowance |

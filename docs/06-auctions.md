@@ -22,6 +22,8 @@ The player is never required to use the free entries. Whether unused entries acc
 
 Only watches with a final market value strictly above $30,000 qualify for regular auctions. Apply the cutoff after condition, completeness and rounding. Opening bids may be lower. Preserve scripted onboarding and story lots, including the Reef and legacy Épure.
 
+For account play the server selects the lots, sets the opening prices and increments, and rotates the lineup at the Game Day boundary. A player sees the same available lots and remaining entries across devices. A live lot continues across a refresh. The server runs bidding, rival responses, deadlines and settlement. The app sends the player's choice and displays the confirmed state.
+
 ## Auction preview
 
 Before entering, the player should see:
