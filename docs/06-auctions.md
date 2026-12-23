@@ -18,6 +18,10 @@ The player receives **two free auction entries per Game Day**. Additional auctio
 
 The player is never required to use the free entries. Whether unused entries accumulate is still unresolved; the default assumption is that they reset rather than stack.
 
+## Regular auction lots
+
+Only watches with a final market value strictly above $30,000 qualify for regular auctions. Apply the cutoff after condition, completeness and rounding. Opening bids may be lower. Preserve scripted onboarding and story lots, including the Reef and legacy Épure.
+
 ## Auction preview
 
 Before entering, the player should see:
