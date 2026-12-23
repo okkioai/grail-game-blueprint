@@ -20,9 +20,10 @@ An open question does not make the entire system unconfirmed.
 | App updates | Default to action-specific update requests. An app-wide minimum is a separate option. | Keep requirements off until the release is confirmed available to the affected players. Preserve older Shop prices on clients without update support. |
 | Shop prices and summary (22 December 2026) | Both counter and order prices use market value plus 5%, 10% or 15% for A deal, Fair or Full price. | Include orders in the summary on the day they settle, even after closing. Preserve the ten visits and count each outcome once. |
 | Your shop (20 December 2026) | Retail sales use the player's actual Watch Box, Cash and Reputation. | Settle each sale once. Show the sold watch, profit, Reputation and a receipt. |
-| Shop requests (21 December 2026) | Aim for half sellable from current stock and half sourced, subject to actual inventory. | Require a feasible price, keep visits stable across resumes and vary clients, requests and pacing across Game Days. |
+| Shop customers (21 December 2026) | Aim for half sellable from current stock and half sourced, subject to actual inventory. | Require a feasible price, keep visits stable across resumes and vary clients, requests and pacing across Game Days. |
 | Your shop (21 December 2026) | One shift of 10 clients per Game Day. | Keep progress across visits and restarts. The next Game Day brings a new shift. |
-| Client orders (21 December 2026) | Your shop allows three open orders at a time across Game Days. | Keep the three newest unexpired orders on older saves. Block new ones until a slot opens. Dealer sourcing requests are separate. |
+| Orders | Only customers in the player’s shop can place **Orders**. | Street dealers buy and sell watches. WF-13 is retired. |
+| Client orders (21 December 2026) | Your shop allows three open orders at a time across Game Days. | Keep the three newest unexpired orders on older saves. Block new ones until a slot opens. |
 | Marketplace Browse (20 December 2026) | Players can combine brand search with sorting and asking price filters. Brand uses the existing search field. | Apply filters and sort before pagination. Preserve search, sort and filters when returning from a watch. |
 | Dealer purchase haggling (20 December 2026) | The opening ask is the maximum negotiated purchase price. | Dealers can recover discounts. Only a separately accepted coin toss can raise the final charge above the ask. Dealer sales are unchanged. |
 | Market search (14 December 2026) | After the Reef, Mike sends the player to search the Market for the Valcour and negotiate with Mara. | Show the private tutorial listing in matching searches. Keep existing ownership credit and one-time awards. |
@@ -59,7 +60,6 @@ An open question does not make the entire system unconfirmed.
 | Set model details (PRO-455) | Released pieces open compact model details with Find in market. Keep missing pieces grayscale. | Players can find exact listings without typing and return to the same set. |
 | Dealer opening prices (PRO-453 playtest) | Buy directly at ask or negotiate. On a regular sale accept the opening bid, reject it, or enter the existing dealer-first standoff. Keep guided and fixed sales unchanged. | Players can trade immediately without claiming negotiation bonuses or unlocking a coin toss. |
 | Dealer coin toss playtest | Offer an optional, server-settled 50/50 coin toss on every final negotiated dealer purchase and sale offer | The player can accept, reject, or toss for one fixed stake drawn from 10%, 20%, or 30% of the agreed price. Before settling, the player selects Heads or Tails and taps Toss! |
-| Dealer sourcing | From Sell, a dealer may request a model and quote a maximum Cash price for the next two Game Days | The player can identify an exit, source across channels, and attempt an arbitrage deal before demand expires |
 | Auction outcomes | Live bidding ends on **Watch lost** or the acquisition celebration | The player sees the result as soon as the auction resolves |
 | Auction allowance | Two free entries per Game Day | Gold sells additional opportunity after a usable free allowance |
 | Watch Box listing controls (20 December 2026) | Show the listing status, asking price and controls in the owned watch Overview. Keep incoming offers separate. | Retain automatic listing, eligibility and the same prices and visibility as Sell. |
@@ -148,14 +148,7 @@ For dealer selling:
 - Do dealer prices change across Game Days?
 - Does leaving a negotiation preserve its state?
 - Can the same watch return after a refresh?
-- Is a sourcing request's stated maximum a guaranteed purchase price or the ceiling of a new negotiation?
-- Which condition, completeness, and configuration requirements must a sourced watch satisfy?
-- How often does a dealer have a sourcing request?
-- How many requests can the player track at once?
-- Does a request survive the dealer's normal stock refresh?
-- Does fulfilling a request award additional Reputation?
-
-**Why it matters:** Dealers define the dependable floor of liquidity and the baseline economy. Sourcing requests also create temporary demand and cross-system arbitrage, so their price certainty and matching rules must be explicit.
+**Why it matters:** Dealers define the dependable floor of liquidity and the baseline economy.
 
 ### Auctions
 

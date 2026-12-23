@@ -163,7 +163,7 @@ Dealer hits can move the price back by at most 7%, 6% and 4% of the opening quot
 
 ## Dealer coin toss playtest
 
-Whenever a dealer purchase or sale reaches a final negotiated Cash offer, the dealer offers an optional coin toss alongside accepting the agreed price. There is no per-dealer frequency limit or random offer trigger in this playtest. Guaranteed story prices and fixed sourcing-request payouts remain payable as quoted.
+Whenever a dealer purchase or sale reaches a final negotiated Cash offer, the dealer offers an optional coin toss alongside accepting the agreed price. There is no per-dealer frequency limit or random offer trigger in this playtest. Guaranteed story prices remain payable as quoted.
 
 The dealer offers one stake drawn uniformly from 10%, 20%, or 30% of the agreed price, rounded down to whole Cash. The offer displays this stake alongside Accept and Reject. The stake remains fixed for that negotiation, including after a refresh. Each result has a 50% chance. A win reduces the price for a buyer or increases the proceeds for a seller by the stake. A loss adjusts the amount in the opposite direction. A purchase stake is available when the player can cover the higher price with Available Cash and has inventory space.
 

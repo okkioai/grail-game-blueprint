@@ -247,22 +247,7 @@ When a player shares their own listing with a shop, keep the conversation open. 
 
 **States:** Current and locked destination previews; owned and missing current models; named future models; badge front/reverse; reduced motion. Show the earned state from the permanent award record, including after a sale. Exclude earned sets from sale warnings.
 
-## WF-13 — Dealer sourcing request
-
-**Purpose:** Let the player discover temporary dealer demand, understand the potential margin, and return with a sourced watch before the opportunity expires.
-
-**Required elements:**
-
-- Requesting dealer.
-- Requested watch model.
-- Maximum Cash price.
-- Two-Game-Day deadline.
-- Real-time expiry.
-- Current ownership or matching-watch status.
-- Routes to other dealers, auctions, and the marketplace.
-- Return-to-dealer action after acquisition.
-
-**States:** No current request, new request, active request, matching watch owned, non-matching variant, fulfilled request, and expired request.
+## WF-13 — Retired
 
 ## WF-14 — Retired
 

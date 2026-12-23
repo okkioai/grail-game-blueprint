@@ -9,7 +9,7 @@
 The MVP is built around one repeatable cycle:
 
 1. **Maintain buying power.** Preserve Cash through good exits, earn profit, or receive the periodic game grant.
-2. **Find an opportunity.** Visit a street dealer, discover a dealer sourcing request, preview an auction, or create/respond to a marketplace offer.
+2. **Find an opportunity.** Visit a street dealer, preview an auction, or create/respond to a marketplace offer.
 3. **Read the watch.** Understand condition, completeness, configuration, known facts, and current price.
 4. **Make the deal.** Negotiate, bid, accept, decline, or walk away.
 5. **Commit Cash and space.** An acquired watch occupies inventory and ties up capital.
@@ -20,6 +20,8 @@ The loop is intentionally circular. There is no separate combat game or unrelate
 
 ### Your shop
 
+**Orders** belong exclusively to the player’s shop. A customer describes a watch they want. The player can accept the order and return to that customer with a matching watch before the order expires.
+
 **Confirmed rule.** Your shop has one shift of 10 client visits per Game Day. The next Game Day replaces any unused visits with a new shift. Leaving the shop or reopening the game preserves the current day’s progress.
 
 The counter draws ten distinct clients in random order. A sale, walk-away, pass or accepted request uses one visit. As in the current playtest, making an offer on an open order replaces a counter visit once the offer resolves. Viewing an order or a failed submission uses no visit. After ten visits, the player can still settle orders without consuming a visit from the next Game Day. The summary counts confirmed order sales, Cash, profit and Reputation once on the day of settlement, including any walk-away penalties. Orders retain their original expiry times.
@@ -28,9 +30,9 @@ Players can hold up to three open client orders across all shifts. A sale agains
 
 Retail appointments use the player's Watch Box, Cash and Reputation. A completed sale removes the chosen instance, credits the sale price once and makes it immediately spendable. Profit is the price minus what the player paid. A pass leaves ownership, Cash and Reputation unchanged. A walk-away affects only Reputation and the visit, and closes the order when applicable. Starting a shift never advances the game clock or replenishes inventory.
 
-Plan the shift around sellable inventory. Aim for three strong and two flexible opportunities on distinct owned watches and five sourcing requests that cannot currently be filled. Check actual acceptance at a legal price. The player still chooses the watch and price. When stock is limited, offer more sourcing work. Prefer two affordable leads from accessible stock, two comparison searches and one rarer hunt when feasible.
+Plan the shift around sellable inventory. Aim for three strong and two flexible opportunities on distinct owned watches and five customer requests that cannot currently be filled. Check actual acceptance at a legal price. The player still chooses the watch and price. When stock is limited, offer more sourcing work. Prefer two affordable leads from accessible stock, two comparison searches and one rarer hunt when feasible.
 
-Preserve the current client, completed visits and accepted orders. Reconsider only unseen visits after stock changes. Save the lineup across restarts. Avoid repeating open requests, recent sales, characters, motivations or requests. Keep the mix and pacing hidden. Playtest targets are seven Game Days between identical requests, five between the same client's similar stories, at most two appearances for one watch model and at most two consecutive sourcing requests when possible.
+Preserve the current client, completed visits and accepted orders. Reconsider only unseen visits after stock changes. Save the lineup across restarts. Avoid repeating open requests, recent sales, characters, motivations or requests. Keep the mix and pacing hidden. Playtest targets are seven Game Days between identical requests, five between the same client's similar stories, at most two appearances for one watch model and at most two consecutive customers looking for watches outside the Watch Box when possible.
 
 At the counter and on orders, A deal adds 5% to market value, Fair adds 10% and Full price adds 15%. Round to the nearest dollar. Buying below market increases realized profit. Client budgets and sale rewards remain playtest tuning. An order currently expires two full Game Days after acceptance.
 
@@ -51,7 +53,6 @@ The Game Day is a market refresh clock. It gives the world rhythm and creates re
 At a Game Day boundary, the game can:
 
 - Refresh dealer stock.
-- Advance and expire two-Game-Day dealer sourcing requests.
 - Present new auction opportunities.
 - Advance or refresh marketplace activity.
 - Update selected timers and add a new Game Day notice to the activity feed in Your room. If several boundaries are processed together, show only the latest day for that update.
@@ -166,7 +167,6 @@ Combining these roles would weaken the strategy. If Gold bought watches, spendin
 The economy should produce several understandable tensions:
 
 - A watch may be profitable but consume too much available Cash.
-- A dealer request may reveal a profitable exit, but the player still has to source the right watch before the two-Game-Day window closes.
 - A full watch box may force a sale before the player can acquire another opportunity.
 - A marketplace offer reserves Cash that could otherwise fund a dealer purchase.
 - A completed sale may increase total Cash while the player waits for the proceeds to become Available Cash.
