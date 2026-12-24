@@ -79,13 +79,13 @@ Rewards should favor meaningful outcomes over repetitive button presses. Simply 
 
 Home shows the player’s current profile, authoritative Reputation, rank, and progress to the next rank in a compact tappable card. The card opens Career; Career returns to Home with Back. The five-item dock is Room, Streets, Market, Watch box, and Chat. Chat opens the private-message inbox; each conversation retains its contextual Back action. Badges remain inside Career.
 
-Home tracks exactly one set. “View all” opens the gallery. The set row opens its detail where the player can replace their selection. Default to The Essentials. Watch details list every matching set and identify the tracked one.
+Home tracks exactly one set. “View all” opens the gallery. The set row opens its detail where the player can replace their selection. Default to The Essentials. Watch details list matching sets and identify the tracked one. During the revised onboarding, show only The Essentials in these views.
 
 ## Career badges
 
 | Collection set | Size | Required models |
 | --- | --- | --- |
-| The Essentials | 3 | saito:reef, longpre:valcour-classique, saito:metro |
+| The Essentials | 3 | saito:terrapin, saito:reef, saito:metro for the revised opening. The earlier opening uses saito:reef, longpre:valcour-classique, saito:metro. |
 | First Date | 3 | saito:metro, longpre:valcour-classique, longpre:bellevoile |
 | Shallow Water | 4 | saito:hadal, saito:leviathan, saito:reef, saito:ronin |
 | Wedding Weekend | 4 | longpre:noctelle, longpre:valcour, longpre:rivelle, cerar:epure |
@@ -134,13 +134,15 @@ Cities unlock permanently through completion of specific story missions. Gold an
 
 Reputation communicates career standing and may be used as a visible mission objective, but reaching a Reputation value alone does not open a city. Gold remains an optional capacity and acceleration currency rather than a gate on core advancement.
 
-## The Essentials onboarding (14 December 2026)
+## The Essentials onboarding (24 December 2026)
 
-This opening replaces the previous mission tutorial for all players. Fresh Mike gives new players the Saito Terrapin. After the welcome card, his message leads to Collection Sets. Inspect The Essentials, try tracking it on Home, then visit Benny through Streets. Sell him the Terrapin. Follow his tip to the Auction House for the Saito Reef. Mike then recommends finding the Longpré Valcour Classique in the Market, messaging Mara Ellis and negotiating a Cash offer. Buy the Saito Metro from Mike.
+New accounts starting the revised opening keep Fresh Mike’s Saito Terrapin as the first Essentials piece. Read his message, inspect The Essentials, then follow the Streets map to Mike. Watch his introduction on the first visit and hear his recommendation. Take the map to Benny, watch Benny’s first-visit introduction, and buy the Saito Reef. Benny directs the player through Streets to the Auction House for the Saito Metro. Use the regular Auction House screen and its contextual first-visit guide.
 
-Credit all qualifying models currently held, whatever their source. Resume from the first missing piece. Preserve returning players’ inventory, existing trades, story history, unlocks, balances, Reputation and previous badges. Do not reissue the starter or require a second sale. Save progress on the account. Preserve normal capacity and price checks.
+Holding the Terrapin, Reef and Metro together awards The Essentials badge and 500 Reputation once. Mike contacts the player after the award and directs them through Streets to Your Shop. Teach the player to sell the Terrapin and Reef to matching customers, then accept Nico’s order for a Longpré Maréon. Introduce the Market from Streets with Mike’s sourcing message and Mara’s private Maréon listing. Buy it with Cash and fulfill Nico’s existing order in Your Shop. The Metro remains in the Watch Box and the badge stays earned. First visits to story destinations use Streets. Shop and Market guidance uses existing screen components and normal capacity, sale, price, and order checks.
 
-The first simultaneous ownership of all three models awards the permanent badge and 500 Reputation in addition to ordinary trade rewards. There is no Cash award. Players can sell the watches for Cash and keep the badge. Return to Collection Sets to choose another set to track, with no Darius message. Choosing a new goal ends the tutorial and leaves normal play open.
+Show progress for The Essentials alone during onboarding. Other badges may be recorded and awarded under their existing rules. Keep their progress and prompts out of the guided flow. Preserve returning players’ opening version, inventory, balances, story history, trades, tracking selections and earned badges. The original Reef auction, Valcour Market purchase and Metro dealer purchase remain available to accounts already in the earlier opening.
+
+Playtest tuning uses a $400 opening bid for the tutorial Metro. Mara asks 85% of the Maréon’s catalog value rounded to the nearest $50. These values are open for tuning.
 
 ## Previous story missions
 
