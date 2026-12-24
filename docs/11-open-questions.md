@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Marketplace negotiation (24 December 2026) | Use seller-specific maximum discounts and taper concessions as bids improve. Sellers may remember a returning trader by public nickname. | See chapter 07 for playtest limits. Preserve agreements and keep familiarity separate from pricing. |
 | Wearing | Automatically wear the first personal watch. Wear switches the choice. | Show the worn watch in the left gold slot and feature it in the public Marketplace profile without pricing text. When removed, wear the remaining watch if available. |
 | Personal Collection | Every player gets two dedicated slots in addition to trading capacity. Moving a watch here replaces Hide from Market. | Two gold slots below inventory. Exclude these watches from dealer and shop sales. Show Price on request in Market and allow chat inquiries only. See 08 for playtest assumptions. |
 | Haggle feedback | Keep hit markers immediate. Reveal the combined price change only after the third tap. | Roll the digits once for each completed turn that changes the price, for purchases and sales. |
@@ -169,7 +170,7 @@ For dealer selling:
 
 - When may a buyer cancel or edit it?
 - When is reserved Cash released?
-- What price bounds prevent extreme offers?
+- What additional price bounds should apply to offers between human players?
 - Are there marketplace fees?
 - How are spam, collusion, and self-dealing detected?
 - What happens if watch state changes after notification?
