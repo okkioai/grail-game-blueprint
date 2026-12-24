@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Seller personalities and outreach (24 December 2026) | Allow sharp character dialogue, verified callbacks, occasional server-selected extra concessions and relevant proactive recommendations with alerts. | Follow chapter 07 for limits, privacy, retries and delivery. Mood and familiarity never set prices. |
 | Marketplace negotiation (24 December 2026) | Use seller-specific maximum discounts and taper concessions as bids improve. Sellers may remember a returning trader by public nickname. | See chapter 07 for playtest limits. Preserve agreements and keep familiarity separate from pricing. |
 | Wearing | Automatically wear the first personal watch. Wear switches the choice. | Show the worn watch in the left gold slot and feature it in the public Marketplace profile without pricing text. When removed, wear the remaining watch if available. |
 | Personal Collection | Every player gets two dedicated slots in addition to trading capacity. Moving a watch here replaces Hide from Market. | Two gold slots below inventory. Exclude these watches from dealer and shop sales. Show Price on request in Market and allow chat inquiries only. See 08 for playtest assumptions. |
