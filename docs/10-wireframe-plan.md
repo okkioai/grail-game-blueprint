@@ -149,7 +149,7 @@ Show the perfect-round bonus in the existing round feedback when earned. Explain
 
 **Purpose:** Review eligible trading inventory, move watches to Personal Collection, edit asking prices, and respond to buyer offers.
 
-**Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar. Simulated sellers use the same layout with each character’s personal name and circular avatar across listings, seller profiles and chat. In a player’s public profile, place a compact Wearing row beneath Reputation when a watch is worn. Show its thumbnail, brand and model without a price label. Keep it out of the grid below to avoid duplicates.
+**Required information:** Watch, estimated market range, visibility, server-set editable asking price, and buyer offers grouped under the watch. Browse shows other sellers’ watches from the shared Marketplace with their public handle and avatar. Show an Active label beside active sellers in Browse, listing details and profiles and beside active buyers on incoming offers. Leave it out for inactive players. Simulated sellers use the same layout with each character’s personal name and circular avatar across listings, seller profiles and chat. In a player’s public profile, place a compact Wearing row beneath Reputation when a watch is worn. Show its thumbnail, brand and model without a price label. Keep it out of the grid below to avoid duplicates.
 
 **States:** Open to offers, moved to Personal Collection, no offers, and offer ready for explicit seller acceptance.
 
