@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Collecting goals in seller chats (24 December 2026) | Remember only explicitly shared goals per shop. Recommend only real missing pieces for sale in that shop. | Follow chapter 07 for timing, completion, privacy and notification rules. |
 | Seller personalities and outreach (24 December 2026) | Allow sharp character dialogue, verified callbacks, occasional server-selected extra concessions and relevant proactive recommendations with alerts. | Follow chapter 07 for limits, privacy, retries and delivery. Mood and familiarity never set prices. |
 | Marketplace negotiation (24 December 2026) | Use seller-specific maximum discounts and taper concessions as bids improve. Sellers may remember a returning trader by public nickname. | See chapter 07 for playtest limits. Preserve agreements and keep familiarity separate from pricing. |
 | Wearing | Automatically wear the first personal watch. Wear switches the choice. | Show the worn watch in the left gold slot and feature it in the public Marketplace profile without pricing text. When removed, wear the remaining watch if available. |
