@@ -144,7 +144,7 @@ Holding the Terrapin, Reef and Metro together awards The Essentials badge and 50
 
 Show progress for The Essentials alone during onboarding. Other badges may be recorded and awarded under their existing rules. Keep their progress and prompts out of the guided flow. Preserve returning players’ opening version, inventory, balances, story history, trades, tracking selections and earned badges. The original Reef auction, Valcour Market purchase and Metro dealer purchase remain available to accounts already in the earlier opening.
 
-The guided Shop visits start with the Terrapin sale. Next, a customer asks for an Aquamariner the player does not have. Highlight Pass and explain that it moves to the next customer for no Reputation cost. Then sell the Reef. On Nico’s visit, dim the counter around the existing Take order button and its explanation. The button saves his request in Orders so the player can find the Maréon and return with an offer.
+The guided Shop visits start with the Terrapin sale. Next, a customer asks for an Aquamariner the player does not have. Highlight Pass and explain that it moves to the next customer for no Reputation cost. Then sell the Reef. On Nico’s visit, dim the counter around the existing Take order button and its explanation. The button saves his request in Orders so the player can find the Maréon and return with an offer. After Nico’s sale receipt, open Collection Sets and use the existing prompt to choose another set to track.
 
 Playtest tuning uses a $400 opening bid for the tutorial Metro. Mara asks 85% of the Maréon’s catalog value rounded to the nearest $50. These values are open for tuning.
 
