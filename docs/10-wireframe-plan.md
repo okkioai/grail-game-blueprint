@@ -126,7 +126,7 @@ Show the perfect-round bonus in the existing round feedback when earned. Explain
 - Accept and leave actions.
 - Sale price and updated Available Cash.
 
-**States:** Specialist offer, standard offer, tappable referral to an eligible buyer, same-day refusal and next Game Day guidance if neither can buy, improved offer, final offer, sold, and declined.
+**States:** Specialist offer, standard offer, dealer reply dialog after watch selection with an optional Visit action, refusal without timing information if neither can buy, improved offer, final offer, sold, and declined.
 
 ## WF-07 — Auction
 
