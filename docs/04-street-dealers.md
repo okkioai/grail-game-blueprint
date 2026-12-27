@@ -32,6 +32,12 @@ A dealer shows **up to ten watches** at a time. The selection changes over time 
 
 “Up to ten” allows a dealer to feel temporarily scarce or selective without making the storefront appear broken. The exact count may change from one refresh to another.
 
+### New York stock preferences
+
+Mike and Benny only stock regular models they would buy under their normal preferences, including Benny’s high-value exception. Temporary buyback refusals and the gifted starter exception do not affect the model pool. Keep scripted offers and already issued daily boards intact. Apply preferences to newly generated assortments.
+
+**Playtest mix** — Target four favorites, two liked models and four flexible slots drawn from all eligible models. Prefer distinct models, filling shortages from the same dealer’s eligible pool. Keep the flexible slots’ bargaining bonus and the overall 15% below-market target. Leave a dealer empty if no models qualify.
+
 ### Stock should communicate character
 
 Dealer inventory should not feel like a random draw from a global table. A dealer's specialty can influence:
@@ -116,8 +122,6 @@ Dealers only bid on watches that fit their interests. Every tradable model must 
 **New York buying interests** — Mike specializes in divers, pilot watches and field watches. Benny specializes in dress, luxury and expensive watches. Preserve guided sales, including Benny taking the gifted starter and the mission Épure and Mike buying the requested Aquamariner.
 
 **Playtest assumptions** — Mike favors Dive, Aviation, Military and Expedition and accepts Sport, Chronograph, Travel, Space and Technology. Benny favors Dress, Classic, Prestige and Design and accepts Everyday and unclassified models. At 15,000 Cash or more in base catalog value Benny also favors any model, even if Mike buys it too. Use 94% of market value for favorites and 88% for other accepted categories. Preserve Benny’s starter opening at 82% and fixed story prices. Show High Demand and a short reaction for favorites.
-
-Keep regular stock independent of resale eligibility. Preserve the existing four favorite, two liked and four other stock slots, bargaining flexibility and 15% below-market target.
 
 ### Selling flow
 
