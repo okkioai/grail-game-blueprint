@@ -53,7 +53,7 @@ The specialty makes character knowledge commercially useful.
 4. The player selects a watch.
 5. The watch fact sheet opens.
 6. The player chooses to negotiate, leave, or open **Sell**.
-7. From **Sell**, the player can select an owned watch to sell.
+7. From **Sell**, the player can select an eligible owned watch to sell.
 
 The storefront should also display when stock will refresh, but the timer should not dominate the interaction.
 
@@ -109,11 +109,13 @@ If inventory is full, the game should stop the final purchase before Cash moves 
 
 ### Confirmed rule
 
-**New York trading playtest** — Mike loves Sport, Dive and Chronograph and likes Travel, Design and Technology. Benny loves Classic, Dress and Prestige and likes Aviation, Military and Expedition. They open at 94%, 88% and 82% of market value for loved, liked and other watches respectively. Show High Demand and a short dealer reaction for favorites. Each ten-watch regular assortment mixes four favorites, two liked watches and four others. Allow more room to bargain on the last group and target 15% below-market stock overall. Preserve story offers.
+Dealers only bid on watches that fit their interests. Every tradable model must have at least one buyer in New York. Show a referral to a willing dealer instead of an opening offer for a mismatch. Check eligibility again at settlement. Existing tutorial reservations still apply.
 
-Every dealer buys every watch. A specialist gives a stronger opening offer for a watch in their area.
+**New York buying interests** — Mike specializes in divers, pilot watches and field watches. Benny specializes in dress, luxury and expensive watches. Preserve guided sales, including Benny taking the gifted starter and the mission Épure and Mike buying the requested Aquamariner.
 
-This guarantees a liquidity route. The player is never permanently trapped with an unwanted watch simply because no perfect buyer appears.
+**Playtest assumptions** — Mike favors Dive, Aviation, Military and Expedition and accepts Sport, Chronograph, Travel, Space and Technology. Benny favors Dress, Classic, Prestige and Design and accepts Everyday and unclassified models. At 15,000 Cash or more in base catalog value Benny also favors any model, even if Mike buys it too. Use 94% of market value for favorites and 88% for other accepted categories. Preserve Benny’s starter opening at 82% and fixed story prices. Show High Demand and a short reaction for favorites.
+
+Keep regular stock independent of resale eligibility. Preserve the existing four favorite, two liked and four other stock slots, bargaining flexibility and 15% below-market target.
 
 ### Selling flow
 

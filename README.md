@@ -64,7 +64,7 @@ The separation is fundamental. **Gold never buys watches and never converts dire
 - Street dealers show up to ten rotating watches.
 - Watch facts appear immediately; inspection is not a compulsory tapping ritual.
 - Negotiation uses contextual rebuttals, a press-and-hold action, and dealer patience.
-- Every dealer buys every watch, with stronger offers from specialists.
+- Dealers buy selectively. Every tradable watch has at least one buyer in New York.
 - From **Sell**, the player can ask what a dealer needs; the dealer may name a model and maximum Cash price valid for the next two Game Days.
 - Two auction entries are free each Game Day; additional entries cost Gold.
 - Gold can permanently purchase more watch space and more marketplace offer capacity.

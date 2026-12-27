@@ -187,7 +187,7 @@ The two exits should have different strengths:
 | Dealer sale | Marketplace sale |
 |---|---|
 | Immediate and dependable offer | Potentially stronger price |
-| Every dealer buys every watch | Requires a matching active buyer |
+| At least one dealer buys each tradable watch | Requires a matching active buyer |
 | Specialty changes the offer | The selected watch instance determines eligibility |
 | Known exit before the sale | May require waiting for a matching buyer |
 

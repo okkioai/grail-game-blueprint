@@ -56,7 +56,7 @@ An open question does not make the entire system unconfirmed.
 | Negotiation | Three rebuttals, one strong answer | Visible watch knowledge becomes playable |
 | Negotiation input | Press and hold rather than slider/swipe | The signature action is one-thumb friendly |
 | Dealer patience | Runs down and ends in a final price | Haggling has a finite cost and shape |
-| Dealer selling | Every dealer buys every watch | The player always has a liquidity route |
+| Dealer selling | Dealers only buy matching watches. Mike specializes in divers, pilot and field watches. Benny seeks dress, luxury and expensive pieces. | Every tradable model has a New York buyer. Refer mismatches to that buyer (04). |
 | Dealer-sale entry | Selling begins at a dealer storefront; Watch Box does not expose a direct sell action | The player chooses the buyer before reviewing an offer |
 | Dealer-sale negotiation | The dealer opens with a Cash offer; the player may accept, keep the watch, or make one evidence-based case before a final offer | Dealer sales remain fast and legible without the buying flow's pressure meter, patience, repeated rounds, player-set ask, or manual concessions |
 | Career help (PRO-457) | Show Rep sources behind a small info icon and label unreleased locations Coming soon. | Rank progress and location availability are separate. |
@@ -143,6 +143,7 @@ For dealer buying:
 
 For dealer selling:
 
+- How should the premium value cutoff and secondary categories in 04 be tuned?
 - How much can one strong case improve the opening offer?
 - Should a weak or misdirected case ever harden the offer rather than hold it?
 
