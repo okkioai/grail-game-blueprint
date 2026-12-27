@@ -126,7 +126,7 @@ Show the perfect-round bonus in the existing round feedback when earned. Explain
 - Accept and leave actions.
 - Sale price and updated Available Cash.
 
-**States:** Specialist offer, standard offer, shop speech bubble on Sell for mismatches and buybacks with an optional inline Visit action, haggle help inside the minigame only, refusal without timing information if neither can buy, improved offer, final offer, sold, and declined.
+**States:** Specialist offer, standard offer, shop speech bubble on Sell for mismatches and buybacks with plain text for Benny and an optional inline Visit Mike action, haggle help inside the minigame only, refusal without timing information if neither can buy, improved offer, final offer, sold, and declined.
 
 ## WF-07 — Auction
 
