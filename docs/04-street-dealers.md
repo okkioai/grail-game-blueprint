@@ -109,7 +109,9 @@ If inventory is full, the game should stop the final purchase before Cash moves 
 
 ### Confirmed rule
 
-Dealers only bid on watches that fit their interests. Every tradable model must have at least one buyer in New York. Show a referral to a willing dealer instead of an opening offer for a mismatch. Check eligibility again at settlement. Existing tutorial reservations still apply.
+Dealers only bid on watches that fit their interests. Every tradable model must have at least one buyer in New York. Show a tappable referral to a willing dealer instead of an opening offer for a mismatch. Open that dealer’s Sell view with the referred watch first. Check eligibility again at settlement. Existing tutorial reservations still apply.
+
+**Same-day buybacks** — A dealer refuses to buy back the exact watch they sold that player during the current shared Game Day. Say “Didn’t I just sell this to you? No thanks.” Another copy of the model remains eligible. Refer only to a willing buyer. If the other dealer does not buy this type, tell the player to return next Game Day. At the shared refresh, ordinary preferences apply again. This temporary wait is the exception to immediate dealer liquidity.
 
 **New York buying interests** — Mike specializes in divers, pilot watches and field watches. Benny specializes in dress, luxury and expensive watches. Preserve guided sales, including Benny taking the gifted starter and the mission Épure and Mike buying the requested Aquamariner.
 
