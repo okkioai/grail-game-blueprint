@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Marketplace circulation (28 December 2026) | Replenish sustained public stock gaps and respond sooner to repeated fast sales when few player copies circulate. | Keep the rolling NPC guarantee independent. See [Marketplace](07-player-marketplace.md#shared-stock-coverage) for provisional thresholds. |
 | Stalled Set assistance (28 December 2026) | Offer a missing watch after more than 48 hours without progress on an unearned tracked Set after onboarding. | Independent seller outreach, existing stock first, guaranteed supply and invisible per-player reservations. See chapters 02 and 07. |
 | Public set tracking (28 December 2026) | Feature the tracked set first on public profiles with the gallery’s Tracking indicator. | Count earned badges only and keep shop chat goals separate. See chapter 07. |
 | Collecting goals in seller chats (24 December 2026) | Remember only explicitly shared goals per shop. Recommend only real missing pieces for sale in that shop. | Follow chapter 07 for timing, completion, privacy and notification rules. |

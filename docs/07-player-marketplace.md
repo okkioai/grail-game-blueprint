@@ -20,6 +20,10 @@ Every active watch model must appear in public NPC stock within each rolling 48 
 
 Each Game Day prioritize models absent for 36 hours, cover approaching shortages before 48 hours, and exceed the normal listing floor when needed. Spread supply across rotations and use current availability and distinct buyer demand to prioritize spare capacity. Keep the schedule private.
 
+**Confirmed rule.** Also replenish models after a sustained absence from public circulation. Count discoverable copies from active shops and players. Exclude hidden, personal, worn, reserved and private tutorial copies. Accelerate replenishment after repeated fast NPC sales to different players when public supply remains thin. This can exceed the listing floor. Preserve seller cooldowns and the independent rolling guarantee.
+
+**Open tuning.** Sample circulation every five minutes and at restock. Start the gap at the first empty observation and clear it on public return. In Common through Legendary order, try 6, 9, 12, 18 and 24 real hours empty. If at least two different players bought public NPC copies within an hour of listing in the last 48 hours, allow one replacement after 3, 3, 6, 6 or 9 hours since the last public NPC listing, even with up to two visible player copies. Both paths add at most one copy when no NPC copy is visible and share any scheduled replenishment.
+
 **Open tuning.** Use distinct active human players in the preceding 48 hours. Initial copies per thousand, rounded up, are Common 50, Uncommon 30, Rare 10, Epic 6 (provisional interpolation), Legendary 4. Minimum two Rare copies and one for every other tier.
 
 ## Simulated seller negotiations
