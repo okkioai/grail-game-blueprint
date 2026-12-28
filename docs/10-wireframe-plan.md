@@ -36,7 +36,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 - Event time without exposing real-world clock time.
 - Persistent bottom navigation to Room, Streets, Market, Watch box, and Chat.
 - Root Chat inbox retains the dock and unread indicator. Conversations keep Back to their originating context. Career opens from Home and uses Back to Home.
-- Home always shows the current collection count and estimated collection value. After actionable updates, show a horizontally scrollable row of up to three newest available Marketplace listings, ordered by the server listing creation timestamp. Use the approved brand logos, watch image, asking price, condition, completeness, and seller. Partial next-card visibility and a page control support browsing; no autoplay. Listing details return to Home when opened here. Respect the existing Marketplace story unlock. Empty markets do not show invented stock.
+- Home always shows the current collection count and estimated collection value. After actionable updates, show a horizontally scrollable row titled **New drops** with up to three available Marketplace listings. Prioritize recent model releases as described in chapter 07. Use the approved brand logos, watch image, asking price, condition, completeness, and seller. Partial next-card visibility and a page control support browsing; no autoplay. Listing details return to Home when opened here. Respect the existing Marketplace story unlock. Empty markets do not show invented stock.
 - Gold-store entry from the Gold balance.
 - Watch Box remains directly accessible in the dock.
 - Store entry from the room.
@@ -305,3 +305,7 @@ After a sale, show the watch, buyer, profit and Reputation earned. The receipt s
 ## App updates
 
 Only require an update after the supported release is available to all affected testers. For incompatible Shop submissions, explain that the offer was not sent, offer to open TestFlight, and let players return to the rest of the game. Preserve the watch, order, visit, Cash and Reputation. Allow a separate app-wide update screen for a minimum supported build, with a TestFlight action and a retry. Both requirements start disabled. Keep earlier clients that cannot show this prompt on compatible behavior.
+
+### Trader ratings
+
+Show the same Rate action beside Approved on the final accepted chat card for human and NPC trades. Open a star picker with optional tags and explicit submission. Show Rated after submission. Use the same Trader rating row on both profile types. Show New trader, Building trust with a reviewer count, or stars with a count. Tap for details. Keep player Leaderboard position beside Reputation.

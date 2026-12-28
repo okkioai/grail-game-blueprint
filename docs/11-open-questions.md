@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Trader ratings | Players can rate human and NPC counterparties after completed Marketplace trades. | Use real player reviews only. Allow 24 hours to rate from the approved chat card. See chapter 07. |
 | Marketplace circulation (28 December 2026) | Replenish sustained public stock gaps and respond sooner to repeated fast sales when few player copies circulate. | Keep the rolling NPC guarantee independent. See [Marketplace](07-player-marketplace.md#shared-stock-coverage) for provisional thresholds. |
 | Stalled Set assistance (28 December 2026) | Offer a missing watch after more than 48 hours without progress on an unearned tracked Set after onboarding. | Independent seller outreach, existing stock first, guaranteed supply and invisible per-player reservations. See chapters 02 and 07. |
 | Public set tracking (28 December 2026) | Feature the tracked set first on public profiles with the gallery’s Tracking indicator. | Count earned badges only and keep shop chat goals separate. See chapter 07. |
@@ -238,7 +239,7 @@ When a question is resolved:
 
 ### Home market discovery — 7 December 2026
 
-Confirmed: Keep collection count and estimated collection value visible on Home. Show the newest three available shared Marketplace listings after real updates, using server creation timestamps independently of Browse price ordering. Exclude unavailable and own stock. Use the approved logos and a user-controlled, view-aligned horizontal carousel with three position dots when three listings exist. Preserve existing Marketplace unlocks. No duplicate or fabricated cards for sparse markets. A listing opened here returns Home with Back.
+Confirmed: Keep collection count and estimated collection value visible on Home. Show up to three available shared Marketplace listings after real updates. On 28 December 2026, New drops prioritizes recently introduced models, then the newest listings independently of Browse ordering. Exclude unavailable and own stock. Use the approved logos and a user-controlled, view-aligned horizontal carousel with three position dots when three listings exist. Preserve existing Marketplace unlocks. No duplicate or fabricated cards for sparse markets. A listing opened here returns Home with Back.
 
 ### Career collections and destination gallery — 8 December 2026
 

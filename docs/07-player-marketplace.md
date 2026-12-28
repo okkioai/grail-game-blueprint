@@ -236,3 +236,16 @@ Empty, full-capacity, insufficient-Available-Cash, expired, and already-accepted
 - Fees, if any.
 - How market activity contributes Reputation.
 
+## Home market discovery
+
+New drops prioritizes available listings of recently introduced models. Rank recent releases by catalog introduction day, newest first, then by listing time. Fill remaining slots by listing time. Keep Browse ordering independent.
+
+Playtest assumption — models receive priority for seven days after catalog introduction.
+
+## Trader ratings
+
+After a completed Marketplace trade, a player can rate the other trader once with one to five stars and optional feedback tags. This includes buying from or selling to an NPC. Only human players submit feedback. NPCs earn their scores entirely from those reviews and never rate players. Keep ratings separate from career Reputation.
+
+Players have 24 hours from settlement to rate. Feedback counts once both participants submit or the window closes. For an NPC the window always runs the full 24 hours.
+
+Playtest assumptions are equal weight per distinct reviewer (average their scores first), and a minimum of five distinct reviewers for public scores and tags.
