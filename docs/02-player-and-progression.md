@@ -124,7 +124,7 @@ Location cards use the Home gallery interaction, with a partial next-card previe
 
 Before committing a dealer sale, accepting a Marketplace bid or sending or revising a binding seller counteroffer, warn only about sets the player tracks and has yet to earn. Show the name and badge of each qualifying set that requires this model in one in-app dialog. Explain whether the sale removes the last copy or leaves another copy. Offer a yellow Continue button and a Cancel button. Skip the set warning if no set qualifies. An earned badge permanently exempts that set, even if the player later loses a required watch.
 
-**Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”.
+**Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”. The tracked set is public on the player’s profile, even before completion.
 
 The server records awards when ownership changes, including the first completion of The Essentials. Existing Saito Starter awards stay on record. The presentation does not add condition, completeness, price or payment requirements.
 
