@@ -91,13 +91,13 @@ Grail will launch eight Team Sets. Two players collect 10 distinct models togeth
 
 - All eight Team Sets use Hard difficulty. Each requires 10 distinct models rated Rare or higher with a base value of at least $20,000 each. Include at least three Epic and two Legendary models per set. Models may repeat across sets. With 68 eligible models for 80 slots, at least 12 slots will reuse models.
 
-- Give all eight Team Set badges two interlocking gold borders, a small handshake emblem and a readable TEAM SET plaque beneath it. Keep the existing illustrated style and make the team details recognizable at gallery size.
+- Give all eight Team Set badges two interlocking gold borders, a small handshake emblem and readable TEAM SET lettering engraved into the upper rim. Keep the existing illustrated style and make the team details recognizable at gallery size.
 
-- Search by nickname or choose from recent chats. Both lists show only nicknames and avatars. Send an invitation card in chat. Until acceptance, the sender cannot see the recipient’s watch ownership or combined progress, even on the sent card.
+- Search by nickname or choose from recent chats. Both lists show only nicknames and avatars. The chat invitation has two actions for the recipient, Accept and Decline. The badge links directly to the usual set details. Until acceptance, the sender cannot see the recipient’s watch ownership or combined progress, even on the sent card.
 
 - Keep players on older builds visible in search and recent chats. If someone tries to invite one, stop the invitation and explain why to the sender only. For example, “SteelRunner’s version of Grail doesn’t support Team Sets yet. Try again after they update.” The recipient gets no invitation card or push notification.
 
-- Before accepting, the invitee can see all 10 required models, which partner owns each, which both own and which are missing. Count each model once. If one player owns three and the other owns five with one overlap, combined progress is 7/10.
+- In the set details before accepting, the invitee can see all 10 required models, which partner owns each, which both own and which are missing. Count each model once. If one player owns three and the other owns five with one overlap, combined progress is 7/10.
 
 - Acceptance starts tracking for both players. Either player can withdraw freely before completion, ending tracking for both.
 
