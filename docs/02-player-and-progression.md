@@ -101,7 +101,7 @@ Grail will launch eight Team Sets. Two players collect 10 distinct models togeth
 
 - Reuse the usual Set complete celebration for each player. Credit their partner by avatar and nickname.
 
-- Acceptance starts tracking for both players. Either player can withdraw freely before completion, ending tracking for both.
+- Acceptance starts tracking for both players. Notify the inviter when their partner accepts, name the partner, confirm they are collecting together and link to the shared set. If acceptance completes the set immediately, combine acceptance and completion in one alert to the inviter. Either player can withdraw freely before completion, ending tracking for both.
 
 - Blocking a partner immediately ends all unfinished Team Sets between the two players. Stop tracking those sets, free both players to invite new partners, cancel pending invitations between them and remove shared inventory access. Keep earned badges and Rep. Other partnerships are unaffected.
 
