@@ -81,6 +81,57 @@ Home shows the player’s current profile, authoritative Reputation, rank, and p
 
 Home tracks exactly one set. “View all” opens the gallery. The set row opens its detail where the player can replace their selection. Default to The Essentials. Watch details list matching sets and identify the tracked one. During the revised onboarding, show only The Essentials in these views.
 
+## Team Sets
+
+Grail will launch eight Team Sets. Two players collect 10 distinct models together for each set. Both earn 8,000 Rep each and a permanent Team Set badge, regardless of how they split the 10 watches. Completing all eight awards 64,000 Rep per player.
+
+# In scope
+
+- Keep the existing Collection Sets page and add Solo (78) and Team (8) tabs. Show active partnerships first in the Team tab, with each partner’s nickname and shared progress.
+
+- All eight Team Sets use Hard difficulty. Each requires 10 distinct models rated Rare or higher with a base value of at least $20,000 each. Include at least three Epic and two Legendary models per set. Models may repeat across sets. With 68 eligible models for 80 slots, at least 12 slots will reuse models.
+
+- Give all eight Team Set badges two interlocking gold borders, a small handshake emblem and a readable TEAM SET plaque beneath it. Keep the existing illustrated style and make the team details recognizable at gallery size.
+
+- Search by nickname or choose from recent chats. Both lists show only nicknames and avatars. Send an invitation card in chat. Until acceptance, the sender cannot see the recipient’s watch ownership or combined progress, even on the sent card.
+
+- Keep players on older builds visible in search and recent chats. If someone tries to invite one, stop the invitation and explain why to the sender only. For example, “SteelRunner’s version of Grail doesn’t support Team Sets yet. Try again after they update.” The recipient gets no invitation card or push notification.
+
+- Before accepting, the invitee can see all 10 required models, which partner owns each, which both own and which are missing. Count each model once. If one player owns three and the other owns five with one overlap, combined progress is 7/10.
+
+- Acceptance starts tracking for both players. Either player can withdraw freely before completion, ending tracking for both.
+
+- Blocking a partner immediately ends all unfinished Team Sets between the two players. Stop tracking those sets, free both players to invite new partners, cancel pending invitations between them and remove shared inventory access. Keep earned badges and Rep. Other partnerships are unaffected.
+
+- Each player can have one active partner per Team Set. Accepting an invitation cancels both players’ other pending invitations for that set.
+
+- Players can work on different Team Sets with different partners at the same time.
+
+- Count all owned watches, including the Personal Collection. Each partner contributes at least one distinct required model. Any split that fits both inventories qualifies, including 7/3.
+
+- Each owned watch automatically counts toward every matching active Team Set. Players never need to assign it to a partner.
+
+- Check both inventories when the invitation is accepted. If the pair already owns all 10 distinct required models and each player contributes at least one, immediately award both players the badge and 8,000 Rep each. No new purchase is required.
+
+- When a watch acquisition advances an active Team Set, send the partner a push notification and post a progress card in the pair’s chat.
+
+- Warn the seller before a sale would reduce shared progress. Show the affected set and the change in count. The seller can proceed without approval. Once the sale goes through, post the change in chat only, with no push notification. Selling a spare that leaves progress unchanged does not trigger this warning or update.
+
+- A player who earns a Team Set can never earn it again or help another player complete that same set.
+
+Evaluate the two current inventories together after ownership changes. Count each model once and require a different slot from each player. Never award a Team Set through solo tracking. Keep solo tracking unchanged. Completion takes precedence over normal progress alerts. Leaving frees the partnership, and unblocking never restores it.
+
+| Set | Required models |
+| --- | --- |
+| Below the Waterline | palermo:flotta, vallier:traverse-77, aubert-rivaz:brisant-plongee, brenwick:pelvar, crownex:aquamariner-date-41-black-gold, crownex:aquamariner-date-41-blue-gold, kingswell:crowntide, pascal-perrane:rivanel-i, palermo:guardia-flotta, palermo:alto-mare |
+| Split Seconds | aubert-rivaz:relais-carbone, vallier:corniche, aubert-rivaz:brisant-93, aubert-rivaz:brisant-titane, aubert-rivaz:rempart-chrono-noir, crownex:circuit-40-black, crownex:circuit-40-panda, longpre:chronelle, vallier:compteur-44, palermo:alto-mare |
+| Black Tie Only | crownex:terracrest-36-rose-diamond, palermo:levante-calendario, cerar:epure-grenat, cerar:feline-or, pascal-perrane:aurenne, crownex:1905-ivory-bracelet, crownex:1905-onyx, crownex:1905-onyx-bracelet, aubert-rivaz:rempart-mini-givre, pascal-perrane:virelle |
+| Private Charter | cerar:aviateur-squelette, crownex:terracrest-40-ice, longpre:astreon, pascal-perrane:tessarive-ii, vallier:grand-large-gmt, vallier:grand-large, aubert-rivaz:rempart-mini-givre, crownex:1905-silver-mist, pascal-perrane:merival-iii, aubert-rivaz:minuit-orbite |
+| The Night Workshop | vallier:tourbillon-souverain, cerar:aviateur-squelette, aubert-rivaz:oblique-60, aubert-rivaz:rempart-double-balancier, vallier:coussin-royal, vallier:decalage-21, pascal-perrane:virelle, crownex:1905-midnight, cerar:epure-grenat, crownex:1905-glacier |
+| Club Champions | vallier:traverse-77, crownex:terracrest-36-rose-diamond, aubert-rivaz:rempart-72, aubert-rivaz:rempart-41, pascal-perrane:nerivon, pascal-perrane:rivanel, palermo:guardia-emblema, pascal-perrane:valcadre, vallier:traverse-or, crownex:terracrest-36-white |
+| Written in the Stars | palermo:levante-calendario, vallier:tourbillon-souverain, aubert-rivaz:almanach-or, vallier:arc-lunaire, vallier:quantieme-perpetuel, crownex:1905-ivory, pascal-perrane:aurenne-ii, pascal-perrane:lignaire, aubert-rivaz:minuit-orbite, crownex:terracrest-40-rose |
+| The Admiral’s Cup | palermo:flotta, vallier:corniche, pascal-perrane:talvire, aubert-rivaz:brisant-93, vallier:grand-large, vallier:grand-large-gmt, crownex:terracrest-40-white, crownex:aquamariner-date-41-blue-gold, vallier:traverse-or, palermo:guardia-emblema |
+
 ## Career badges
 
 | Collection set | Size | Required models |
