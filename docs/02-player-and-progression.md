@@ -44,11 +44,11 @@ Each active set pays once with its permanent badge. Apply the same rewards to pr
 | Difficulty | Rep | Sets |
 | --- | ---: | --- |
 | Beginner | 500 | The Essentials |
-| Easy | 750 | First Date, Shallow Water |
-| Medium | 1,500 | Wedding Weekend, Secret Agent |
-| Hard | 2,500 | Space Pioneer, Class of 1970, Track Legend, Field Commander, Deep Water, Land, Sea & Air, Against the Clock |
-| Expert | 4,000 | Flight Captain, Golden Age |
-| Legendary | 6,000 | Court to Gala, Awards Night, Three Generations, Masterpieces |
+| Easy | 750 | First Date, Shallow Water, After Hours, Reef Patrol, The Longpré Coast |
+| Medium | 1,500 | Wedding Weekend, Secret Agent, First Paycheck, Sunday Best, The Small Seconds Club, Future Shock, Tides of Time, Portrait Mode |
+| Hard | 2,500 | Space Pioneer, Class of 1970, Track Legend, Field Commander, Deep Water, Land, Sea & Air, Against the Clock, Air Patrol, Captain’s Log, Harbour Lights, The Reading Room, Red-Eye, Eastbound, Flight School, Beyond the Shelf, On Guard, The Levant, Blackwater, Tropical Waters, Undercover, The Pulse Line, Race Committee, Beyond Seconds, Passing the Baton, A Study in Épure, Golden Hour, Round Trip, Riveted, Stone & Stardust, Winter Formal, Thirty-Six, Forty-One, Skyline, Signature Series |
+| Expert | 4,000 | Golden Age, Gala Invitation, Above the Clouds, Cockpit Timers, Pressure Test, The Salvage Crew, Naval Orders, Starting Grid, Photo Finish, Gold Cup, Offshore Weekend, Moonshot, Fine Lines, Outside the Lines, Ivory & Onyx, The Regent’s Table, The Royal Line, Observatory Club, Lunar Poetry |
+| Legendary | 6,000 | Awards Night, Three Generations, Masterpieces, Centre Court, Around the World, The Terrace, Steel Geometry, Cracking the Code, Open Heart, Leap Year, Calendar Masters |
 
 Other possible sources remain open. The system is expected to recognize:
 
@@ -94,19 +94,79 @@ Home tracks exactly one set. “View all” opens the gallery. The set row opens
 | Class of 1970 | 4 | crownex:datecrest-1601, longpre:velor-68, kingswell:council, pascal-perrane:ovelin |
 | Track Legend | 5 | saito:sprint, kingswell:lapcrest, kingswell:ironlap, kingswell:rallymark, crownex:circuit-screw-down |
 | Field Commander | 5 | saito:summit, longpre:sentrel, kingswell:moorwatch, crownex:summit-1016, sigma:service |
-| Flight Captain | 7 | longpre:aerolis, brenwick:skyran-43, brenwick:skyran, brenwick:aervik, cerar:aviateur, longpre:aerival, longpre:astreon |
 | Deep Water | 5 | sigma:abyss-professional, longpre:nereval-origin, crownex:aquamariner-date-1680, brenwick:pelvar, kingswell:crowntide |
 | Golden Age | 5 | pascal-perrane:orvanel, sigma:heritage, longpre:valcour-classique, longpre:bellevoile, pascal-perrane:virelle |
-| Court to Gala | 7 | pascal-perrane:annelor, pascal-perrane:orvanel-ii, pascal-perrane:nerivon, pascal-perrane:valcadre, pascal-perrane:virelle, pascal-perrane:rivanel, pascal-perrane:rivanel-i |
 | Awards Night | 4 | pascal-perrane:talvire, pascal-perrane:aurenne, pascal-perrane:rivanel-i, pascal-perrane:merival-iii |
 | Three Generations | 3 | pascal-perrane:merival, pascal-perrane:merival-ii, pascal-perrane:merival-iii |
 | Land, Sea & Air | 3 | zephyr:circuit, palermo:abisso-gmt, rheinwerk:field-officer-20 |
 | Against the Clock | 3 | zephyr:el-pulso-38, rheinwerk:estuary-chronograph, palermo:vela-rossa |
 | Masterpieces | 3 | zephyr:observatory-135, rheinwerk:estuary-perpetual, palermo:levante-calendario |
+| Air Patrol | 3 | longpre:aerolis, longpre:aerival, longpre:astreon |
+| Captain’s Log | 4 | brenwick:skyran, brenwick:skyran-43, brenwick:aervik, cerar:aviateur |
+| Centre Court | 4 | pascal-perrane:nerivon, pascal-perrane:valcadre, pascal-perrane:rivanel, pascal-perrane:rivanel-i |
+| Gala Invitation | 3 | pascal-perrane:annelor, pascal-perrane:orvanel-ii, pascal-perrane:virelle |
+| First Paycheck | 4 | saito:five, trevote:aulvert, sigma:harbour, sigma:railway |
+| After Hours | 3 | saito:facet, saito:nocturne, saito:regent |
+| Sunday Best | 4 | kingswell:courtline, longpre:clairval, longpre:clairval-heritage, longpre:elance |
+| The Small Seconds Club | 3 | trevote:dorvaux-petite, sigma:regency-petite-seconde, longpre:clairval |
+| Future Shock | 4 | saito:nova, trevote:alpivox, trevote:veytra-lcd, trevote:meclaire |
+| Harbour Lights | 5 | sigma:harbour-atlantic, sigma:harbour-glacier, sigma:harbour-lagoon, sigma:harbour-midnight, sigma:harbour-signal |
+| The Reading Room | 3 | trevote:bellorive, sigma:regency-reserve, rheinwerk:estuary-7 |
+| Red-Eye | 4 | saito:ranger-gmt, kingswell:farshore, longpre:merival, crownex:gmt-captain-ii-blue-black |
+| Eastbound | 4 | crownex:gmt-captain-1675, sigma:harbour-atlas, vallier:grand-large-gmt, cerar:rivet-deux-fuseaux |
+| Around the World | 3 | pascal-perrane:tessarive, pascal-perrane:tessarive-ii, trevote:meridelle |
+| Above the Clouds | 3 | cerar:aviateur-laque, cerar:aviateur-soleil, cerar:aviateur-squelette |
+| Flight School | 4 | rheinwerk:field-officer, rheinwerk:meridian-7, sigma:flightline, zephyr:air-command |
+| Cockpit Timers | 5 | brenwick:vardek, rheinwerk:night-flight, rheinwerk:twin-flight, zephyr:pinto, zephyr:prism-flyback |
+| Reef Patrol | 3 | longpre:mareon, kingswell:blackreach, trevote:nerivage |
+| The Longpré Coast | 3 | longpre:nereval, longpre:velor, longpre:mareon |
+| Beyond the Shelf | 4 | brenwick:pelvar-42, brenwick:pelvar-heritage, kingswell:deepward, aubert-rivaz:brisant-plongee |
+| Pressure Test | 4 | sigma:depthline-600, sigma:abyss-1200, sigma:depthline-6000, rheinwerk:undertow-2000 |
+| The Salvage Crew | 4 | palermo:abisso-bronzo, rheinwerk:undertow-titanium, rheinwerk:undertow-twin-crown, sigma:tidemaster-bronze |
+| Naval Orders | 4 | palermo:flotta, palermo:flotta-mancino, palermo:guardia-1950, palermo:guardia-flotta |
+| On Guard | 4 | palermo:guardia, palermo:guardia-blu, palermo:guardia-carbonio, palermo:guardia-emblema |
+| The Levant | 3 | palermo:levante, palermo:levante-california, palermo:levante-otto |
+| Blackwater | 3 | crownex:aquamariner-41-black, crownex:aquamariner-date-41-black, crownex:aquamariner-date-41-black-gold |
+| Tropical Waters | 3 | crownex:aquamariner-date-41-blue-gold, crownex:aquamariner-date-41-blue-two-tone, crownex:aquamariner-date-41-green |
+| Tides of Time | 3 | sigma:tidemaster-date-black, sigma:tidemaster-date-blue, sigma:tidemaster-date-white |
+| Undercover | 4 | sigma:tidemaster-agent, sigma:tidemaster-onyx, sigma:tidemaster-phantom, sigma:tidemaster-sixty |
+| Starting Grid | 4 | trevote:motarq, trevote:ralvere, sigma:slipstream, aubert-rivaz:relais-carbone |
+| Photo Finish | 4 | crownex:circuit-40-black, crownex:circuit-40-panda, zephyr:el-pulso-panda, sigma:moonrunner-contrast |
+| The Pulse Line | 3 | zephyr:el-pulso, zephyr:el-pulso-fume, zephyr:el-pulso-sport |
+| Race Committee | 3 | palermo:alto-mare, trevote:regavif, zephyr:harbor-timer |
+| Beyond Seconds | 4 | trevote:dorvaux-echo, trevote:viracel-pulse, trevote:viracel-rs, sigma:chronograph-surveyor |
+| Passing the Baton | 4 | brenwick:caldris, brenwick:caldris-42, longpre:chronelle, longpre:chronelle-ii |
+| Gold Cup | 3 | vallier:compteur-44, vallier:corniche, aubert-rivaz:rempart-chrono-noir |
+| Offshore Weekend | 3 | aubert-rivaz:brisant-93, aubert-rivaz:brisant-titane, aubert-rivaz:brisant-plongee |
+| Moonshot | 5 | sigma:moonrunner-57, sigma:moonrunner-arctic, sigma:moonrunner-eclipse, sigma:moonrunner-pioneer, sigma:moonrunner-shadow |
+| A Study in Épure | 5 | cerar:epure-grande-date, cerar:epure-grenat, cerar:epure-maillon, cerar:epure-onyx, cerar:epure-vendome |
+| Fine Lines | 3 | cerar:ligne, cerar:ligne-atlantique, cerar:ligne-rosee |
+| Golden Hour | 3 | cerar:feline-or, cerar:ovale-doree, cerar:virage-bicolore |
+| Round Trip | 3 | cerar:orbite-acier, cerar:orbite-ardoise, cerar:virage-marine |
+| Riveted | 4 | cerar:rivet-automatique, cerar:rivet-carbone, cerar:rivet-minuit, cerar:rivet-titane |
+| Outside the Lines | 4 | aubert-rivaz:oblique-60, vallier:coussin-royal, vallier:decalage-21, trevote:cintreve |
+| Portrait Mode | 3 | pascal-perrane:soirelle, trevote:cadrivel, cerar:epure-onyx |
+| Stone & Stardust | 3 | sigma:meridian, trevote:graneve, aubert-rivaz:minuit-orbite |
+| Ivory & Onyx | 4 | crownex:1905-ivory, crownex:1905-ivory-bracelet, crownex:1905-onyx, crownex:1905-onyx-bracelet |
+| Winter Formal | 3 | crownex:1905-glacier, crownex:1905-midnight, crownex:1905-silver-mist |
+| Thirty-Six | 4 | crownex:datecrest-36-blue-roman, crownex:datecrest-36-champagne, crownex:datecrest-36-mint, crownex:datecrest-36-silver |
+| Forty-One | 4 | crownex:datecrest-41-black, crownex:datecrest-41-blue, crownex:datecrest-41-mint, crownex:datecrest-41-slate-roman |
+| The Terrace | 5 | crownex:terracrest-36-rose-diamond, crownex:terracrest-36-white, crownex:terracrest-40-ice, crownex:terracrest-40-rose, crownex:terracrest-40-white |
+| The Regent’s Table | 3 | crownex:regent-1803, aubert-rivaz:rempart-mini-givre, vallier:traverse-or |
+| The Royal Line | 3 | aubert-rivaz:rempart-duo-29, aubert-rivaz:rempart-72, aubert-rivaz:rempart-41 |
+| Steel Geometry | 4 | rheinwerk:works-1832, rheinwerk:works-aqua, trevote:veytra, vallier:traverse-77 |
+| Skyline | 4 | zephyr:bastion, zephyr:bastion-skyline, vallier:grand-large, zephyr:el-caballo |
+| Signature Series | 3 | vallier:ligne-pure, vallier:signature-56, vallier:signature-moderne |
+| Observatory Club | 3 | sigma:meridian-observatory, rheinwerk:estuary-observatory, zephyr:observatory |
+| Cracking the Code | 3 | aubert-rivaz:minuit-acier, aubert-rivaz:minuit-orbite, aubert-rivaz:minuit-supreme |
+| Open Heart | 3 | aubert-rivaz:rempart-double-balancier, vallier:tourbillon-souverain, cerar:aviateur-squelette |
+| Lunar Poetry | 3 | vallier:arc-lunaire, vallier:etoffe-lunaire, vallier:quantieme-perpetuel |
+| Leap Year | 4 | aubert-rivaz:almanach-or, aubert-rivaz:rempart-perpetuel-bleu, rheinwerk:almanac-chrono, pascal-perrane:aurenne-ii |
+| Calendar Masters | 3 | pascal-perrane:lignaire, pascal-perrane:sonverel, aubert-rivaz:minuit-supreme |
 
 Career uses the approved Home typography, colors and surfaces, with a compact profile, Reputation and rank, a prominent Leaderboard action, collection badges and a horizontal location gallery. Career opens from Home without the primary dock. Back returns to Home. Cash grants and their claim controls do not appear in Career.
 
-Career shows 18 sets. Each detail includes the theme, interactive emblem and one card per required model. The six existing designs retain their artwork. Use temporary lettered emblems for the other twelve. Existing event-based achievement data remains separate and is not reinterpreted as collection completion.
+Career shows all 78 sets in one gallery after guided onboarding. Players can track any set immediately. Each detail shows the badge, Rep reward and up to five required models. Flight Captain and Court to Gala retire with previous awards and Rep intact. The four replacement sets have independent requirements and awards. Check existing inventory for new completions when loading the account.
 
 The detail shows distinct required models currently owned, using the authoritative inventory snapshot. Multiple instances count once. A related reference does not substitute for an explicitly required model. Owned cards open the existing watch detail and return to their originating collection.
 
@@ -117,6 +177,8 @@ Every set uses available catalog models. Watches absent from the player’s Watc
 A small info icon beside the current rank on Career opens a list of Reputation sources and explains the progressive rank thresholds. Location previews with no playable unlock are labeled **Coming soon**. A rank increase alone does not open a location.
 
 Location cards use the Home gallery interaction, with a partial next-card preview, user-controlled horizontal swiping and page controls. The Bronx is labeled **Current location** when current. Manhattan is the next destination; Miami, Tokyo and Dubai are future previews. Locked illustrations are darkened and show a lock. Viewing them cannot unlock or travel to a destination; access continues to come from authoritative story progression.
+
+**Purchase celebrations (29 December 2026).** After a purchase, show set progress or completion only for currently tracked sets that gained a new slot. Skip the set screen entirely when none qualify. Every completed set still earns its permanent badge and one-time Reputation reward.
 
 **Confirmed set completion (13 December 2026).** A player earns a set badge only when the authoritative inventory contains every distinct required model at the same time. A ten-watch set requires all ten together. Selling the only copy of a required model before completion removes its credit until the player owns it again. Album reveals and past ownership never fill a missing slot. Tracking does not affect badge eligibility.
 

@@ -12,6 +12,8 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Collection expansion (29 December 2026) | Make all 78 sets available together, with a maximum of five watches each. | Split Flight Captain into Air Patrol and Captain’s Log and Court to Gala into Centre Court and Gala Invitation. See chapter 02 for the roster and rewards. |
+| Purchase celebrations (29 December 2026) | Only show newly filled slots for currently tracked sets during a purchase celebration. | Supersedes the 13 December purchase reveal rule. All sets remain eligible for badges and Reputation. |
 | Trader ratings | Players can rate human and NPC counterparties after completed Marketplace trades. | Use real player reviews only. Allow 24 hours to rate from the approved chat card. See chapter 07. |
 | Marketplace circulation (28 December 2026) | Replenish sustained public stock gaps and respond sooner to repeated fast sales when few player copies circulate. | Keep the rolling NPC guarantee independent. See [Marketplace](07-player-marketplace.md#shared-stock-coverage) for provisional thresholds. |
 | Stalled Set assistance (28 December 2026) | Offer a missing watch after more than 48 hours without progress on an unearned tracked Set after onboarding. | Independent seller outreach, existing stock first, guaranteed supply and invisible per-player reservations. See chapters 02 and 07. |
@@ -189,7 +191,6 @@ For dealer selling:
 ### Inventory
 
 - How does the game handle an auction when the final slot disappears?
-- Flight Captain and Court to Gala each require seven simultaneous watches. How should five-slot players complete those sets?
 
 **Why it matters:** Capacity must create strategy without becoming a constant frustration or disappearing too early.
 
