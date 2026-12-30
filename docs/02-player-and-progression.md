@@ -87,7 +87,7 @@ Grail will launch eight Team Sets. Two players collect 10 distinct models togeth
 
 # In scope
 
-- Keep the existing Collection Sets page and add Solo (78) and Team (8) tabs. Show active partnerships first in the Team tab, with each partner’s nickname and shared progress.
+- Keep the existing Collection Sets page and add Solo (78) and Team (8) tabs. Show active partnerships first in the Team tab. Use only the Solo “Tracking” label beneath each active set name. Show the partner’s nickname and shared watch count on the detail page.
 
 - All eight Team Sets use Hard difficulty. Each requires 10 distinct models rated Rare or higher with a base value of at least $20,000 each. Include at least three Epic and two Legendary models per set. Models may repeat across sets. With 68 eligible models for 80 slots, at least 12 slots will reuse models.
 

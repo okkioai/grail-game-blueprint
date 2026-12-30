@@ -12,6 +12,7 @@ An open question does not make the entire system unconfirmed.
 
 | Area | Confirmed decision | Consequence |
 |---|---|---|
+| Team gallery (30 December 2026) | Active sets use the same Tracking label as Solo. | Open the set to see the partner and shared watch count. |
 | Collection expansion (29 December 2026) | Make all 78 sets available together, with a maximum of five watches each. | Split Flight Captain into Air Patrol and Captain’s Log and Court to Gala into Centre Court and Gala Invitation. See chapter 02 for the roster and rewards. |
 | Purchase celebrations (29 December 2026) | Only show newly filled slots for currently tracked sets during a purchase celebration. | Supersedes the 13 December purchase reveal rule. All sets remain eligible for badges and Reputation. |
 | Team invitation acceptance (29 December 2026) | Notify the inviter when the partnership starts and open the shared set on tap. | Combine with completion if both players already meet the requirements. See chapter 02. |
