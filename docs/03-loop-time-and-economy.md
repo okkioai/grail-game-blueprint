@@ -72,9 +72,11 @@ The game makes a Cash grant available every **four Game Days (12 real hours)**. 
 
 Play starts a round of up to 12 watch questions with one shared 60-second timer. Each correct answer earns $300, for a maximum of $3,600. Missed and unanswered questions earn $0. Each Cash grant allows up to three tries at Dialed in (one initial game and two retries).
 
-Each grant pays out only once. Only the last completed game determines the Cash payout. Completing a retry replaces the previous score, even when lower. Scores from different tries never add up. Home collects the payout and closes the grant.
+Each grant pays out only once. Starting a retry immediately discards the earlier score and its potential payout. Only the new game counts, even if its score is lower or zero. Scores never add up. Home collects the payout and closes the grant.
 
-Try again starts a fresh game. Reopening a completed, uncollected grant uses a retry if one remains. After the third game, reopening shows the final results. Each new grant starts with all three tries available. Confirming Leave during play closes the grant for this window and settles the last completed round, or $0 if none was completed.
+Try again starts a fresh game. Reopening a completed, uncollected grant uses a retry if one remains. After the third game, reopening shows the final results. Each new grant starts with all three tries available.
+
+Confirming Leave during an unfinished game closes the grant for this window and pays $0, including during a retry.
 
 ### Purpose
 
