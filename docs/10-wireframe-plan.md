@@ -28,7 +28,7 @@ The implementation may advance approved Figma-designed routes beyond wireframe f
 
 - Cash, Available Cash, Gold, and the game clock in the persistent top bar.
 - Live player identity, Reputation, rank, progress to the next rank, and a Career entry above updates. The Room career summary shows the player's global Leaderboard position and a right arrow in a tappable row. After a purchase or sale, finish counting Reputation before revealing any improvement in Leaderboard position with a confetti burst. Skip the extra celebration if the position is unchanged. Reduced motion shows final values immediately. Career retains its yellow Leaderboard button. Back returns to the screen that opened the leaderboard.
-- At each shared grant boundary (00:00 and 12:00 UTC), the current claimable Cash grant replaces the last one and stays first in Updates, with a Dialed in Play button and no gift icon.
+- At each shared grant boundary (00:00, 06:00, 12:00 and 18:00 UTC), the current claimable Cash grant replaces the last one and stays first in Updates, with a Dialed in Play button and no gift icon.
 - Dialed in results show Summary and Home. Show Try again after the first and second games only. After the third game, omit Try again. Home collects the grant’s single payout for the current result. Starting a retry discards the earlier result immediately. The Leave prompt warns that leaving during play pays $0.
 - A **See more** link beside Next step reopens the active dealer instructions in a sheet with the current objective. Preserve the original message control on message steps.
 - One concise current mission direction with essential watch requirements and a direct primary action. Completed steps and repeated mission labels do not clutter Home.

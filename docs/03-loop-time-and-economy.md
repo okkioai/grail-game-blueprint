@@ -44,7 +44,7 @@ One Game Day lasts **three real hours**. There are eight Game Days in a normal 2
 
 **Grail Time** is one shared clock for all players. Each three-hour market window begins at 8:00 AM Grail Time, aligned with 00:00, 03:00, 06:00 UTC and so on. Time advances at eight times real speed. Joining, reopening the app, travelling and daylight saving changes do not reset the clock. Use server time when available. Offline play follows the same schedule.
 
-Map lighting, dealer stock refreshes, auction rotations and free entry resets follow these shared boundaries. Personal progress and the contents of each player's stock can differ. Keep active auction deadlines and order and offer lifetimes intact. Cash grants follow every fourth shared refresh.
+Map lighting, dealer stock refreshes, auction rotations and free entry resets follow these shared boundaries. Personal progress and the contents of each player's stock can differ. Keep active auction deadlines and order and offer lifetimes intact. Cash grants follow every second shared refresh.
 
 ### Purpose
 
@@ -68,7 +68,7 @@ Scarcity comes from Cash, inventory space, patience, entries, and opportunities�
 
 ### Confirmed rule
 
-The game makes a Cash grant available every **four Game Days (12 real hours)**. Grants open for everyone at 00:00 and 12:00 UTC, both 8:00 AM Grail Time. The first grant is at the next shared boundary strictly after player creation. Late claims never shift this schedule. When moving existing players to Grail Time, preserve an available grant and prevent a second payout for an already claimed window. Every available grant has a Dialed in Play button at the top of Home’s Updates section. Dismissing the card leaves a compact Play button beside Updates. Send a push alert on the first grant and every fourth window thereafter (1, 5, 9, …), counting missed windows. Each unclaimed grant expires when the next grant becomes available. At most one grant is claimable at a time, even if several windows have elapsed. Expired alerts do not carry over. The server records each payout once. A grant already available when the cadence changes remains claimable.
+The game makes a Cash grant available every **two Game Days (6 real hours)**. Grants open for everyone at 00:00, 06:00, 12:00 and 18:00 UTC. The first grant is at the next shared boundary strictly after player creation. Late claims never shift this schedule. When moving existing players to Grail Time, preserve an available grant and prevent a second payout for an already claimed window. Every available grant has a Dialed in Play button at the top of Home’s Updates section. Dismissing the card leaves a compact Play button beside Updates. Send the first reminder at the first 00:00 or 12:00 UTC strictly after signup, then every 48 hours from that boundary. Claims and missed games do not shift reminders. The 06:00 and 18:00 UTC games open silently. Each unclaimed grant expires when the next grant becomes available. At most one grant is claimable at a time, even if several windows have elapsed. Expired alerts do not carry over. The server records each payout once. A grant already available when the cadence changes remains claimable.
 
 Play starts a round of up to 12 watch questions with one shared 60-second timer. Each correct answer earns $300, for a maximum of $3,600. Missed and unanswered questions earn $0. Each Cash grant allows up to three tries at Dialed in (one initial game and two retries).
 

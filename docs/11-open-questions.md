@@ -57,7 +57,7 @@ An open question does not make the entire system unconfirmed.
 | Career presentation (15 December 2026) | Compact profile and Reputation, prominent Leaderboard, six ten-model watch collections with short descriptions, then a swipeable location gallery. Future locations and unowned emblems are darkened. Career has Back to Home and no primary dock. No Career Cash grant or legacy goal cards. | Make collecting and geographic ambition visible while preserving authoritative story access and inventory |
 | Time | All players share Grail Time. A three-hour Game Day starts at 8 AM Grail Time every three hours from midnight UTC. | Eight synchronized refreshes per real day. Personal timers keep their deadlines. |
 | Player actions | No energy system or action limit | The market refreshes, but the game does not stop play |
-| Cash support | The server makes one Cash grant claimable every fourth shared refresh (00:00 and 12:00 UTC), starting at the next grant boundary after joining. Show Claim in Home Updates for every grant. Notify on windows 1, 5, 9 and every four thereafter, including skipped windows in the count. Each new grant replaces the unclaimed one | Predictable recovery without duplicate payouts across devices |
+| Cash support | The server makes one Cash grant claimable every second shared refresh (00:00, 06:00, 12:00 and 18:00 UTC), starting at the next grant boundary after joining. Show Play in Home Updates for every grant. Keep reminders on the original 48-hour schedule. Each new grant replaces the unclaimed one | Predictable recovery without duplicate payouts across devices |
 | Sale proceeds (21 December 2026) | Every completed sale immediately increases Cash and Available Cash once. | Release existing sale holds, retain active offer reservations and remove clearance messages from receipts. |
 | Cash display | The global economy shows Cash and Available Cash only | Active offers explain why part of Cash is unavailable without adding more balances |
 | Dealer stock | Up to ten watches, rotating over time within dealer preferences | A deeper selection gives players more watches to compare while keeping stock refreshable |
@@ -251,8 +251,10 @@ Confirmed: Use the current roster in chapter 02. Explain each series under its t
 
 ### Cash grants on Home (14 December 2026)
 
-Confirmed: Every available grant can be claimed in Home Updates, even after dismissing the card. Send a notification for the first grant and every four grants thereafter (1, 5, 9, …). Count windows independently of claims.
+Confirmed: Every available grant can be claimed in Home Updates, even after dismissing the card. The reminder schedule is defined below.
 
 ### Dialed in Cash grants (30 December 2026)
+
+Confirmed: A new game opens every two Game Days (6 real hours). Send the first reminder at the first 00:00 or 12:00 UTC strictly after signup, then every 48 hours from that boundary. Claims and missed games do not shift reminders. The 06:00 and 18:00 UTC games open silently.
 
 Confirmed: Home grants use the 12-card, one-minute Dialed in round. Each correct answer earns $300. Each Cash grant allows up to three tries (one initial game and two retries) and pays out only once. Starting a retry immediately discards the earlier score. Only the latest try counts, even if it earns less. Leaving mid-game pays $0. Hide Try again after the third game. See chapter 03 for collection and exit rules.
