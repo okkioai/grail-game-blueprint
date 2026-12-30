@@ -241,7 +241,7 @@ Before committing a dealer sale, accepting a Marketplace bid or sending or revis
 
 **Confirmed set tracking (13 December 2026).** Exactly one set is always tracked. Preserve the player's valid selection. When none is available, use the first set in the gallery. Choosing another set replaces the previous selection immediately. Players cannot clear tracking. Home shows current progress, opens the tracked set from its row and links to the set gallery through “View all”. The tracked set is public on the player’s profile, even before completion.
 
-**Stalled collectors.** After onboarding, an unearned, publicly tracked Set qualifies after more than 48 real hours without acquiring a missing model, even at zero progress. Start existing players at rollout. Restart on every switch, including switching back. Duplicate copies do not reset the timer. An earned badge permanently ends eligibility. See chapter 07.
+**Stalled collectors.** After onboarding, an unearned, publicly tracked Set qualifies after more than 24 real hours without progress when exactly one distinct model is missing. With two or more missing, the threshold remains more than 48 real hours, even at zero progress. Acquiring a missing model restarts the clock. Start existing players at rollout. Restart on every switch, including switching back. Duplicate copies do not reset the timer. An earned badge permanently ends eligibility. See chapter 07.
 
 The server records awards when ownership changes, including the first completion of The Essentials. Existing Saito Starter awards stay on record. The presentation does not add condition, completeness, price or payment requirements.
 
