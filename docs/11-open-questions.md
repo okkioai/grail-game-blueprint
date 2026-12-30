@@ -255,4 +255,4 @@ Confirmed: Every available grant can be claimed in Home Updates, even after dism
 
 ### Dialed in Cash grants (30 December 2026)
 
-Confirmed: Home grants use the 12-card, one-minute Dialed in round. Each correct answer earns $300. The latest completed retry sets the grant amount. See chapter 03 for collection and exit rules.
+Confirmed: Home grants use the 12-card, one-minute Dialed in round. Each correct answer earns $300. Each Cash grant allows up to three tries (one initial game and two retries) and pays out only once, based on the last completed game. Hide Try again after the third game. See chapter 03 for collection and exit rules.

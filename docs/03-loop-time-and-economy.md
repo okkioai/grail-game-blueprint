@@ -70,7 +70,11 @@ Scarcity comes from Cash, inventory space, patience, entries, and opportunities�
 
 The game makes a Cash grant available every **four Game Days (12 real hours)**. Grants open for everyone at 00:00 and 12:00 UTC, both 8:00 AM Grail Time. The first grant is at the next shared boundary strictly after player creation. Late claims never shift this schedule. When moving existing players to Grail Time, preserve an available grant and prevent a second payout for an already claimed window. Every available grant has a Dialed in Play button at the top of Home’s Updates section. Dismissing the card leaves a compact Play button beside Updates. Send a push alert on the first grant and every fourth window thereafter (1, 5, 9, …), counting missed windows. Each unclaimed grant expires when the next grant becomes available. At most one grant is claimable at a time, even if several windows have elapsed. Expired alerts do not carry over. The server records each payout once. A grant already available when the cadence changes remains claimable.
 
-Play starts a round of up to 12 watch questions with one shared 60-second timer. Each correct answer earns $300, for a maximum of $3,600. Missed and unanswered questions earn $0. Home collects the latest completed round’s payout once. Try again starts a fresh round and its completed score replaces the previous score, even when lower. Confirming Leave during play closes the grant for this window and settles the last completed round, or $0 if none was completed.
+Play starts a round of up to 12 watch questions with one shared 60-second timer. Each correct answer earns $300, for a maximum of $3,600. Missed and unanswered questions earn $0. Each Cash grant allows up to three tries at Dialed in (one initial game and two retries).
+
+Each grant pays out only once. Only the last completed game determines the Cash payout. Completing a retry replaces the previous score, even when lower. Scores from different tries never add up. Home collects the payout and closes the grant.
+
+Try again starts a fresh game. Reopening a completed, uncollected grant uses a retry if one remains. After the third game, reopening shows the final results. Each new grant starts with all three tries available. Confirming Leave during play closes the grant for this window and settles the last completed round, or $0 if none was completed.
 
 ### Purpose
 
